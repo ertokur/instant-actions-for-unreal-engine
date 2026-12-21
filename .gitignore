@@ -1,0 +1,8 @@
+Build/
+LogiPlugin/bin/
+LogiPlugin/obj/
+LogiPlugin/src/obj/
+*.lplug4
+UnrealPlugin/**/Binaries/
+UnrealPlugin/**/Intermediate/
+.vs/

@@ -1,0 +1,23 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "Instant Actions for Unreal Engine",
+	"Description": "Exposes custom editor actions (console commands, Python, Editor Utilities, C++/Blueprint callbacks) to the Logitech Options+ Actions Ring (MX Master 4) through the companion 'Instant Actions for Unreal Engine' Logi Options+ plugin.",
+	"Category": "Editor",
+	"CreatedBy": "",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "InstantActions",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	]
+}

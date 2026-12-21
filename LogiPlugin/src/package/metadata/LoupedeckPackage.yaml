@@ -1,0 +1,34 @@
+type: plugin4
+
+# Unique, permanent plugin id.
+name: InstantActionsUnreal
+
+displayName: Instant Actions for Unreal Engine
+
+description: Unreal Editor actions on your Actions Ring - Play/Stop, Save All, Live Coding, console commands, Python, Editor Utilities and Blueprint callbacks. Independent plugin, not affiliated with Epic Games.
+
+pluginFileName: InstantActionsUnrealPlugin.dll
+
+version: 1.0.0
+
+author: Erbol Tokur
+
+copyright: Copyright (c) 2026 Erbol Tokur. MIT License.
+
+pluginFolderWin: bin
+
+supportedDevices:
+    - LoupedeckCtFamily
+    - LoupedeckPlusFamily
+
+pluginCapabilities:
+    - HasApplication
+
+# Same mechanism as the official VS Code plugin: actions follow Unreal Editor (UE4Editor.exe / UnrealEditor*.exe).
+applicationPatterns:
+   executablePathPattern: (\\UnrealEditor[^\\]*\.exe|\\UE4Editor[^\\]*\.exe)$
+
+minimumLoupedeckVersion: 6.4
+
+license: MIT
+licenseUrl: https://opensource.org/licenses/MIT
