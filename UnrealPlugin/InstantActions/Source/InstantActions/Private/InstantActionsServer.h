@@ -15,6 +15,10 @@ class FRunnableThread;
  *   -> {"token":"...","cmd":"ping"}            <- {"ok":true,"revision":N,...}
  *   -> {"token":"...","cmd":"list"}            <- {"ok":true,"revision":N,"actions":[{id,name,group,description,icon}]}
  *   -> {"token":"...","cmd":"run","id":"..."}  <- {"ok":true}
+ *   -> {"token":"...","cmd":"run","uiCommand":"Context.Name|Context.Other"}  <- {"ok":true,"executed":bool}
+ *   -> {"token":"...","cmd":"run","level":"/Game/Maps/Foo"}                 <- {"ok":true,"executed":bool}
+ *   -> {"token":"...","cmd":"status","commands":[...],"since":N}            <- {"ok":true,"status":{...},"events":[...]}
+ *   -> {"token":"...","cmd":"levels"}                                       <- {"ok":true,"revision":N,"levels":[{path,name}]}
  * Requests are handled on the server thread; "run" is forwarded to the game thread.
  */
 class FInstantActionsServer : public FRunnable
@@ -30,6 +34,18 @@ public:
 
 	/** Thread-safe. ActionsJsonArray must be a serialized JSON array. */
 	void SetActions(const FString& ActionsJsonArray);
+
+	/** Thread-safe. Editor status (PIE, compile, error count, command check states) as a JSON object. */
+	void SetStatus(const FString& StatusJsonObject);
+
+	/** Thread-safe. Project levels as a JSON array of {path, name}. */
+	void SetLevels(const FString& LevelsJsonArray);
+
+	/** Thread-safe. Queues an editor event (used for MX Master 4 haptics on the Logi side). */
+	void PushEvent(const FString& Name);
+
+	/** Thread-safe. Commands a client asked check states for; returns false when nobody asked recently. */
+	bool GetWatchedCommands(TArray<FString>& OutCommands) const;
 
 	// FRunnable
 	virtual uint32 Run() override;
@@ -49,7 +65,17 @@ private:
 	FString Token;
 	FString DiscoveryFilePath;
 
-	FCriticalSection ActionsLock;
+	mutable FCriticalSection ActionsLock;
 	FString ActionsJson = TEXT("[]");
 	int32 Revision = 0;
+
+	FString StatusJson;
+	TSet<FString> WatchedCommands;
+	double LastStatusRequestTime = -1000.0;
+
+	FString LevelsJson;
+	int32 LevelsRevision = 0;
+
+	TArray<TPair<int64, FString>> Events;
+	int64 EventSeq = 0;
 };

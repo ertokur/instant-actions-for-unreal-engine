@@ -28,7 +28,15 @@ public class InstantActions : ModuleRules
 			"Blutility",
 			"UMG",
 			"UMGEditor",
+			"MainFrame",
+			"AssetRegistry",
 		});
+
+		if (Target.Platform == UnrealTargetPlatform.Win64)
+		{
+			// Live Coding compile state and patch notifications (haptics on the Logi side).
+			PrivateDependencyModuleNames.Add("LiveCoding");
+		}
 
 		if (Target.Version.MajorVersion >= 5)
 		{

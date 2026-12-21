@@ -26,6 +26,11 @@
     <PackageReference Include="LogiPluginApi" Version="6.*" ExcludeAssets="runtime;native" />
   </ItemGroup>
 
+  <ItemGroup>
+    <!-- Tabler Icons (MIT, see Icons/LICENSE-tabler-icons.txt), drawn in state colours at run time. -->
+    <EmbeddedResource Include="Icons\*.svg" />
+  </ItemGroup>
+
   <Target Name="CopyPackage" AfterTargets="PostBuildEvent">
     <ItemGroup>
       <PackageFiles Include="package\**\*" />

@@ -20,7 +20,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
     //   * no Unreal running  -> one directory listing every PollInterval, no sockets;
     //   * Unreal running     -> one tiny "ping" per editor per PollInterval; the full list is only
     //                           downloaded when the editor reports a new revision.
-    internal sealed class UnrealBridge : IDisposable
+    internal sealed partial class UnrealBridge : IDisposable
     {
         private static readonly TimeSpan PollInterval = TimeSpan.FromSeconds(3);
         private const Int32 ConnectTimeoutMs = 300;
@@ -56,12 +56,14 @@ namespace Loupedeck.InstantActionsUnrealPlugin
         {
             PluginLog.Info($"Watching for Unreal Editors in {this._instancesDir}");
             this._timer = new Timer(_ => this.Poll(), null, TimeSpan.Zero, PollInterval);
+            this.StartStatusLoop();
         }
 
         public void Dispose()
         {
             this._timer?.Dispose();
             this._timer = null;
+            this.StopStatusLoop();
         }
 
         public IReadOnlyList<UnrealAction> GetActions()
@@ -222,6 +224,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
                     Token = root.GetProperty("token").GetString(),
                     Project = root.TryGetProperty("project", out var p) ? p.GetString() : pid.ToString(),
                     FileTime = writeTime,
+                    Engine = root.TryGetProperty("engine", out var e) ? EngineVersion.Parse(e.GetString()) : null,
                 };
 
                 lock (this._lock)
@@ -300,7 +303,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
                 var result = new List<UnrealAction>();
                 var seen = new HashSet<String>();
 
-                foreach (var action in this._projects.OrderBy(p => p.Key).SelectMany(p => p.Value).Concat(BuiltInActions.All))
+                foreach (var action in this._projects.OrderBy(p => p.Key).SelectMany(p => p.Value))
                 {
                     if (!String.IsNullOrEmpty(action?.Id) && seen.Add(action.Id))
                     {
@@ -474,6 +477,9 @@ namespace Loupedeck.InstantActionsUnrealPlugin
             public String Project;
             public DateTime FileTime;
             public Int32 Revision = -1;
+            public EngineVersion? Engine;
+            public Int64 LastEventSeq = -1; // -1: not synced yet (old events are skipped, not replayed)
+            public Int32 LevelsRevision = -1;
         }
 
         private static class NativeMethods

@@ -1,6 +1,7 @@
 #include "InstantActionsSubsystem.h"
 
 #include "InstantActionsBuiltIns.h"
+#include "InstantActionsEditorState.h"
 #include "InstantActionsLog.h"
 #include "InstantActionsServer.h"
 #include "InstantActionsSettings.h"
@@ -179,6 +180,12 @@ void UInstantActionsSubsystem::Initialize(FSubsystemCollectionBase& Collection)
 	SettingsChangedHandle = Settings->OnSettingChanged().AddUObject(this, &UInstantActionsSubsystem::HandleSettingsChanged);
 
 	UpdateBridgeState();
+
+	TWeakObjectPtr<UInstantActionsSubsystem> WeakThis(this);
+	EditorState = MakeShared<FInstantActionsEditorState>([WeakThis]() -> TSharedPtr<FInstantActionsServer>
+	{
+		return WeakThis.IsValid() ? WeakThis->Server : nullptr;
+	});
 }
 
 void UInstantActionsSubsystem::Deinitialize()
@@ -188,6 +195,8 @@ void UInstantActionsSubsystem::Deinitialize()
 		Settings->OnSettingChanged().Remove(SettingsChangedHandle);
 	}
 
+	EditorState.Reset();
+
 	if (Server.IsValid())
 	{
 		Server->Shutdown();
@@ -196,6 +205,21 @@ void UInstantActionsSubsystem::Deinitialize()
 
 	RegisteredActions.Empty();
 	Super::Deinitialize();
+}
+
+bool UInstantActionsSubsystem::ExecuteUICommand(const FString& QualifiedCommandNames)
+{
+	const bool bExecuted = FInstantActionsEditorState::ExecuteUICommand(QualifiedCommandNames);
+	if (bExecuted)
+	{
+		OnActionExecuted.Broadcast(QualifiedCommandNames);
+	}
+	return bExecuted;
+}
+
+bool UInstantActionsSubsystem::OpenLevel(const FString& PackageName)
+{
+	return FInstantActionsEditorState::OpenLevel(PackageName);
 }
 
 void UInstantActionsSubsystem::RegisterAction(const FInstantActionInfo& Info, TFunction<void()> Callback)

@@ -9,7 +9,12 @@ Editor Utilities and any callback registered from C++ or Blueprint.
 Supports **UE 4.27** and **UE 5.6+** from one code base. Requires **Windows**, **Logi Options+** with Logi Plugin Service 6.4+
 and the **.NET 10 SDK** (only to build the Logi plugin).
 
-> Status: in development. A hybrid mode (standard Unreal hotkeys without the editor plugin, editor API with it) is planned.
+> Status: in development.
+
+**Hybrid mode.** The Logi plugin works on its own: standard actions send Unreal Editor's default keyboard shortcuts
+(UE 4.27, 5.0–5.7 and 5.8+ differences included; the editor must be the active window). With the InstantActions
+editor plugin installed the same buttons run through the editor API (also in the background) and gain live state,
+MX Master 4 haptics, the Levels folder and your own actions.
 
 ## How it works
 
@@ -120,10 +125,23 @@ In an Editor Utility Blueprint (for example on editor startup): **Get InstantAct
 and connect a Custom Event to Callback. `Unregister Action`, `Execute Action`, `Get All Actions` and the
 `On Action Executed` event are available too.
 
-## Built-in actions
-Play / Stop · Simulate / Stop · Pause / Resume PIE · Save All · Undo · Redo · Focus Selection · Toggle Game View ·
-Move / Rotate / Scale Tool · High-Res Screenshot · Live Coding Compile · Stat FPS · Stat Unit · Output Log ·
-Content Browser · Instant Actions Settings. Turn them off with "Include Built In Actions".
+## Standard actions
+About 90 actions in 9 groups: **Play** (Play/Stop, Simulate, Stop, Pause, Possess/Eject, Mouse Control, Play From Here),
+**File** (Save, Save All, Save As, New/Open Level, Open Asset), **Edit** (Undo, Redo, Cut, Copy, Paste, Duplicate, Delete,
+Rename, Select All/None), **Actors** (Group, Ungroup, Hide/Show, Select by class/children, Snap to Floor, Attach,
+Find in Content Browser, Details), **Viewport** (Focus, Game View, Immersive, Realtime, FPS, Stats, screenshots),
+**Camera** (Perspective/Front/Back/Top/Bottom/Left/Right), **View Modes** (Lit, Unlit, Wireframe, Lit Wireframe,
+lighting and complexity modes), **Transform** (Select/Move/Rotate/Scale, Local/World, grid sizes, snapping, gizmo size),
+**Tools** (Live Coding, Build Lighting/All, Recompile Shaders, Profile GPU, Console, Content Browser/Drawer,
+Output Log, Fullscreen, Stat FPS/Unit, preferences). Default shortcuts come from the engine sources; the plugin picks
+them by the version of the running editor. Each action has its own icon ([Tabler Icons](https://tabler.io/icons), MIT).
+
+With the editor plugin:
+* **Live state on the buttons** — Play turns into Stop, Pause and Live Coding light up while active, the current gizmo
+  tool, view mode, camera, Game View, Realtime and other toggles are highlighted.
+* **Haptics (MX Master 4)** — Play started/stopped, Live Coding succeeded/failed, a new error in the log. Waveforms can be
+  changed in Logi Options+.
+* **Levels folder** — the project's maps; the open one is highlighted, a press opens a level (asking to save first).
 
 ## Debugging
 * `InstantActions.List` prints the actions and the bridge port to the Output Log; `InstantActions.Run <id>` runs one.

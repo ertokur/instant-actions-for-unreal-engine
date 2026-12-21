@@ -3,9 +3,10 @@ namespace Loupedeck.InstantActionsUnrealPlugin
     using System;
     using System.Collections.Concurrent;
     using System.IO;
+    using System.Linq;
 
-    // One dynamic command whose parameters are the Unreal actions. Each parameter shows up in
-    // Logi Options+ as a separate action (grouped by its folder) that can be dropped on the Actions Ring.
+    // Your own actions from the InstantActions editor plugin (project settings, C++ and Blueprint),
+    // one parameter each. The standard editor actions live in EditorActionCommand.
     public class UnrealActionCommand : PluginDynamicCommand
     {
         private readonly ConcurrentDictionary<String, BitmapImage> _icons = new ConcurrentDictionary<String, BitmapImage>();
@@ -14,9 +15,8 @@ namespace Loupedeck.InstantActionsUnrealPlugin
         public UnrealActionCommand()
             : base()
         {
-            this.DisplayName = "Instant Action";
+            this.DisplayName = "Custom Action";
             this.GroupName = "Instant Actions";
-            PluginLog.Info("UnrealActionCommand created");
         }
 
         private UnrealBridge Bridge => (this.Plugin as InstantActionsUnrealPlugin)?.Bridge;
@@ -55,12 +55,13 @@ namespace Loupedeck.InstantActionsUnrealPlugin
         protected override BitmapImage GetCommandImage(String actionParameter, PluginImageSize imageSize)
         {
             var bridge = this.Bridge;
-            if (bridge == null || !bridge.TryGetAction(actionParameter, out var action) || String.IsNullOrEmpty(action.Icon))
+            if (bridge == null || !bridge.TryGetAction(actionParameter, out var action))
             {
                 return base.GetCommandImage(actionParameter, imageSize);
             }
 
-            return this._icons.GetOrAdd(action.Icon, LoadIcon) ?? base.GetCommandImage(actionParameter, imageSize);
+            var custom = String.IsNullOrEmpty(action.Icon) ? null : this._icons.GetOrAdd(action.Icon, LoadIcon);
+            return custom ?? IconRenderer.Render("bolt", bridge.Status.Connected ? IconRenderer.Normal : IconRenderer.Dim, imageSize);
         }
 
         private static BitmapImage LoadIcon(String path)
@@ -95,13 +96,14 @@ namespace Loupedeck.InstantActionsUnrealPlugin
             {
                 this._icons.Clear();
                 this.RemoveAllParameters();
-                foreach (var action in bridge.GetActions())
+                // "ue.*" built-ins of the editor plugin are part of the EditorActionCommand catalog.
+                foreach (var action in bridge.GetActions().Where(a => !a.Id.StartsWith("ue.", StringComparison.Ordinal)))
                 {
                     this.AddParameter(action.Id, action.Name, String.IsNullOrEmpty(action.Group) ? "Custom" : action.Group);
                 }
 
                 this.ParametersChanged();
-                PluginLog.Info($"Published {this.GetParameters().Length} Unreal actions to Logi Options+");
+                PluginLog.Info($"Published {this.GetParameters().Length} custom Unreal actions to Logi Options+");
             }
         }
     }

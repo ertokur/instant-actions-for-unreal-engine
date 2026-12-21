@@ -9,8 +9,12 @@
 Поддерживаются **UE 4.27** и **UE 5.6+** (один исходный код). Нужны **Windows**, **Logi Options+** с Logi Plugin Service 6.4+
 и **.NET 10 SDK** (только для сборки Logi-плагина).
 
-> Статус: в разработке. Запланирован гибридный режим: без плагина в редакторе работают стандартные горячие клавиши Unreal,
-> с ним — API редактора.
+> Статус: в разработке.
+
+**Гибридный режим.** Logi-плагин работает и сам по себе: стандартные действия нажимают горячие клавиши Unreal Editor по
+умолчанию (с учётом различий UE 4.27, 5.0–5.7 и 5.8+; окно редактора должно быть активным). Если установлен плагин
+редактора InstantActions, те же кнопки работают через API редактора (в том числе в фоне), показывают состояние,
+дают вибрацию MX Master 4, папку уровней и ваши собственные действия.
 
 ## Как это устроено
 
@@ -121,10 +125,23 @@ if (UInstantActionsSubsystem* Ring = GEditor->GetEditorSubsystem<UInstantActions
 в Callback подключи Custom Event. Также доступны `Unregister Action`, `Execute Action`, `Get All Actions`
 и событие `On Action Executed`.
 
-## Встроенные действия
-Play / Stop · Simulate / Stop · Pause / Resume PIE · Save All · Undo · Redo · Focus Selection · Toggle Game View ·
-Move / Rotate / Scale Tool · High-Res Screenshot · Live Coding Compile · Stat FPS · Stat Unit · Output Log ·
-Content Browser · Instant Actions Settings. Отключаются галкой «Include Built In Actions».
+## Стандартные действия
+Около 90 действий в 9 группах: **Play** (Play/Stop, Simulate, Stop, Pause, Possess/Eject, Mouse Control, Play From Here),
+**File** (Save, Save All, Save As, New/Open Level, Open Asset), **Edit** (Undo, Redo, Cut, Copy, Paste, Duplicate, Delete,
+Rename, Select All/None), **Actors** (Group, Ungroup, Hide/Show, выбор по классу и потомкам, Snap to Floor, Attach,
+Find in Content Browser, Details), **Viewport** (Focus, Game View, Immersive, Realtime, FPS, Stats, скриншоты),
+**Camera** (Perspective/Front/Back/Top/Bottom/Left/Right), **View Modes** (Lit, Unlit, Wireframe, Lit Wireframe,
+режимы освещения и сложности), **Transform** (Select/Move/Rotate/Scale, Local/World, размер сетки, привязка, размер гизмо),
+**Tools** (Live Coding, Build Lighting/All, Recompile Shaders, Profile GPU, консоль, Content Browser/Drawer, Output Log,
+Fullscreen, Stat FPS/Unit, настройки). Сочетания по умолчанию взяты из исходников движка; плагин выбирает их по версии
+запущенного редактора. У каждого действия своя иконка ([Tabler Icons](https://tabler.io/icons), MIT).
+
+С плагином редактора:
+* **Состояние на кнопках** — Play превращается в Stop, Pause и Live Coding подсвечиваются, пока активны, подсвечены
+  текущий инструмент, режим отображения, ракурс камеры, Game View, Realtime и другие переключатели.
+* **Вибрация (MX Master 4)** — старт и стоп Play, успешная и неудачная сборка Live Coding, новая ошибка в логе. Рисунки
+  вибрации меняются в Logi Options+.
+* **Папка Levels** — уровни проекта; открытый подсвечен, нажатие открывает уровень (с предложением сохранить изменения).
 
 ## Отладка
 * `InstantActions.List` — список действий и порт моста в Output Log; `InstantActions.Run <id>` — запустить действие.

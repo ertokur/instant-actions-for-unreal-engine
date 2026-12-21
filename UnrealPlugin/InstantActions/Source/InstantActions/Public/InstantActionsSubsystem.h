@@ -58,7 +58,19 @@ public:
 	/** Re-sends the action list to the bridge. Called automatically. */
 	void RefreshActions();
 
+	/**
+	 * Runs an editor UI command by its binding context and name, e.g. "LevelEditor.Save" or
+	 * "EditorViewport.LitMode". Alternatives can be separated by '|'. Returns false when no
+	 * editor command list could execute it.
+	 */
+	bool ExecuteUICommand(const FString& QualifiedCommandNames);
+
+	/** Opens a level by package name (e.g. /Game/Maps/Main), asking to save modified packages first. */
+	bool OpenLevel(const FString& PackageName);
+
 private:
+	/** Editor status, events and levels for the Logi plugin (InstantActionsEditorState.cpp). */
+	TSharedPtr<class FInstantActionsEditorState> EditorState;
 	struct FRegisteredAction
 	{
 		FInstantActionInfo Info;

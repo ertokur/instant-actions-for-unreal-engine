@@ -1,0 +1,13 @@
+# Haptic waveforms for MX Master 4, per event raised by InstantActionsUnrealPlugin.cs.
+# Users can change them in Logi Options+.
+haptics:
+  pieStarted:
+    DEFAULT: sharp_state_change
+  pieStopped:
+    DEFAULT: damp_state_change
+  compileSucceeded:
+    DEFAULT: completed
+  compileFailed:
+    DEFAULT: angry_alert
+  logError:
+    DEFAULT: knock

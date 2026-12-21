@@ -4,6 +4,7 @@
 #include "InstantActionsSubsystem.h"
 
 #include "Async/Async.h"
+#include "Async/Future.h"
 #include "Common/TcpSocketBuilder.h"
 #include "Dom/JsonObject.h"
 #include "Editor.h"
@@ -122,6 +123,40 @@ void FInstantActionsServer::SetActions(const FString& ActionsJsonArray)
 	}
 }
 
+void FInstantActionsServer::SetStatus(const FString& StatusJsonObject)
+{
+	FScopeLock Lock(&ActionsLock);
+	StatusJson = StatusJsonObject;
+}
+
+void FInstantActionsServer::SetLevels(const FString& LevelsJsonArray)
+{
+	FScopeLock Lock(&ActionsLock);
+	if (LevelsJson != LevelsJsonArray)
+	{
+		LevelsJson = LevelsJsonArray;
+		++LevelsRevision;
+	}
+}
+
+void FInstantActionsServer::PushEvent(const FString& Name)
+{
+	FScopeLock Lock(&ActionsLock);
+	Events.Emplace(++EventSeq, Name);
+	while (Events.Num() > 32)
+	{
+		Events.RemoveAt(0);
+	}
+}
+
+bool FInstantActionsServer::GetWatchedCommands(TArray<FString>& OutCommands) const
+{
+	FScopeLock Lock(&ActionsLock);
+	OutCommands = WatchedCommands.Array();
+	// Status is only computed while a client asked for it recently.
+	return FPlatformTime::Seconds() - LastStatusRequestTime < 5.0;
+}
+
 uint32 FInstantActionsServer::Run()
 {
 	ISocketSubsystem* SocketSubsystem = ISocketSubsystem::Get(PLATFORM_SOCKETSUBSYSTEM);
@@ -185,10 +220,88 @@ void FInstantActionsServer::HandleClient(FSocket* Client)
 		{
 			FScopeLock Lock(&ActionsLock);
 			Obj->SetNumberField(TEXT("revision"), Revision);
+			Obj->SetNumberField(TEXT("levelsRevision"), LevelsRevision);
+			Obj->SetNumberField(TEXT("eventSeq"), static_cast<double>(EventSeq));
 		}
 		Obj->SetNumberField(TEXT("pid"), FPlatformProcess::GetCurrentProcessId());
 		Obj->SetStringField(TEXT("project"), FApp::GetProjectName());
 		SendLine(Client, ToJson(Obj));
+	}
+	else if (Cmd == TEXT("status"))
+	{
+		// The client tells which editor commands it wants check states for; the game thread
+		// computes them on its next status tick (only while someone is asking).
+		const TArray<TSharedPtr<FJsonValue>>* Commands = nullptr;
+		double Since = 0;
+		Request->TryGetNumberField(TEXT("since"), Since);
+
+		FString Response;
+		{
+			FScopeLock Lock(&ActionsLock);
+			if (Request->TryGetArrayField(TEXT("commands"), Commands))
+			{
+				WatchedCommands.Reset();
+				for (const TSharedPtr<FJsonValue>& Value : *Commands)
+				{
+					WatchedCommands.Add(Value->AsString());
+				}
+			}
+			LastStatusRequestTime = FPlatformTime::Seconds();
+
+			FString EventsJson;
+			for (const TPair<int64, FString>& Event : Events)
+			{
+				if (Event.Key > static_cast<int64>(Since))
+				{
+					EventsJson += FString::Printf(TEXT("%s{\"seq\":%lld,\"name\":\"%s\"}"), EventsJson.IsEmpty() ? TEXT("") : TEXT(","), Event.Key, *Event.Value);
+				}
+			}
+
+			Response = FString::Printf(TEXT("{\"ok\":true,\"eventSeq\":%lld,\"levelsRevision\":%d,\"status\":%s,\"events\":[%s]}"),
+				EventSeq, LevelsRevision, StatusJson.IsEmpty() ? TEXT("{}") : *StatusJson, *EventsJson);
+		}
+		SendLine(Client, Response);
+	}
+	else if (Cmd == TEXT("levels"))
+	{
+		FString Response;
+		{
+			FScopeLock Lock(&ActionsLock);
+			Response = FString::Printf(TEXT("{\"ok\":true,\"revision\":%d,\"levels\":%s}"), LevelsRevision, LevelsJson.IsEmpty() ? TEXT("[]") : *LevelsJson);
+		}
+		SendLine(Client, Response);
+	}
+	else if (Cmd == TEXT("run") && (Request->HasField(TEXT("uiCommand")) || Request->HasField(TEXT("level"))))
+	{
+		// Synchronous: the client falls back to a keyboard shortcut when the editor cannot run the command.
+		FString UiCommand, Level;
+		Request->TryGetStringField(TEXT("uiCommand"), UiCommand);
+		Request->TryGetStringField(TEXT("level"), Level);
+
+		TSharedRef<TPromise<bool>, ESPMode::ThreadSafe> Promise = MakeShared<TPromise<bool>, ESPMode::ThreadSafe>();
+		TFuture<bool> Future = Promise->GetFuture();
+		AsyncTask(ENamedThreads::GameThread, [UiCommand, Level, Promise]()
+		{
+			bool bResult = false;
+			if (GEditor)
+			{
+				if (UInstantActionsSubsystem* Subsystem = GEditor->GetEditorSubsystem<UInstantActionsSubsystem>())
+				{
+					bResult = Level.IsEmpty() ? Subsystem->ExecuteUICommand(UiCommand) : Subsystem->OpenLevel(Level);
+				}
+			}
+			Promise->SetValue(bResult);
+		});
+
+		// A modal dialog can hold the game thread; report "pending" rather than letting the client double-fire a shortcut.
+		if (Future.WaitFor(FTimespan::FromSeconds(1.5)))
+		{
+			SendLine(Client, Future.Get() ? TEXT("{\"ok\":true,\"executed\":true}") : TEXT("{\"ok\":true,\"executed\":false}"));
+		}
+		else
+		{
+			SendLine(Client, TEXT("{\"ok\":true,\"executed\":true,\"pending\":true}"));
+		}
 	}
 	else if (Cmd == TEXT("list"))
 	{

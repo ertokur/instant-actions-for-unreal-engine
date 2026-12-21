@@ -22,7 +22,14 @@ supportedDevices:
     - LoupedeckPlusFamily
 
 pluginCapabilities:
+    # Application plugin bound to Unreal Editor (see UnrealEditorApplication).
     - HasApplication
+
+    # Without the editor plugin, actions send Unreal Editor's default keyboard shortcuts.
+    - ActivatesApplication
+
+    # Haptic events for MX Master 4 (events/extra/eventMapping.yaml).
+    - HasHapticMapping
 
 # Same mechanism as the official VS Code plugin: actions follow Unreal Editor (UE4Editor.exe / UnrealEditor*.exe).
 applicationPatterns:
