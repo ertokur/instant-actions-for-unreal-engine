@@ -6,3 +6,6 @@ LogiPlugin/src/obj/
 UnrealPlugin/**/Binaries/
 UnrealPlugin/**/Intermediate/
 .vs/
+
+# Private notes (publishing plans etc.), never committed
+docs/
