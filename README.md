@@ -40,25 +40,17 @@ Mouse → Actions Ring (Options+) → Logi Plugin Service
 ## Installation
 
 ### 1. Unreal Editor plugin
-Build ready-to-use binaries:
+**C++ project:** copy `UnrealPlugin\InstantActions` into `<Project>\Plugins\` and let Unreal build it.
+
+**Prebuilt binaries** (for Blueprint-only projects or an engine-wide install), built with Unreal's own tool:
 
 ```powershell
-.\Scripts\BuildUnrealPlugin.ps1 -Engines 4.27,5.6
+& "C:\Program Files\Epic Games\UE_5.6\Engine\Build\BatchFiles\RunUAT.bat" BuildPlugin -Plugin="<repo>\UnrealPlugin\InstantActions\InstantActions.uplugin" -Package="<output>\InstantActions" -TargetPlatforms=Win64 -Rocket
 ```
 
-Output: `Build\UE_<version>\InstantActions`.
-
-**Option A — into the engine (all projects of that version):**
-
-```powershell
-.\Scripts\Install-UnrealPlugin.ps1 -Engine 4.27
-.\Scripts\Install-UnrealPlugin.ps1 -Engine 4.27 -Uninstall   # remove
-```
-
-The plugin goes to `Engine\Plugins\Marketplace\InstantActions` and is enabled in every project (`EnabledByDefault`).
-
-**Option B — into one project:** copy that folder to `<Project>\Plugins\InstantActions` (skip `Intermediate`), or copy
-`UnrealPlugin\InstantActions` into `Plugins` of a C++ project and let Unreal build it. Check Edit → Plugins → "Instant Actions".
+Copy the output folder to `<Project>\Plugins\InstantActions` (skip `Intermediate`), or to
+`Engine\Plugins\Marketplace\InstantActions` for every project of that engine version (then set `"EnabledByDefault": true`
+in the `.uplugin`). Check Edit → Plugins → "Instant Actions".
 
 ### 2. Logi plugin
 For development (the build is linked through a `.link` file):
@@ -135,8 +127,6 @@ Content Browser · Instant Actions Settings. Turn them off with "Include Built I
 
 ## Debugging
 * `InstantActions.List` prints the actions and the bridge port to the Output Log; `InstantActions.Run <id>` runs one.
-* `.\Scripts\Test-Bridge.ps1` talks to running editors exactly like the Logi plugin;
-  `.\Scripts\Test-Bridge.ps1 -Run ue.edit.save_all` runs an action.
 * Logi plugin log: `%LOCALAPPDATA%\Logi\LogiPluginService\Logs\plugin_logs\InstantActionsUnreal.log`.
 * Unreal log category: `LogInstantActions`.
 
@@ -148,7 +138,6 @@ Turn it off with "Enable Bridge".
 ```
 LogiPlugin/                    Logi Options+ plugin (Logi Actions SDK, C#, .NET 10)
 UnrealPlugin/InstantActions/   Unreal Editor plugin (C++, UE 4.27 / 5.x)
-Scripts/                       build, install and test scripts
 ```
 
 ## Trademarks

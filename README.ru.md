@@ -41,26 +41,17 @@
 ## Установка
 
 ### 1. Плагин для Unreal Editor
-Готовые сборки создаются скриптом:
+**Проект с C++-кодом:** скопируй `UnrealPlugin\InstantActions` в `<Проект>\Plugins\`, и Unreal соберёт его сам.
+
+**Готовые бинарники** (для проектов только на Blueprint или установки в движок) собираются штатным инструментом Unreal:
 
 ```powershell
-.\Scripts\BuildUnrealPlugin.ps1 -Engines 4.27,5.6
+& "C:\Program Files\Epic Games\UE_5.6\Engine\Build\BatchFiles\RunUAT.bat" BuildPlugin -Plugin="<репозиторий>\UnrealPlugin\InstantActions\InstantActions.uplugin" -Package="<папка>\InstantActions" -TargetPlatforms=Win64 -Rocket
 ```
 
-Результат: `Build\UE_<версия>\InstantActions`.
-
-**Вариант А — в движок (для всех проектов этой версии):**
-
-```powershell
-.\Scripts\Install-UnrealPlugin.ps1 -Engine 4.27
-.\Scripts\Install-UnrealPlugin.ps1 -Engine 4.27 -Uninstall   # удалить
-```
-
-Плагин ставится в `Engine\Plugins\Marketplace\InstantActions` и включается во всех проектах (`EnabledByDefault`).
-
-**Вариант Б — в один проект:** скопируй эту папку в `<Проект>\Plugins\InstantActions` (папку `Intermediate` можно не
-копировать) или скопируй `UnrealPlugin\InstantActions` в `Plugins` проекта с C++-кодом, и Unreal соберёт его сам.
-Проверь в Edit → Plugins → «Instant Actions».
+Скопируй полученную папку в `<Проект>\Plugins\InstantActions` (папку `Intermediate` можно не копировать) или в
+`Engine\Plugins\Marketplace\InstantActions`, чтобы плагин был во всех проектах этой версии движка (тогда добавь
+`"EnabledByDefault": true` в `.uplugin`). Проверь в Edit → Plugins → «Instant Actions».
 
 ### 2. Logi-плагин
 Для разработки (сборка подключается через файл `.link`):
@@ -137,8 +128,6 @@ Content Browser · Instant Actions Settings. Отключаются галкой
 
 ## Отладка
 * `InstantActions.List` — список действий и порт моста в Output Log; `InstantActions.Run <id>` — запустить действие.
-* `.\Scripts\Test-Bridge.ps1` опрашивает запущенные редакторы так же, как Logi-плагин;
-  `.\Scripts\Test-Bridge.ps1 -Run ue.edit.save_all` выполняет действие.
 * Лог Logi-плагина: `%LOCALAPPDATA%\Logi\LogiPluginService\Logs\plugin_logs\InstantActionsUnreal.log`.
 * Категория лога Unreal: `LogInstantActions`.
 
@@ -150,7 +139,6 @@ Content Browser · Instant Actions Settings. Отключаются галкой
 ```
 LogiPlugin/                    плагин для Logi Options+ (Logi Actions SDK, C#, .NET 10)
 UnrealPlugin/InstantActions/   плагин для Unreal Editor (C++, UE 4.27 / 5.x)
-Scripts/                       скрипты сборки, установки и проверки
 ```
 
 ## Товарные знаки
