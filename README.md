@@ -149,7 +149,6 @@ Turn it off with "Enable Bridge".
 LogiPlugin/                    Logi Options+ plugin (Logi Actions SDK, C#, .NET 10)
 UnrealPlugin/InstantActions/   Unreal Editor plugin (C++, UE 4.27 / 5.x)
 Scripts/                       build, install and test scripts
-assets/icon/                   plugin icon sources
 ```
 
 ## Trademarks

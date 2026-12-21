@@ -151,7 +151,6 @@ Content Browser · Instant Actions Settings. Отключаются галкой
 LogiPlugin/                    плагин для Logi Options+ (Logi Actions SDK, C#, .NET 10)
 UnrealPlugin/InstantActions/   плагин для Unreal Editor (C++, UE 4.27 / 5.x)
 Scripts/                       скрипты сборки, установки и проверки
-assets/icon/                   исходники иконки плагина
 ```
 
 ## Товарные знаки
