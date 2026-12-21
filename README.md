@@ -2,9 +2,9 @@
 
 # Instant Actions for Unreal Engine
 
-A Logi Options+ plugin plus an Unreal Editor plugin that put Unreal Editor actions on the **Actions Ring** of Logitech mice
-such as the MX Master 4: Play/Stop, Save All, Live Coding, console commands, Python, Editor Utilities and any callback
-registered from C++ or Blueprint.
+A Logi Options+ plugin plus an Unreal Editor plugin that put Unreal Editor actions on the Logitech **Actions Ring** —
+on any Logitech device that supports it in Logi Options+: Play/Stop, Save All, Live Coding, console commands, Python,
+Editor Utilities and any callback registered from C++ or Blueprint.
 
 Supports **UE 4.27** and **UE 5.6+** from one code base. Requires **Windows**, **Logi Options+** with Logi Plugin Service 6.4+
 and the **.NET 10 SDK** (only to build the Logi plugin).

@@ -2,9 +2,9 @@
 
 # Instant Actions for Unreal Engine
 
-Плагин для Logi Options+ и плагин для Unreal Editor, которые выводят действия редактора на **Actions Ring** мышей Logitech,
-например MX Master 4: Play/Stop, Save All, Live Coding, консольные команды, Python, Editor Utility и любые колбэки,
-зарегистрированные из C++ или Blueprint.
+Плагин для Logi Options+ и плагин для Unreal Editor, которые выводят действия редактора на **Actions Ring** Logitech —
+на любом устройстве Logitech, где Logi Options+ поддерживает Actions Ring: Play/Stop, Save All, Live Coding,
+консольные команды, Python, Editor Utility и любые колбэки, зарегистрированные из C++ или Blueprint.
 
 Поддерживаются **UE 4.27** и **UE 5.6+** (один исходный код). Нужны **Windows**, **Logi Options+** с Logi Plugin Service 6.4+
 и **.NET 10 SDK** (только для сборки Logi-плагина).
