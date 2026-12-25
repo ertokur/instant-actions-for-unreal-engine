@@ -11,7 +11,10 @@ namespace Loupedeck.InstantActionsUnrealPlugin
     //  * otherwise -> the default keyboard shortcut of the running engine version is sent.
     public class EditorActionCommand : PluginDynamicCommand
     {
+        private static readonly TimeSpan HintInterval = TimeSpan.FromSeconds(5);
+
         private EngineVersion _version = EngineVersion.Default;
+        private DateTime _lastHint = DateTime.MinValue;
 
         public EditorActionCommand()
             : base()
@@ -21,7 +24,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
 
             foreach (var action in EditorCatalog.All)
             {
-                var parameter = this.AddParameter(action.Id, action.Name, action.Group);
+                var parameter = this.AddParameter(action.Id, action.Name, action.DisplayGroup);
                 parameter.Description = action.Description ?? Describe(action);
             }
         }
@@ -96,7 +99,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
             }
 
             // Grey when it can neither reach the editor plugin nor fall back to a shortcut.
-            if (!status.Connected && action.NeedsEditorPlugin(this._version))
+            if (!status.Connected && this.ResolveShortcut(action) == null)
             {
                 color = IconRenderer.Dim;
             }
@@ -127,7 +130,12 @@ namespace Loupedeck.InstantActionsUnrealPlugin
                         return;
                     }
 
-                    this._version = bridge.CurrentEngineVersion();
+                    var version = bridge.CurrentEngineVersion();
+                    if (!version.Equals(this._version))
+                    {
+                        this._version = version;
+                        this.ActionImageChanged(); // shortcuts differ between engine versions
+                    }
                 }
 
                 this.SendShortcut(action);
@@ -138,29 +146,28 @@ namespace Loupedeck.InstantActionsUnrealPlugin
             }
         }
 
-        private void SendShortcut(CatalogAction action)
+        // The shortcut to send, or null when the action can only run through the editor plugin.
+        // Respects shortcuts the user changed, added or removed in Unreal's Keyboard Shortcuts settings.
+        private String ResolveShortcut(CatalogAction action)
         {
-            var shortcut = action.ShortcutFor(this._version);
-
-            // Respect shortcuts the user changed (or removed) in Unreal's Keyboard Shortcuts settings.
             foreach (var command in (action.UiCommand ?? "").Split('|', StringSplitOptions.RemoveEmptyEntries))
             {
                 if (UserKeyBindings.TryGetOverride(this._version, command, out var userShortcut))
                 {
-                    if (userShortcut == null)
-                    {
-                        PluginLog.Info($"'{action.Name}' has no shortcut in Unreal (removed by the user); nothing sent.");
-                        return;
-                    }
-
-                    shortcut = userShortcut;
-                    break;
+                    return userShortcut;
                 }
             }
 
+            return action.ShortcutFor(this._version);
+        }
+
+        private void SendShortcut(CatalogAction action)
+        {
+            var shortcut = this.ResolveShortcut(action);
             if (shortcut == null)
             {
-                PluginLog.Warning($"'{action.Name}' has no default shortcut in UE {this._version}; install the InstantActions editor plugin to use it.");
+                PluginLog.Info($"'{action.Name}' has no shortcut in UE {this._version} and did not run through the editor plugin.");
+                this.ShowHint(action);
                 return;
             }
 
@@ -174,11 +181,27 @@ namespace Loupedeck.InstantActionsUnrealPlugin
             this.Plugin.ClientApplication.SendKeyboardShortcut(key, modifiers);
         }
 
+        // Tells the user why nothing happened (a Windows notification).
+        private void ShowHint(CatalogAction action)
+        {
+            var now = DateTime.UtcNow;
+            if (now - this._lastHint < HintInterval)
+            {
+                return;
+            }
+
+            this._lastHint = now;
+            var text = this.Bridge?.Status.Connected == true
+                ? "This action is not available in Unreal Editor right now."
+                : "Install the Instant Actions plugin in Unreal Engine, or assign a shortcut to this command in Unreal's Editor Preferences.";
+            this.NativeApi?.GetNativeGui()?.ShowBalloonTip(action.Name, text, BalloonTipIcon.Info);
+        }
+
         private void OnStatusChanged()
         {
             foreach (var action in EditorCatalog.All)
             {
-                if (action.State != StateKind.None || action.NeedsEditorPlugin(this._version))
+                if (action.State != StateKind.None || action.ShortcutFor(this._version) == null)
                 {
                     this.ActionImageChanged(action.Id);
                 }

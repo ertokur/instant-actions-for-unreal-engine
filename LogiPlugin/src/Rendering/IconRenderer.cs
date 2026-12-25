@@ -8,11 +8,11 @@ namespace Loupedeck.InstantActionsUnrealPlugin
     // Draws a Tabler outline icon (embedded in the assembly, MIT licence) in a given colour.
     internal static class IconRenderer
     {
-        public const String Normal = "#E8EAED";
+        public const String Normal = "#FFFFFF";
         public const String Active = "#3DA9FC";
         public const String Warning = "#FFB020";
         public const String Danger = "#FF5C5C";
-        public const String Dim = "#6B7078";
+        public const String Dim = "#8A9099";
 
         private static readonly Assembly Assembly = typeof(IconRenderer).Assembly;
         private static readonly ConcurrentDictionary<String, String> Svgs = new ConcurrentDictionary<String, String>();
