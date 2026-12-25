@@ -30,6 +30,7 @@ public class InstantActions : ModuleRules
 			"UMGEditor",
 			"MainFrame",
 			"AssetRegistry",
+			"ContentBrowser",
 		});
 
 		if (Target.Platform == UnrealTargetPlatform.Win64)

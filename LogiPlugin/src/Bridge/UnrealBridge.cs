@@ -7,7 +7,6 @@ namespace Loupedeck.InstantActionsUnrealPlugin
     using System.Linq;
     using System.Net;
     using System.Net.Sockets;
-    using System.Runtime.InteropServices;
     using System.Text;
     using System.Text.Json;
     using System.Threading;
@@ -26,8 +25,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
         private const Int32 ConnectTimeoutMs = 300;
         private const Int32 IoTimeoutMs = 1500;
 
-        private readonly String _instancesDir = Path.Combine(
-            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "InstantActionsUnreal", "instances");
+        private readonly String _instancesDir = Path.Combine(EditorPaths.UserSettings, "InstantActionsUnreal", "instances");
 
         private readonly String _cacheFile;
         private readonly Object _lock = new Object();
@@ -452,22 +450,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
             }
         }
 
-        private static Int32 GetForegroundProcessId()
-        {
-            if (!OperatingSystem.IsWindows())
-            {
-                return 0;
-            }
-
-            var hwnd = NativeMethods.GetForegroundWindow();
-            if (hwnd == IntPtr.Zero)
-            {
-                return 0;
-            }
-
-            NativeMethods.GetWindowThreadProcessId(hwnd, out var pid);
-            return (Int32)pid;
-        }
+        private static Int32 GetForegroundProcessId() => ForegroundApplication.GetProcessId();
 
         private sealed class EditorInstance
         {
@@ -480,15 +463,8 @@ namespace Loupedeck.InstantActionsUnrealPlugin
             public EngineVersion? Engine;
             public Int64 LastEventSeq = -1; // -1: not synced yet (old events are skipped, not replayed)
             public Int32 LevelsRevision = -1;
-        }
-
-        private static class NativeMethods
-        {
-            [DllImport("user32.dll")]
-            public static extern IntPtr GetForegroundWindow();
-
-            [DllImport("user32.dll")]
-            public static extern UInt32 GetWindowThreadProcessId(IntPtr hWnd, out UInt32 processId);
+            public Int32 ListsRevision = -1;
+            public readonly Dictionary<String, IReadOnlyList<ListItem>> Lists = new Dictionary<String, IReadOnlyList<ListItem>>();
         }
     }
 }

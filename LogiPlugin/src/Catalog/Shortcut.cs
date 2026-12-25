@@ -13,6 +13,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
             ["Space"] = VirtualKeyCode.Space,
             ["End"] = VirtualKeyCode.End,
             ["Delete"] = VirtualKeyCode.Delete,
+            ["Backspace"] = VirtualKeyCode.Back,
             ["Tab"] = VirtualKeyCode.Tab,
             ["`"] = VirtualKeyCode.Oem3,
             ["["] = VirtualKeyCode.Oem4,
@@ -40,6 +41,10 @@ namespace Loupedeck.InstantActionsUnrealPlugin
                 switch (tokens[i].Trim().ToLowerInvariant())
                 {
                     case "ctrl":
+                        // Unreal swaps Control and Command on macOS: its "Ctrl" is the Command key there.
+                        modifiers |= OperatingSystem.IsMacOS() ? ModifierKey.Command : ModifierKey.Control;
+                        break;
+                    case "macctrl":
                         modifiers |= ModifierKey.Control;
                         break;
                     case "alt":

@@ -29,14 +29,22 @@ namespace Loupedeck.InstantActionsUnrealPlugin
         }
 
         // <Engine>\Binaries\Win64\UnrealEditor.exe -> <Engine>\Build\Build.version
+        // <Engine>/Binaries/Mac/UnrealEditor.app/Contents/MacOS/UnrealEditor -> <Engine>/Build/Build.version
         public static EngineVersion? FromEditorExecutable(String exePath)
         {
             try
             {
-                var win64 = Path.GetDirectoryName(exePath);
-                var engine = Path.GetDirectoryName(Path.GetDirectoryName(win64));
-                var file = Path.Combine(engine ?? "", "Build", "Build.version");
-                if (!File.Exists(file))
+                String file = null;
+                for (var dir = Path.GetDirectoryName(exePath); !String.IsNullOrEmpty(dir); dir = Path.GetDirectoryName(dir))
+                {
+                    if (Path.GetFileName(dir).Equals("Binaries", StringComparison.OrdinalIgnoreCase))
+                    {
+                        file = Path.Combine(Path.GetDirectoryName(dir) ?? "", "Build", "Build.version");
+                        break;
+                    }
+                }
+
+                if (file == null || !File.Exists(file))
                 {
                     return null;
                 }

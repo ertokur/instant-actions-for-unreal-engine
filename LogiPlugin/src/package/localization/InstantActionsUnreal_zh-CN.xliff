@@ -161,6 +161,14 @@
             <source>UE 5: Ctrl+Alt+Shift+S. With the editor plugin it runs through the editor and shows live state.</source>
             <target state="translated">UE 5: Ctrl+Alt+Shift+S. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
           </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.toggle_favorite" translate="yes">
+            <source>Add to Favorites</source>
+            <target state="translated">添加到收藏夹</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.toggle_favorite###description" translate="yes">
+            <source>Adds the assets selected in the Content Browser to the Favorites folder, or removes them. Needs the InstantActions editor plugin.</source>
+            <target state="translated">将内容浏览器中选中的资产添加到收藏夹或从中移除。需要 InstantActions 编辑器插件。</target>
+          </trans-unit>
           <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.undo" translate="yes">
             <source>Undo</source>
             <target state="translated">撤销</target>
@@ -997,6 +1005,22 @@
             <source>UE 4.27: Ctrl+Alt+F11, UE 5: Ctrl+Alt+F11. With the editor plugin it runs through the editor and shows live state.</source>
             <target state="translated">UE 4.27: Ctrl+Alt+F11, UE 5: Ctrl+Alt+F11. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
           </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.compile_status" translate="yes">
+            <source>Compile Status</source>
+            <target state="translated">编译状态</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.compile_status###description" translate="yes">
+            <source>Shows whether the last Live Coding or Blueprint compilation succeeded. A press starts Live Coding.</source>
+            <target state="translated">显示最近一次实时代码编译或蓝图编译是否成功。按下可启动实时代码编译。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.log_errors" translate="yes">
+            <source>Log Errors</source>
+            <target state="translated">日志错误</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.log_errors###description" translate="yes">
+            <source>Counts the errors written to the log. A press opens the Output Log and resets the counter. Needs the InstantActions editor plugin.</source>
+            <target state="translated">统计写入日志的错误。按下可打开输出日志并重置计数器。需要 InstantActions 编辑器插件。</target>
+          </trans-unit>
           <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.build_lighting" translate="yes">
             <source>Build Lighting</source>
             <target state="translated">构建光照</target>
@@ -1130,20 +1154,291 @@
             <target state="translated">Instant Actions 设置</target>
           </trans-unit>
         </group>
+        <group id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand">
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___levels.1" translate="yes">
+            <source>Level 1</source>
+            <target state="translated">关卡 1</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___levels.1###description" translate="yes">
+            <source>Open a level of the current project. Needs the InstantActions editor plugin.</source>
+            <target state="translated">打开当前项目的关卡。需要编辑器插件 InstantActions。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___levels.2" translate="yes">
+            <source>Level 2</source>
+            <target state="translated">关卡 2</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___levels.3" translate="yes">
+            <source>Level 3</source>
+            <target state="translated">关卡 3</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___levels.4" translate="yes">
+            <source>Level 4</source>
+            <target state="translated">关卡 4</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___levels.5" translate="yes">
+            <source>Level 5</source>
+            <target state="translated">关卡 5</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___levels.6" translate="yes">
+            <source>Level 6</source>
+            <target state="translated">关卡 6</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___levels.7" translate="yes">
+            <source>Level 7</source>
+            <target state="translated">关卡 7</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___levels.8" translate="yes">
+            <source>Level 8</source>
+            <target state="translated">关卡 8</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___recent.1" translate="yes">
+            <source>Recent Asset 1</source>
+            <target state="translated">最近的资产 1</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___recent.1###description" translate="yes">
+            <source>Open an asset you worked on recently. Needs the InstantActions editor plugin.</source>
+            <target state="translated">打开最近使用的资产。需要 InstantActions 编辑器插件。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___recent.2" translate="yes">
+            <source>Recent Asset 2</source>
+            <target state="translated">最近的资产 2</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___recent.3" translate="yes">
+            <source>Recent Asset 3</source>
+            <target state="translated">最近的资产 3</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___recent.4" translate="yes">
+            <source>Recent Asset 4</source>
+            <target state="translated">最近的资产 4</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___recent.5" translate="yes">
+            <source>Recent Asset 5</source>
+            <target state="translated">最近的资产 5</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___recent.6" translate="yes">
+            <source>Recent Asset 6</source>
+            <target state="translated">最近的资产 6</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___recent.7" translate="yes">
+            <source>Recent Asset 7</source>
+            <target state="translated">最近的资产 7</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___recent.8" translate="yes">
+            <source>Recent Asset 8</source>
+            <target state="translated">最近的资产 8</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___favorites.1" translate="yes">
+            <source>Favorite 1</source>
+            <target state="translated">收藏 1</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___favorites.1###description" translate="yes">
+            <source>Open your favorite assets and Content Browser folders. Needs the InstantActions editor plugin.</source>
+            <target state="translated">打开收藏的资产和内容浏览器文件夹。需要 InstantActions 编辑器插件。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___favorites.2" translate="yes">
+            <source>Favorite 2</source>
+            <target state="translated">收藏 2</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___favorites.3" translate="yes">
+            <source>Favorite 3</source>
+            <target state="translated">收藏 3</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___favorites.4" translate="yes">
+            <source>Favorite 4</source>
+            <target state="translated">收藏 4</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___favorites.5" translate="yes">
+            <source>Favorite 5</source>
+            <target state="translated">收藏 5</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___favorites.6" translate="yes">
+            <source>Favorite 6</source>
+            <target state="translated">收藏 6</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___favorites.7" translate="yes">
+            <source>Favorite 7</source>
+            <target state="translated">收藏 7</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___favorites.8" translate="yes">
+            <source>Favorite 8</source>
+            <target state="translated">收藏 8</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___layouts.1" translate="yes">
+            <source>Window Layout 1</source>
+            <target state="translated">窗口布局 1</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___layouts.1###description" translate="yes">
+            <source>Switch the editor window layout. Needs the InstantActions editor plugin.</source>
+            <target state="translated">切换编辑器窗口布局。需要 InstantActions 编辑器插件。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___layouts.2" translate="yes">
+            <source>Window Layout 2</source>
+            <target state="translated">窗口布局 2</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___layouts.3" translate="yes">
+            <source>Window Layout 3</source>
+            <target state="translated">窗口布局 3</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___layouts.4" translate="yes">
+            <source>Window Layout 4</source>
+            <target state="translated">窗口布局 4</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___layouts.5" translate="yes">
+            <source>Window Layout 5</source>
+            <target state="translated">窗口布局 5</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___layouts.6" translate="yes">
+            <source>Window Layout 6</source>
+            <target state="translated">窗口布局 6</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___layouts.7" translate="yes">
+            <source>Window Layout 7</source>
+            <target state="translated">窗口布局 7</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___layouts.8" translate="yes">
+            <source>Window Layout 8</source>
+            <target state="translated">窗口布局 8</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___bookmarks.1" translate="yes">
+            <source>Bookmark 1</source>
+            <target state="translated">书签 1</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___bookmarks.1###description" translate="yes">
+            <source>Jump to a camera bookmark or save the current view. Needs the InstantActions editor plugin.</source>
+            <target state="translated">跳转到摄像机书签或保存当前视图。需要 InstantActions 编辑器插件。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___bookmarks.2" translate="yes">
+            <source>Bookmark 2</source>
+            <target state="translated">书签 2</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___bookmarks.3" translate="yes">
+            <source>Bookmark 3</source>
+            <target state="translated">书签 3</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___bookmarks.4" translate="yes">
+            <source>Bookmark 4</source>
+            <target state="translated">书签 4</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___bookmarks.5" translate="yes">
+            <source>Bookmark 5</source>
+            <target state="translated">书签 5</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___bookmarks.6" translate="yes">
+            <source>Bookmark 6</source>
+            <target state="translated">书签 6</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___bookmarks.7" translate="yes">
+            <source>Bookmark 7</source>
+            <target state="translated">书签 7</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___bookmarks.8" translate="yes">
+            <source>Bookmark 8</source>
+            <target state="translated">书签 8</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand___bookmarks.add" translate="yes">
+            <source>Save View</source>
+            <target state="translated">保存视图</target>
+          </trans-unit>
+        </group>
         <trans-unit id="$InstantActionsUnreal___#DynamicFolder" translate="yes">
           <source>Dynamic Folder</source>
           <target state="translated">动态文件夹</target>
         </trans-unit>
         <group id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand" />
+        <group id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorListCommand" />
       </group>
-      <group id="@adjustments" />
+      <group id="@adjustments">
+        <group id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment">
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.undo_redo" translate="yes">
+            <source>Undo / Redo</source>
+            <target state="translated">撤销 / 重做</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.undo_redo###description" translate="yes">
+            <source>Turn left to undo, right to redo.</source>
+            <target state="translated">向左撤销，向右重做。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.tool" translate="yes">
+            <source>Gizmo Tool</source>
+            <target state="translated">控件工具</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.tool###description" translate="yes">
+            <source>Switch between Move, Rotate and Scale.</source>
+            <target state="translated">在移动、旋转和缩放之间切换。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.grid" translate="yes">
+            <source>Grid Size</source>
+            <target state="translated">网格大小</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.grid###description" translate="yes">
+            <source>Change the position grid size.</source>
+            <target state="translated">更改位置网格大小。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.rotation_grid" translate="yes">
+            <source>Rotation Grid</source>
+            <target state="translated">旋转网格</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.rotation_grid###description" translate="yes">
+            <source>Change the rotation snap angle.</source>
+            <target state="translated">更改旋转对齐角度。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.gizmo_size" translate="yes">
+            <source>Gizmo Size</source>
+            <target state="translated">控件大小</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.gizmo_size###description" translate="yes">
+            <source>Change the size of the transform gizmo.</source>
+            <target state="translated">更改变换控件的大小。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.camera_speed" translate="yes">
+            <source>Camera Speed</source>
+            <target state="translated">摄像机速度</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.camera_speed###description" translate="yes">
+            <source>Change the viewport camera speed. Needs the InstantActions editor plugin.</source>
+            <target state="translated">更改视口摄像机速度。需要 InstantActions 编辑器插件。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.bookmarks" translate="yes">
+            <source>Camera Bookmarks</source>
+            <target state="translated">摄像机书签</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.bookmarks###description" translate="yes">
+            <source>Fly through the saved camera bookmarks. Needs the InstantActions editor plugin.</source>
+            <target state="translated">依次浏览已保存的摄像机书签。需要 InstantActions 编辑器插件。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.view_mode" translate="yes">
+            <source>View Mode</source>
+            <target state="translated">视图模式</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.view_mode###description" translate="yes">
+            <source>Step through the viewport view modes.</source>
+            <target state="translated">依次切换视口视图模式。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.view_angle" translate="yes">
+            <source>View Angle</source>
+            <target state="translated">视角</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment___dial.view_angle###description" translate="yes">
+            <source>Step through perspective, top, front and side views.</source>
+            <target state="translated">依次切换透视、顶部、正面和侧面视图。</target>
+          </trans-unit>
+        </group>
+        <group id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorDialAdjustment" />
+      </group>
       <trans-unit id="$InstantActionsUnreal___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsUnrealPlugin.LevelsFolder" translate="yes">
         <source>Levels</source>
         <target state="translated">关卡</target>
       </trans-unit>
-      <trans-unit id="$InstantActionsUnreal___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsUnrealPlugin.LevelsFolder###description" translate="yes">
-        <source>Open a level of the current project. Needs the InstantActions editor plugin.</source>
-        <target state="translated">打开当前项目的关卡。需要编辑器插件 InstantActions。</target>
+      <trans-unit id="$InstantActionsUnreal___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsUnrealPlugin.RecentAssetsFolder" translate="yes">
+        <source>Recent Assets</source>
+        <target state="translated">最近的资产</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsUnreal___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsUnrealPlugin.FavoritesFolder" translate="yes">
+        <source>Favorites</source>
+        <target state="translated">收藏夹</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsUnreal___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsUnrealPlugin.LayoutsFolder" translate="yes">
+        <source>Window Layouts</source>
+        <target state="translated">窗口布局</target>
       </trans-unit>
       <group id="@groups">
         <trans-unit id="$InstantActionsUnreal___GroupName___673E2865732064C30004" translate="yes">
@@ -1157,6 +1452,10 @@
         <trans-unit id="$InstantActionsUnreal___GroupName___E0EBFC22C66E8F0B0004" translate="yes">
           <source>File</source>
           <target state="translated">文件</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___578553A66DFA3A3D0010" translate="yes">
+          <source>File (UE plugin)</source>
+          <target state="translated">文件 (UE 插件)</target>
         </trans-unit>
         <trans-unit id="$InstantActionsUnreal___GroupName___983AFF4B81BAB75D0004" translate="yes">
           <source>Edit</source>
@@ -1221,6 +1520,14 @@
         <trans-unit id="$InstantActionsUnreal___GroupName___B222E03C377E4B05000F" translate="yes">
           <source>Dynamic Folders</source>
           <target state="translated">动态文件夹</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___0B3D049789A0A1C60005" translate="yes">
+          <source>Dials</source>
+          <target state="translated">旋钮</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___395642D635C79F240007" translate="yes">
+          <source>Folders</source>
+          <target state="translated">文件夹</target>
         </trans-unit>
       </group>
     </body>

@@ -3,7 +3,11 @@
 #include "CoreMinimal.h"
 #include "Engine/DeveloperSettings.h"
 #include "InstantActionsTypes.h"
+#include "UObject/SoftObjectPath.h"
+#include "UObject/SoftObjectPtr.h"
 #include "InstantActionsSettings.generated.h"
+
+class UWorld;
 
 /**
  * Editor Preferences / Project Settings page: Plugins > Instant Actions.
@@ -35,6 +39,14 @@ public:
 	/** Show a small editor toast when an action is triggered from the ring. */
 	UPROPERTY(config, EditAnywhere, Category = "General")
 	bool bShowNotifications = true;
+
+	/** Levels that always come first in the Levels list of the ring, in this order. The levels opened last follow them. */
+	UPROPERTY(config, EditAnywhere, Category = "Levels")
+	TArray<TSoftObjectPtr<UWorld>> PinnedLevels;
+
+	/** Assets in the Favorites folder of the ring (Content Browser favorite folders are shown there too). */
+	UPROPERTY(config, EditAnywhere, Category = "Favorites")
+	TArray<FSoftObjectPath> FavoriteAssets;
 
 	/** Your own actions. */
 	UPROPERTY(config, EditAnywhere, Category = "Actions", meta = (TitleProperty = "DisplayName"))

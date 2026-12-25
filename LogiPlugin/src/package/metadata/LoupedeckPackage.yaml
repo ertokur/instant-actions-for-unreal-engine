@@ -16,10 +16,12 @@ author: Erbol Tokur
 copyright: Copyright (c) 2026 Erbol Tokur. MIT License.
 
 pluginFolderWin: bin
+pluginFolderMac: bin
 
 supportedDevices:
     - LoupedeckCtFamily
     - LoupedeckPlusFamily
+    - LogitechCreativeFamily
 
 pluginCapabilities:
     # Application plugin bound to Unreal Editor (see UnrealEditorApplication).
@@ -33,6 +35,8 @@ pluginCapabilities:
 
 # Same mechanism as the official VS Code plugin: actions follow Unreal Editor (UE4Editor.exe / UnrealEditor*.exe).
 applicationPatterns:
+   processNamePattern: ^(UnrealEditor|UE4Editor)
+   bundleNamePattern: ^com\.epicgames\.(UnrealEditor|UE4Editor)
    executablePathPattern: (\\UnrealEditor[^\\]*\.exe|\\UE4Editor[^\\]*\.exe)$
 
 minimumLoupedeckVersion: 6.4

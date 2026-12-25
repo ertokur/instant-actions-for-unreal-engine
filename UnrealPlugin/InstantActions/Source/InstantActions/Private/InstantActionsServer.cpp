@@ -1,9 +1,12 @@
 #include "InstantActionsServer.h"
 
+#include "InstantActionsLists.h"
 #include "InstantActionsLog.h"
 #include "InstantActionsSubsystem.h"
 
 #include "Async/Async.h"
+#include "Containers/Ticker.h"
+#include "Runtime/Launch/Resources/Version.h"
 #include "Async/Future.h"
 #include "Common/TcpSocketBuilder.h"
 #include "Dom/JsonObject.h"
@@ -28,6 +31,25 @@
 
 namespace InstantActionsServerPrivate
 {
+	// Game thread tasks can run in the middle of a world tick, while the engine waits for a tick group. Opening a level
+	// there destroys the world that is being ticked and crashes the editor. The core ticker runs outside of world ticks.
+	static void RunBetweenFrames(TFunction<void()> Function)
+	{
+		AsyncTask(ENamedThreads::GameThread, [Function = MoveTemp(Function)]()
+		{
+			const FTickerDelegate Delegate = FTickerDelegate::CreateLambda([Function](float)
+			{
+				Function();
+				return false;
+			});
+#if ENGINE_MAJOR_VERSION >= 5
+			FTSTicker::GetCoreTicker().AddTicker(Delegate);
+#else
+			FTicker::GetCoreTicker().AddTicker(Delegate);
+#endif
+		});
+	}
+
 	constexpr int32 MaxRequestBytes = 64 * 1024;
 	constexpr double RequestTimeoutSeconds = 2.0;
 
@@ -136,6 +158,16 @@ void FInstantActionsServer::SetLevels(const FString& LevelsJsonArray)
 	{
 		LevelsJson = LevelsJsonArray;
 		++LevelsRevision;
+	}
+}
+
+void FInstantActionsServer::SetLists(const FString& ListsJsonObject)
+{
+	FScopeLock Lock(&ActionsLock);
+	if (ListsJson != ListsJsonObject)
+	{
+		ListsJson = ListsJsonObject;
+		++ListsRevision;
 	}
 }
 
@@ -257,8 +289,8 @@ void FInstantActionsServer::HandleClient(FSocket* Client)
 				}
 			}
 
-			Response = FString::Printf(TEXT("{\"ok\":true,\"eventSeq\":%lld,\"levelsRevision\":%d,\"status\":%s,\"events\":[%s]}"),
-				EventSeq, LevelsRevision, StatusJson.IsEmpty() ? TEXT("{}") : *StatusJson, *EventsJson);
+			Response = FString::Printf(TEXT("{\"ok\":true,\"eventSeq\":%lld,\"levelsRevision\":%d,\"listsRevision\":%d,\"status\":%s,\"events\":[%s]}"),
+				EventSeq, LevelsRevision, ListsRevision, StatusJson.IsEmpty() ? TEXT("{}") : *StatusJson, *EventsJson);
 		}
 		SendLine(Client, Response);
 	}
@@ -271,23 +303,45 @@ void FInstantActionsServer::HandleClient(FSocket* Client)
 		}
 		SendLine(Client, Response);
 	}
-	else if (Cmd == TEXT("run") && (Request->HasField(TEXT("uiCommand")) || Request->HasField(TEXT("level"))))
+	else if (Cmd == TEXT("lists"))
+	{
+		FString Response;
+		{
+			FScopeLock Lock(&ActionsLock);
+			Response = FString::Printf(TEXT("{\"ok\":true,\"revision\":%d,\"lists\":%s}"), ListsRevision, ListsJson.IsEmpty() ? TEXT("{}") : *ListsJson);
+		}
+		SendLine(Client, Response);
+	}
+	else if (Cmd == TEXT("run") && !Request->HasField(TEXT("id")))
 	{
 		// Synchronous: the client falls back to a keyboard shortcut when the editor cannot run the command.
-		FString UiCommand, Level;
+		FString UiCommand, Level, List, Item, Dial;
+		double Delta = 0;
 		Request->TryGetStringField(TEXT("uiCommand"), UiCommand);
 		Request->TryGetStringField(TEXT("level"), Level);
+		Request->TryGetStringField(TEXT("list"), List);
+		Request->TryGetStringField(TEXT("item"), Item);
+		Request->TryGetStringField(TEXT("dial"), Dial);
+		Request->TryGetNumberField(TEXT("delta"), Delta);
+		if (UiCommand.IsEmpty() && Level.IsEmpty() && List.IsEmpty() && Dial.IsEmpty())
+		{
+			SendLine(Client, ErrorJson(TEXT("nothing to run")));
+			return;
+		}
 
 		TSharedRef<TPromise<bool>, ESPMode::ThreadSafe> Promise = MakeShared<TPromise<bool>, ESPMode::ThreadSafe>();
 		TFuture<bool> Future = Promise->GetFuture();
-		AsyncTask(ENamedThreads::GameThread, [UiCommand, Level, Promise]()
+		RunBetweenFrames([UiCommand, Level, List, Item, Dial, Delta, Promise]()
 		{
 			bool bResult = false;
 			if (GEditor)
 			{
 				if (UInstantActionsSubsystem* Subsystem = GEditor->GetEditorSubsystem<UInstantActionsSubsystem>())
 				{
-					bResult = Level.IsEmpty() ? Subsystem->ExecuteUICommand(UiCommand) : Subsystem->OpenLevel(Level);
+					bResult = !List.IsEmpty() ? InstantActionsLists::Run(List, Item)
+						: !Dial.IsEmpty() ? InstantActionsLists::TurnDial(Dial, static_cast<int32>(Delta))
+						: !Level.IsEmpty() ? Subsystem->OpenLevel(Level)
+						: Subsystem->ExecuteUICommand(UiCommand);
 				}
 			}
 			Promise->SetValue(bResult);
@@ -321,7 +375,7 @@ void FInstantActionsServer::HandleClient(FSocket* Client)
 			return;
 		}
 
-		AsyncTask(ENamedThreads::GameThread, [Id]()
+		RunBetweenFrames([Id]()
 		{
 			if (GEditor)
 			{

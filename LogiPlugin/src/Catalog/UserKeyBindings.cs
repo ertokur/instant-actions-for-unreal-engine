@@ -7,6 +7,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
 
     // Shortcuts the user changed in Unreal (Editor Preferences > Keyboard Shortcuts), read from
     // %LOCALAPPDATA%\UnrealEngine\<version>\Saved\Config\<Windows|WindowsEditor>\EditorKeyBindings.ini,
+    // (macOS: ~/Library/Application Support/Epic/UnrealEngine/<version>/Saved/Config/<Mac|MacEditor>),
     // section [UserDefinedChords] - the same file the editor writes (FUserDefinedChords::SaveChords).
     internal static class UserKeyBindings
     {
@@ -19,7 +20,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
         {
             ["SpaceBar"] = "Space", ["Escape"] = "Esc", ["Delete"] = "Delete", ["End"] = "End", ["Pause"] = "Pause",
             ["Tab"] = "Tab", ["Tilde"] = "`", ["LeftBracket"] = "[", ["RightBracket"] = "]", ["Semicolon"] = ";",
-            ["Period"] = ".", ["Comma"] = ",", ["Hyphen"] = "-", ["Equals"] = "=",
+            ["BackSpace"] = "Backspace", ["Period"] = ".", ["Comma"] = ",", ["Hyphen"] = "-", ["Equals"] = "=",
             ["Zero"] = "0", ["One"] = "1", ["Two"] = "2", ["Three"] = "3", ["Four"] = "4",
             ["Five"] = "5", ["Six"] = "6", ["Seven"] = "7", ["Eight"] = "8", ["Nine"] = "9",
         };
@@ -57,9 +58,9 @@ namespace Loupedeck.InstantActionsUnrealPlugin
 
         private static String FindFile(EngineVersion version)
         {
-            var saved = Path.Combine(
-                Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "UnrealEngine", version.ToString(), "Saved", "Config");
-            foreach (var platform in new[] { "WindowsEditor", "Windows" })
+            var saved = Path.Combine(EditorPaths.UserSettings, "UnrealEngine", version.ToString(), "Saved", "Config");
+            var platforms = OperatingSystem.IsMacOS() ? new[] { "MacEditor", "Mac" } : new[] { "WindowsEditor", "Windows" };
+            foreach (var platform in platforms)
             {
                 var file = Path.Combine(saved, platform, "EditorKeyBindings.ini");
                 if (File.Exists(file))
@@ -124,6 +125,11 @@ namespace Loupedeck.InstantActionsUnrealPlugin
             if (IsTrue(chord, "Control"))
             {
                 parts.Add("Ctrl");
+            }
+
+            if (OperatingSystem.IsMacOS() && IsTrue(chord, "Command"))
+            {
+                parts.Add("MacCtrl");
             }
 
             if (IsTrue(chord, "Alt"))

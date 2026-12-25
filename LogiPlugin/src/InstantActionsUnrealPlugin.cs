@@ -23,6 +23,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
 
         private readonly Object _bridgeLock = new Object();
         private UnrealBridge _bridge;
+        private ActionRunner _runner;
 
         // Created lazily: commands may be loaded before or after Plugin.Load().
         internal UnrealBridge Bridge
@@ -32,6 +33,17 @@ namespace Loupedeck.InstantActionsUnrealPlugin
                 lock (this._bridgeLock)
                 {
                     return this._bridge ??= new UnrealBridge(this.GetPluginDataDirectory());
+                }
+            }
+        }
+
+        internal ActionRunner Runner
+        {
+            get
+            {
+                lock (this._bridgeLock)
+                {
+                    return this._runner ??= new ActionRunner(this);
                 }
             }
         }

@@ -6,15 +6,15 @@
 на любом устройстве Logitech, где Logi Options+ поддерживает Actions Ring: Play/Stop, Save All, Live Coding,
 консольные команды, Python, Editor Utility и любые колбэки, зарегистрированные из C++ или Blueprint.
 
-Поддерживаются **UE 4.27** и **UE 5.6+** (один исходный код). Нужны **Windows**, **Logi Options+** с Logi Plugin Service 6.4+
+Поддерживаются **UE 4.27** и **UE 5.6+** (один исходный код). Нужны **Windows** или **macOS**, **Logi Options+** с Logi Plugin Service 6.4+
 и **.NET 10 SDK** (только для сборки Logi-плагина).
 
-> Статус: в разработке.
+> Статус: в разработке. Версия для macOS собирается, но на Mac ещё не проверена.
 
 **Гибридный режим.** Logi-плагин работает и сам по себе: стандартные действия нажимают горячие клавиши Unreal Editor по
 умолчанию (с учётом различий UE 4.27, 5.0–5.7 и 5.8+; окно редактора должно быть активным). Если установлен плагин
 редактора InstantActions, те же кнопки работают через API редактора (в том числе в фоне), показывают состояние,
-дают вибрацию MX Master 4, папку уровней и ваши собственные действия.
+дают вибрацию MX Master 4, папки уровней, ассетов, раскладок и закладок камеры и ваши собственные действия.
 
 ## Как это устроено
 
@@ -29,7 +29,8 @@
 
 1. **Плагин редактора `InstantActions`** (только редактор) собирает список действий: встроенные, из настроек проекта
    и зарегистрированные из C++/Blueprint. Слушает `127.0.0.1` (порт выбирает ОС, у каждого запроса случайный токен)
-   и пишет файл обнаружения `%LOCALAPPDATA%\InstantActionsUnreal\instances\<pid>.json`.
+   и пишет файл обнаружения `%LOCALAPPDATA%\InstantActionsUnreal\instances\<pid>.json`
+   (macOS: `~/Library/Application Support/Epic/InstantActionsUnreal/instances/`).
 2. **Logi-плагин** находит запущенные редакторы по этим файлам, забирает список и публикует каждое действие в Options+
    (одна команда с параметром на каждое действие, поле Group становится папкой). Нажатие на кольце уходит редактору,
    который сейчас на переднем плане. Последний список кэшируется (`actions-cache.json` в папке данных плагина в
@@ -37,10 +38,10 @@
    а встроенные видны сразу после установки.
 
 ### Нагрузка на систему
-* Unreal: один фоновый поток ждёт соединения и просыпается раз в секунду только для проверки выключения. В тиках редактора
-  ничего не выполняется. В сборку игры ничего не попадает (тип модуля `Editor`).
+* Unreal: один фоновый поток ждёт соединения и просыпается раз в секунду только для проверки выключения. Состояние
+  редактора читается, только пока его запрашивает Logi-плагин. В сборку игры ничего не попадает (тип модуля `Editor`).
 * Logi-плагин: пока Unreal не запущен, раз в 3 с проверяет папку `instances`, без сетевых запросов. Когда запущен —
-  раз в 3 с маленький `ping`; полный список скачивается только при смене его ревизии.
+  раз в 3 с маленький `ping` и до трёх раз в секунду небольшой запрос состояния (раз в секунду, если редактор в фоне); полный список скачивается только при смене его ревизии.
 
 ## Установка
 
@@ -126,7 +127,7 @@ if (UInstantActionsSubsystem* Ring = GEditor->GetEditorSubsystem<UInstantActions
 и событие `On Action Executed`.
 
 ## Стандартные действия
-155 действий в 11 группах, среди них **Play** (Play/Stop, Simulate, Stop, Pause, Possess/Eject, Mouse Control, Play From Here),
+158 действий в 11 группах, среди них **Play** (Play/Stop, Simulate, Stop, Pause, Possess/Eject, Mouse Control, Play From Here),
 **File** (Save, Save All, Save As, New/Open Level, Open Asset), **Edit** (Undo, Redo, Cut, Copy, Paste, Duplicate, Delete,
 Rename, Select All/None), **Actors** (Group, Ungroup, Hide/Show, выбор по классу и потомкам, Snap to Floor, Attach,
 Find in Content Browser, Details), **Viewport** (Focus, Game View, Immersive, Realtime, FPS, Stats, скриншоты),
@@ -136,8 +137,21 @@ Find in Content Browser, Details), **Viewport** (Focus, Game View, Immersive, Re
 Fullscreen, Stat FPS/Unit, настройки). Сочетания по умолчанию взяты из исходников движка; плагин выбирает их по версии
 запущенного редактора. У каждого действия своя иконка ([Tabler Icons](https://tabler.io/icons), MIT).
 
-На стандартном кольце: Play/Stop, Save All, Undo, Redo, Focus Selected, Live Coding и две вложенные папки, *Actors* и
-*Viewport*, по 8 действий в каждой.
+### Стандартные пресеты
+Все называются *Instant Actions For Unreal Engine*:
+* **Actions Ring** — Play/Stop, Save All, Compile Status и пять вложенных папок по 8 кнопок: *Actors*,
+  *Viewport*, *Blueprint*, *Levels* и *Tools*.
+* **MX Creative Keypad** — пять страниц: Play, Level, Viewport, Project (папки, описанные ниже) и Blueprint.
+* **MX Creative Dialpad** — Play/Stop, Save All, Focus Selected, Compile Status и три страницы колёсиков: скорость камеры и
+  инструмент гизмо, сетка перемещения и поворота, отмена/повтор и закладки камеры.
+
+### Колёсики
+Undo / Redo, Gizmo Tool, Grid Size, Rotation Grid, Gizmo Size, Camera Speed, Camera Bookmarks, View Mode и View Angle.
+Для Camera Speed и Camera Bookmarks нужен плагин редактора.
+
+### macOS
+Сочетания соответствуют стандартным для Unreal на Mac (Ctrl становится Cmd). Live Coding есть только в Windows. Плагин
+редактора собирается на Mac с `-TargetPlatforms=Mac`.
 
 Язык плагина следует за языком Options+: английский, немецкий, испанский, французский, португальский, русский,
 корейский, упрощённый китайский и японский.
@@ -147,7 +161,14 @@ Fullscreen, Stat FPS/Unit, настройки). Сочетания по умол
   текущий инструмент, режим отображения, ракурс камеры, Game View, Realtime и другие переключатели.
 * **Вибрация (MX Master 4)** — старт и стоп Play, успешная и неудачная сборка Live Coding, новая ошибка в логе. Рисунки
   вибрации меняются в Logi Options+.
-* **Папка Levels** — уровни проекта; открытый подсвечен, нажатие открывает уровень (с предложением сохранить изменения).
+* **Счётчики** — *Log Errors* показывает число ошибок в логе (нажатие открывает Output Log и сбрасывает счётчик), *Compile
+  Status* — успешна ли последняя компиляция Live Coding или Blueprint.
+* **Папки** — *Levels* (открытый уровень подсвечен, нажатие открывает уровень с предложением сохранить изменения), *Recent
+  Assets*, *Favorites* (ассеты, добавленные через *Add to Favorites*, и избранные папки Content Browser), *Window Layouts*
+  и *Camera Bookmarks* (с кнопкой сохранения текущего вида). Options+ предлагает такие папки только для кейпадов, поэтому
+  для Actions Ring каждый список есть и в виде нумерованных кнопок (*Level 1–8*, *Recent Asset 1–8* и т. д.), которые
+  показывают настоящие названия. Первыми идут уровни, закреплённые в Project Settings →
+  Plugins → Instant Actions → *Pinned Levels*, за ними последние открытые.
 
 ## Отладка
 * `InstantActions.List` — список действий и порт моста в Output Log; `InstantActions.Run <id>` — запустить действие.

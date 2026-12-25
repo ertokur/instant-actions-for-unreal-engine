@@ -18,6 +18,9 @@ class FRunnableThread;
  *   -> {"token":"...","cmd":"run","uiCommand":"Context.Name|Context.Other"}  <- {"ok":true,"executed":bool}
  *   -> {"token":"...","cmd":"run","level":"/Game/Maps/Foo"}                 <- {"ok":true,"executed":bool}
  *   -> {"token":"...","cmd":"status","commands":[...],"since":N}            <- {"ok":true,"status":{...},"events":[...]}
+ *   -> {"token":"...","cmd":"run","list":"recent|favorites|layouts|bookmarks","item":"..."}  <- {"ok":true,"executed":bool}
+ *   -> {"token":"...","cmd":"run","dial":"cameraSpeed|bookmark","delta":N}  <- {"ok":true,"executed":bool}
+ *   -> {"token":"...","cmd":"lists"}                                        <- {"ok":true,"revision":N,"lists":{name:[{id,name}]}}
  *   -> {"token":"...","cmd":"levels"}                                       <- {"ok":true,"revision":N,"levels":[{path,name}]}
  * Requests are handled on the server thread; "run" is forwarded to the game thread.
  */
@@ -40,6 +43,9 @@ public:
 
 	/** Thread-safe. Project levels as a JSON array of {path, name}. */
 	void SetLevels(const FString& LevelsJsonArray);
+
+	/** Thread-safe. Folder lists (see InstantActionsLists::BuildJson). */
+	void SetLists(const FString& ListsJsonObject);
 
 	/** Thread-safe. Queues an editor event (used for MX Master 4 haptics on the Logi side). */
 	void PushEvent(const FString& Name);
@@ -75,6 +81,9 @@ private:
 
 	FString LevelsJson;
 	int32 LevelsRevision = 0;
+
+	FString ListsJson;
+	int32 ListsRevision = 0;
 
 	TArray<TPair<int64, FString>> Events;
 	int64 EventSeq = 0;

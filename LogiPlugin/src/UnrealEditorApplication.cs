@@ -1,15 +1,18 @@
 namespace Loupedeck.InstantActionsUnrealPlugin
 {
     using System;
+    using System.Diagnostics;
     using System.IO;
     using System.Linq;
+    using System.Runtime.Versioning;
 
     using Microsoft.Win32;
 
     // Links the plugin to Unreal Editor so an Unreal-specific Actions Ring profile can be configured.
     public class UnrealEditorApplication : ClientApplication
     {
-        private static readonly String[] EditorExeNames = { "UnrealEditor.exe", "UE4Editor.exe" };
+        private const String MacEngines = "/Users/Shared/Epic Games";
+        private static readonly String[] EditorNames = { "UnrealEditor", "UE4Editor" };
 
         private ClientApplicationStatus? _status;
 
@@ -24,12 +27,15 @@ namespace Loupedeck.InstantActionsUnrealPlugin
             "UE4Editor-Win64-Debug",
         };
 
-        protected override String GetBundleName() => "";
+        protected override String GetBundleName() => "com.epicgames.UnrealEditor";
+
+        protected override String[] GetBundleNames() => new[] { "com.epicgames.UnrealEditor", "com.epicgames.UE4Editor" };
 
         // Options+ only offers an application profile for applications reported as installed.
         public override ClientApplicationStatus GetApplicationStatus()
         {
-            if (this._status == null)
+            // On macOS an editor outside the default folder is found only while it runs, so keep looking.
+            if (this._status == null || (OperatingSystem.IsMacOS() && this._status != ClientApplicationStatus.Installed))
             {
                 this._status = IsAnyEditorInstalled() ? ClientApplicationStatus.Installed : ClientApplicationStatus.NotInstalled;
                 PluginLog.Info($"Unreal Editor application status: {this._status}");
@@ -40,11 +46,20 @@ namespace Loupedeck.InstantActionsUnrealPlugin
 
         private static Boolean IsAnyEditorInstalled()
         {
-            if (!OperatingSystem.IsWindows())
+            if (OperatingSystem.IsMacOS())
             {
-                return false;
+                // The Epic Games Launcher installs engines here by default. An editor that is running counts too
+                // (source builds, other folders).
+                return (Directory.Exists(MacEngines) && Directory.GetDirectories(MacEngines, "UE_*").Any(HasEditor))
+                    || EditorNames.Any(name => Process.GetProcessesByName(name).Length > 0);
             }
 
+            return OperatingSystem.IsWindows() && IsInstalledOnWindows();
+        }
+
+        [SupportedOSPlatform("windows")]
+        private static Boolean IsInstalledOnWindows()
+        {
             try
             {
                 // Launcher installs: HKLM\SOFTWARE\EpicGames\Unreal Engine\<version>\InstalledDirectory
@@ -82,8 +97,10 @@ namespace Loupedeck.InstantActionsUnrealPlugin
                 return false;
             }
 
-            var binaries = Path.Combine(engineRoot, "Engine", "Binaries", "Win64");
-            return EditorExeNames.Any(exe => File.Exists(Path.Combine(binaries, exe)));
+            var binaries = Path.Combine(engineRoot, "Engine", "Binaries");
+            return OperatingSystem.IsMacOS()
+                ? EditorNames.Any(name => Directory.Exists(Path.Combine(binaries, "Mac", name + ".app")))
+                : EditorNames.Any(name => File.Exists(Path.Combine(binaries, "Win64", name + ".exe")));
         }
     }
 }

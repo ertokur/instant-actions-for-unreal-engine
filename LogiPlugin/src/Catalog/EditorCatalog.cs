@@ -12,6 +12,8 @@ namespace Loupedeck.InstantActionsUnrealPlugin
         Play,    // Play turns into Stop while a PIE/SIE session runs
         Pause,   // highlighted while PIE is paused
         Compile, // highlighted while Live Coding compiles
+        CompileResult, // compiling / compiled / failed
+        Errors,  // number of errors in the log
     }
 
     // One standard Unreal Editor action.
@@ -35,6 +37,13 @@ namespace Loupedeck.InstantActionsUnrealPlugin
     {
         public String ShortcutFor(EngineVersion version)
         {
+            if (OperatingSystem.IsMacOS() && EditorCatalog.MacShortcuts.TryGetValue(this.Id, out var mac))
+            {
+                return IsNone(mac) ? null
+                    : version.Major <= 4 && this.Id == "edit.duplicate" ? "MacCtrl+W"
+                    : mac;
+            }
+
             var key = version.Major <= 4 ? this.Key4
                 : version.IsAtLeast(5, 8) ? (this.Key58 ?? this.Key5)
                 : this.Key5;
@@ -85,6 +94,8 @@ namespace Loupedeck.InstantActionsUnrealPlugin
             new CatalogAction("file.open_level", "Open Level", File, "folder-open", "LevelEditor.OpenLevel|SystemWideCommands.OpenLevel", "Ctrl+O", "Ctrl+O"),
             new CatalogAction("file.open_asset", "Open Asset", File, "search", "SystemWideCommands.SummonOpenAssetDialog", "Ctrl+P", "Ctrl+P"),
             new CatalogAction("file.choose_save", "Choose Files to Save", File, "copy-check", "MainFrame.ChooseFilesToSave", "-", "Ctrl+Alt+Shift+S"),
+
+            new CatalogAction("file.toggle_favorite", "Add to Favorites", File, "star", null, "-", "-", ApiId: "ue.assets.toggle_favorite", Description: "Adds the assets selected in the Content Browser to the Favorites folder, or removes them. Needs the InstantActions editor plugin."),
 
             // --- Edit ---
             new CatalogAction("edit.undo", "Undo", Edit, "arrow-back-up", "GenericCommands.Undo", "Ctrl+Z", "Ctrl+Z"),
@@ -218,6 +229,8 @@ namespace Loupedeck.InstantActionsUnrealPlugin
 
             // --- Tools and windows ---
             new CatalogAction("tools.live_coding", "Live Coding Compile", Tools, "code", null, "Ctrl+Alt+F11", "Ctrl+Alt+F11", State: StateKind.Compile, ApiId: "ue.tools.live_coding"),
+            new CatalogAction("tools.compile_status", "Compile Status", Tools, "circle-check", null, "Ctrl+Alt+F11", "Ctrl+Alt+F11", State: StateKind.CompileResult, ApiId: "ue.tools.live_coding", Description: "Shows whether the last Live Coding or Blueprint compilation succeeded. A press starts Live Coding."),
+            new CatalogAction("tools.log_errors", "Log Errors", Tools, "bug", null, "-", "-", State: StateKind.Errors, ApiId: "ue.tools.show_errors", Description: "Counts the errors written to the log. A press opens the Output Log and resets the counter. Needs the InstantActions editor plugin."),
             new CatalogAction("tools.build_lighting", "Build Lighting", Tools, "sparkles", "LevelEditor.BuildLightingOnly", "Ctrl+Shift+;", "Ctrl+Shift+;"),
             new CatalogAction("tools.build_all", "Build All", Tools, "building", "LevelEditor.Build", "-", "-"),
             new CatalogAction("tools.recompile_shaders", "Recompile Shaders", Tools, "refresh", "LevelEditor.RecompileShaders", "Ctrl+Shift+.", "Ctrl+Shift+."),
@@ -242,6 +255,21 @@ namespace Loupedeck.InstantActionsUnrealPlugin
         };
 
         private static readonly Dictionary<String, CatalogAction> ById = All.ToDictionary(a => a.Id);
+
+        // Where the default differs on macOS. "Ctrl" is what Unreal calls Control, i.e. the Command key of a
+        // Mac keyboard; "MacCtrl" is its physical Control key, used where macOS reserves the Command shortcut.
+        public static IReadOnlyDictionary<String, String> MacShortcuts { get; } = new Dictionary<String, String>
+        {
+            ["edit.duplicate"] = "MacCtrl+D", // UE 4.27: MacCtrl+W, see ShortcutFor
+            ["edit.delete"] = "Backspace",
+            ["actor.show_all"] = "MacCtrl+H",
+            ["view.immersive"] = "Ctrl+F11",
+            ["bp.step_into"] = "Ctrl+F11",
+            ["tool.coord_system"] = "MacCtrl+`",
+            ["tools.live_coding"] = "-",
+            ["tools.compile_status"] = "-",
+            ["tools.fullscreen"] = "-",
+        };
 
         public static Boolean TryGet(String id, out CatalogAction action) => ById.TryGetValue(id ?? "", out action);
 

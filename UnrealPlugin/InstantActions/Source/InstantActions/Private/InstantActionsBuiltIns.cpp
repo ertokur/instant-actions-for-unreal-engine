@@ -1,5 +1,7 @@
 #include "InstantActionsBuiltIns.h"
 
+#include "InstantActionsEditorState.h"
+#include "InstantActionsLists.h"
 #include "InstantActionsLog.h"
 
 #include "Editor.h"
@@ -70,6 +72,11 @@ namespace InstantActionsBuiltIns
 			[] { InvokeTab(TEXT("OutputLog")); }));
 		Actions.Add(Make(TEXT("ue.tools.project_settings"), TEXT("Instant Actions Settings"), TEXT("Tools"), TEXT("Open Project Settings > Plugins > Instant Actions."),
 			[] { ExecConsoleCommand(TEXT("InstantActions.Settings")); }));
+
+		Actions.Add(Make(TEXT("ue.tools.show_errors"), TEXT("Log Errors"), TEXT("Tools"), TEXT("Open the Output Log and reset the error counter."),
+			[] { FInstantActionsEditorState::ShowErrors(); }));
+		Actions.Add(Make(TEXT("ue.assets.toggle_favorite"), TEXT("Add to Favorites"), TEXT("Assets"), TEXT("Add the selected assets to the Favorites folder, or remove them."),
+			[] { InstantActionsLists::ToggleSelectedFavorites(); }));
 
 		return Actions;
 	}

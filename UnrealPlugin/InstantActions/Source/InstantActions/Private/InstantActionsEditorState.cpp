@@ -1,7 +1,9 @@
 #include "InstantActionsEditorState.h"
 
+#include "InstantActionsLists.h"
 #include "InstantActionsLog.h"
 #include "InstantActionsServer.h"
+#include "InstantActionsSettings.h"
 
 #if ENGINE_MAJOR_VERSION >= 5
 #include "AssetRegistry/AssetData.h"
@@ -12,11 +14,13 @@
 #endif
 #include "Dom/JsonObject.h"
 #include "Editor.h"
+#include "Engine/Blueprint.h"
 #include "Engine/World.h"
 #include "FileHelpers.h"
 #include "Framework/Commands/InputBindingManager.h"
 #include "Framework/Commands/UICommandInfo.h"
 #include "Framework/Commands/UICommandList.h"
+#include "Framework/Docking/TabManager.h"
 #include "Interfaces/IMainFrameModule.h"
 #include "Kismet2/DebuggerCommands.h"
 #include "LevelEditor.h"
@@ -65,6 +69,7 @@ public:
 namespace InstantActionsEditorStatePrivate
 {
 	static const FName LiveCodingModuleName(TEXT("LiveCoding"));
+	static TWeakPtr<FInstantActionsLogCapture> ActiveLogCapture;
 
 	FString ToJson(const TSharedRef<FJsonObject>& Object)
 	{
@@ -138,6 +143,7 @@ FInstantActionsEditorState::FInstantActionsEditorState(TFunction<TSharedPtr<FIns
 	using namespace InstantActionsEditorStatePrivate;
 
 	LogCapture = MakeShared<FInstantActionsLogCapture>();
+	ActiveLogCapture = LogCapture;
 	GLog->AddOutputDevice(LogCapture.Get());
 
 	FAssetRegistryModule& AssetRegistryModule = FModuleManager::LoadModuleChecked<FAssetRegistryModule>(TEXT("AssetRegistry"));
@@ -153,6 +159,11 @@ FInstantActionsEditorState::FInstantActionsEditorState(TFunction<TSharedPtr<FIns
 		PatchCompleteHandle = LiveCoding->GetOnPatchCompleteDelegate().AddRaw(this, &FInstantActionsEditorState::OnPatchComplete);
 	}
 #endif
+
+	if (GEditor)
+	{
+		BlueprintPreCompileHandle = GEditor->OnBlueprintPreCompile().AddRaw(this, &FInstantActionsEditorState::OnBlueprintPreCompile);
+	}
 
 	LastErrorCount = LogCapture->ErrorCount;
 
@@ -179,6 +190,11 @@ FInstantActionsEditorState::~FInstantActionsEditorState()
 		LiveCoding->GetOnPatchCompleteDelegate().Remove(PatchCompleteHandle);
 	}
 #endif
+
+	if (GEditor)
+	{
+		GEditor->OnBlueprintPreCompile().Remove(BlueprintPreCompileHandle);
+	}
 
 	if (FModuleManager::Get().IsModuleLoaded(TEXT("AssetRegistry")))
 	{
@@ -209,14 +225,26 @@ bool FInstantActionsEditorState::Tick(float /*DeltaTime*/)
 	const bool bCompiling = IsLiveCodingCompiling();
 
 	UpdateEvents(*Server, PieState, bCompiling);
+	UpdateCompiledBlueprints();
 
+	const double Now = FPlatformTime::Seconds();
 	TArray<FString> Commands;
 	if (Server->GetWatchedCommands(Commands))
 	{
 		UpdateStatus(*Server, Commands, PieState, bCompiling);
+		if (Now - LastListsUpdate > 1.0)
+		{
+			Server->SetLists(InstantActionsLists::BuildJson());
+			LastListsUpdate = Now;
+		}
 	}
 
-	const double Now = FPlatformTime::Seconds();
+	const TArray<FString> NewPinnedLevels = GetPinnedLevels();
+	if (NewPinnedLevels != PinnedLevels)
+	{
+		PinnedLevels = NewPinnedLevels;
+		bLevelsDirty = true;
+	}
 	if (bLevelsDirty && Now - LastLevelsUpdate > 2.0)
 	{
 		UpdateLevels(*Server);
@@ -250,10 +278,12 @@ void FInstantActionsEditorState::UpdateEvents(FInstantActionsServer& Server, con
 	{
 		if (LogCapture->bLiveCodingFailed)
 		{
+			LastCompile = TEXT("failed");
 			Server.PushEvent(TEXT("compileFailed"));
 		}
 		else if (bPatchedDuringCompile)
 		{
+			LastCompile = TEXT("succeeded");
 			Server.PushEvent(TEXT("compileSucceeded"));
 		}
 		LastErrorCount = LogCapture->ErrorCount; // compile errors already reported above
@@ -261,6 +291,7 @@ void FInstantActionsEditorState::UpdateEvents(FInstantActionsServer& Server, con
 	bWasCompiling = bCompiling;
 
 	const int32 Errors = LogCapture->ErrorCount;
+	LastErrorCount = FMath::Min(LastErrorCount, Errors); // the counter was reset
 	if (Errors > LastErrorCount)
 	{
 		const double Now = FPlatformTime::Seconds();
@@ -273,6 +304,37 @@ void FInstantActionsEditorState::UpdateEvents(FInstantActionsServer& Server, con
 	}
 }
 
+void FInstantActionsEditorState::OnBlueprintPreCompile(UBlueprint* Blueprint)
+{
+	CompiledBlueprints.AddUnique(Blueprint);
+}
+
+void FInstantActionsEditorState::UpdateCompiledBlueprints()
+{
+	if (CompiledBlueprints.Num() == 0)
+	{
+		return;
+	}
+
+	// The result is in the Blueprint's status by the tick after the compilation.
+	bool bFailed = false;
+	for (const TWeakObjectPtr<UBlueprint>& Blueprint : CompiledBlueprints)
+	{
+		bFailed |= Blueprint.IsValid() && Blueprint->Status == BS_Error;
+	}
+	CompiledBlueprints.Reset();
+	LastCompile = bFailed ? TEXT("failed") : TEXT("succeeded");
+}
+
+void FInstantActionsEditorState::ShowErrors()
+{
+	FGlobalTabmanager::Get()->TryInvokeTab(FTabId(FName(TEXT("OutputLog"))));
+	if (TSharedPtr<FInstantActionsLogCapture> Capture = InstantActionsEditorStatePrivate::ActiveLogCapture.Pin())
+	{
+		Capture->ErrorCount = 0;
+	}
+}
+
 void FInstantActionsEditorState::UpdateStatus(FInstantActionsServer& Server, const TArray<FString>& Commands, const FString& PieState, bool bCompiling)
 {
 	using namespace InstantActionsEditorStatePrivate;
@@ -281,7 +343,9 @@ void FInstantActionsEditorState::UpdateStatus(FInstantActionsServer& Server, con
 	Status->SetStringField(TEXT("pie"), PieState);
 	Status->SetBoolField(TEXT("paused"), GEditor->PlayWorld && GEditor->PlayWorld->bDebugPauseExecution);
 	Status->SetBoolField(TEXT("compiling"), bCompiling);
+	Status->SetStringField(TEXT("compile"), LastCompile);
 	Status->SetNumberField(TEXT("errors"), LogCapture->ErrorCount);
+	Status->SetObjectField(TEXT("values"), InstantActionsLists::BuildDialValues());
 
 	UWorld* EditorWorld = GEditor->GetEditorWorldContext().World();
 	Status->SetStringField(TEXT("level"), EditorWorld ? EditorWorld->GetOutermost()->GetName() : FString());
@@ -327,6 +391,19 @@ void FInstantActionsEditorState::UpdateStatus(FInstantActionsServer& Server, con
 	Server.SetStatus(ToJson(Status));
 }
 
+TArray<FString> FInstantActionsEditorState::GetPinnedLevels()
+{
+	TArray<FString> Result;
+	for (const TSoftObjectPtr<UWorld>& Level : GetDefault<UInstantActionsSettings>()->PinnedLevels)
+	{
+		if (!Level.IsNull())
+		{
+			Result.AddUnique(Level.ToSoftObjectPath().GetLongPackageName());
+		}
+	}
+	return Result;
+}
+
 void FInstantActionsEditorState::UpdateLevels(FInstantActionsServer& Server)
 {
 	IAssetRegistry& AssetRegistry = FModuleManager::GetModuleChecked<FAssetRegistryModule>(TEXT("AssetRegistry")).Get();
@@ -343,8 +420,22 @@ void FInstantActionsEditorState::UpdateLevels(FInstantActionsServer& Server)
 	AssetRegistry.GetAssetsByClass(UWorld::StaticClass()->GetFName(), Assets, false);
 #endif
 
-	Assets.RemoveAll([](const FAssetData& Asset) { return !Asset.PackageName.ToString().StartsWith(TEXT("/Game/")); });
-	Assets.Sort([](const FAssetData& A, const FAssetData& B) { return A.PackageName.LexicalLess(B.PackageName); });
+	// Pinned levels first, in the order of the settings; they may also come from a plugin.
+	const auto PinIndex = [this](const FAssetData& Asset) { return PinnedLevels.IndexOfByKey(Asset.PackageName.ToString()); };
+	Assets.RemoveAll([&PinIndex](const FAssetData& Asset)
+	{
+		return !Asset.PackageName.ToString().StartsWith(TEXT("/Game/")) && PinIndex(Asset) == INDEX_NONE;
+	});
+	Assets.Sort([&PinIndex](const FAssetData& A, const FAssetData& B)
+	{
+		const int32 PinA = PinIndex(A);
+		const int32 PinB = PinIndex(B);
+		if (PinA != PinB)
+		{
+			return PinB == INDEX_NONE || (PinA != INDEX_NONE && PinA < PinB);
+		}
+		return A.PackageName.LexicalLess(B.PackageName);
+	});
 
 	TArray<TSharedPtr<FJsonValue>> Items;
 	for (const FAssetData& Asset : Assets)
@@ -353,6 +444,10 @@ void FInstantActionsEditorState::UpdateLevels(FInstantActionsServer& Server)
 		Item->SetStringField(TEXT("path"), Asset.PackageName.ToString());
 		// The file name is what people see in the Content Browser (the asset inside may be named differently).
 		Item->SetStringField(TEXT("name"), FPackageName::GetShortName(Asset.PackageName));
+		if (PinIndex(Asset) != INDEX_NONE)
+		{
+			Item->SetBoolField(TEXT("pinned"), true);
+		}
 		Items.Add(MakeShared<FJsonValueObject>(Item));
 	}
 

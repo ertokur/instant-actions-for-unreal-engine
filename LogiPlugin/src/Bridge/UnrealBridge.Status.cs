@@ -21,7 +21,14 @@ namespace Loupedeck.InstantActionsUnrealPlugin
 
         public Boolean Compiling { get; init; }
 
+        public String Compile { get; init; } = "none"; // the last compilation: none | succeeded | failed
+
+        public Int32 Errors { get; init; }
+
         public String Level { get; init; } = "";
+
+        // Values shown next to the dials: grid, rotationGrid, cameraSpeed, bookmark.
+        public IReadOnlyDictionary<String, String> Values { get; init; } = new Dictionary<String, String>();
 
         public IReadOnlyDictionary<String, (Boolean Enabled, Boolean Checked)> Commands { get; init; } =
             new Dictionary<String, (Boolean, Boolean)>();
@@ -33,11 +40,15 @@ namespace Loupedeck.InstantActionsUnrealPlugin
         public Boolean SameAs(EditorStatus other) =>
             other != null && this.Connected == other.Connected && this.Pie == other.Pie && this.Paused == other.Paused
             && this.Compiling == other.Compiling && this.Level == other.Level
+            && this.Compile == other.Compile && this.Errors == other.Errors
+            && this.Values.Count == other.Values.Count
+            && this.Values.All(kv => other.Values.TryGetValue(kv.Key, out var v) && v == kv.Value)
             && this.Commands.Count == other.Commands.Count
             && this.Commands.All(kv => other.Commands.TryGetValue(kv.Key, out var v) && v == kv.Value);
     }
 
-    internal sealed record LevelInfo(String Path, String Name);
+    // An entry of a folder: level, asset, layout or bookmark.
+    internal sealed record ListItem(String Id, String Name, Boolean Pinned = false);
 
     // Status polling, editor events (haptics), levels and synchronous editor commands.
     // Polls ~3x per second while the editor is in front and ~1x per second otherwise; nothing at all
@@ -51,13 +62,20 @@ namespace Loupedeck.InstantActionsUnrealPlugin
 
         public EditorStatus Status { get; private set; } = EditorStatus.Disconnected;
 
-        public IReadOnlyList<LevelInfo> Levels { get; private set; } = Array.Empty<LevelInfo>();
+        private readonly System.Collections.Concurrent.ConcurrentDictionary<String, IReadOnlyList<ListItem>> _lists =
+            new System.Collections.Concurrent.ConcurrentDictionary<String, IReadOnlyList<ListItem>>();
+
+        // False until an editor plugin that reports folder lists was seen.
+        public Boolean HasLists { get; private set; }
+
+        public IReadOnlyList<ListItem> GetList(String name) => this._lists.TryGetValue(name, out var items) ? items : Array.Empty<ListItem>();
 
         public event Action StatusChanged;
 
         public event Action<String> EditorEvent;
 
-        public event Action LevelsChanged;
+        // The argument is the name of the list.
+        public event Action<String> ListsChanged;
 
         public Boolean IsConnected => this.PickTarget(null) != null;
 
@@ -66,8 +84,13 @@ namespace Loupedeck.InstantActionsUnrealPlugin
         public Task<Boolean?> TryRunUiCommandAsync(String uiCommand) =>
             this.RunAndRefreshAsync(new Dictionary<String, Object> { ["cmd"] = "run", ["uiCommand"] = uiCommand });
 
-        public Task<Boolean?> TryOpenLevelAsync(String packageName) =>
-            this.RunAndRefreshAsync(new Dictionary<String, Object> { ["cmd"] = "run", ["level"] = packageName });
+        // Opens or applies an item of a folder list.
+        public Task<Boolean?> TryRunListItemAsync(String list, String id) => this.RunAndRefreshAsync(list == "levels"
+            ? new Dictionary<String, Object> { ["cmd"] = "run", ["level"] = id }
+            : new Dictionary<String, Object> { ["cmd"] = "run", ["list"] = list, ["item"] = id });
+
+        public Task<Boolean?> TryTurnDialAsync(String dial, Int32 delta) =>
+            this.RunAndRefreshAsync(new Dictionary<String, Object> { ["cmd"] = "run", ["dial"] = dial, ["delta"] = delta });
 
         // Runs an editor plugin action id (custom actions, API-only built-ins). Null: not reachable.
         public Task<Boolean?> TryRunActionAsync(String actionId) => Task.Run<Boolean?>(() =>
@@ -196,7 +219,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
 
                 var root = response.Value;
                 this.HandleEvents(target, root);
-                this.HandleLevels(target, root);
+                this.HandleLists(target, root);
                 this.Publish(ParseStatus(root));
             }
             catch (Exception ex)
@@ -235,31 +258,46 @@ namespace Loupedeck.InstantActionsUnrealPlugin
             target.LastEventSeq = Math.Max(target.LastEventSeq, seq);
         }
 
-        private void HandleLevels(EditorInstance target, JsonElement root)
+        // Folder lists are downloaded only when the editor reports a new revision of them.
+        private void HandleLists(EditorInstance target, JsonElement root)
         {
-            var revision = root.TryGetProperty("levelsRevision", out var r) ? r.GetInt32() : -1;
-            if (revision == target.LevelsRevision)
+            var levelsRevision = root.TryGetProperty("levelsRevision", out var lr) ? lr.GetInt32() : -1;
+            if (levelsRevision != target.LevelsRevision
+                && Request(target, new Dictionary<String, Object> { ["cmd"] = "levels" }) is JsonElement levels && IsOk(levels))
             {
-                return;
+                target.LevelsRevision = levels.TryGetProperty("revision", out var r) ? r.GetInt32() : levelsRevision;
+                target.Lists["levels"] = ParseList(levels.GetProperty("levels"), "path");
             }
 
-            var response = Request(target, new Dictionary<String, Object> { ["cmd"] = "levels" });
-            if (response == null || !IsOk(response.Value))
+            var listsRevision = root.TryGetProperty("listsRevision", out var sr) ? sr.GetInt32() : -1;
+            if (listsRevision != target.ListsRevision
+                && Request(target, new Dictionary<String, Object> { ["cmd"] = "lists" }) is JsonElement lists && IsOk(lists))
             {
-                return;
+                target.ListsRevision = lists.TryGetProperty("revision", out var r) ? r.GetInt32() : listsRevision;
+                foreach (var list in lists.GetProperty("lists").EnumerateObject())
+                {
+                    target.Lists[list.Name] = ParseList(list.Value, "id");
+                }
             }
 
-            var levels = new List<LevelInfo>();
-            foreach (var item in response.Value.GetProperty("levels").EnumerateArray())
+            // Another editor in front brings its own lists.
+            this.HasLists = target.ListsRevision > 0;
+            foreach (var (name, items) in target.Lists)
             {
-                levels.Add(new LevelInfo(item.GetProperty("path").GetString(), item.GetProperty("name").GetString()));
+                if (!this._lists.TryGetValue(name, out var known) || !known.SequenceEqual(items))
+                {
+                    this._lists[name] = items;
+                    PluginLog.Info($"List '{name}' updated: {items.Count}");
+                    this.ListsChanged?.Invoke(name);
+                }
             }
-
-            target.LevelsRevision = response.Value.TryGetProperty("revision", out var lr) ? lr.GetInt32() : revision;
-            this.Levels = levels;
-            PluginLog.Info($"Levels updated: {levels.Count}");
-            this.LevelsChanged?.Invoke();
         }
+
+        private static IReadOnlyList<ListItem> ParseList(JsonElement items, String idProperty) =>
+            items.EnumerateArray().Select(i => new ListItem(
+                i.GetProperty(idProperty).GetString(),
+                i.GetProperty("name").GetString(),
+                i.TryGetProperty("pinned", out var pinned) && pinned.GetBoolean())).ToArray();
 
         private static EditorStatus ParseStatus(JsonElement root)
         {
@@ -287,6 +325,11 @@ namespace Loupedeck.InstantActionsUnrealPlugin
                 Pie = status.TryGetProperty("pie", out var pie) ? pie.GetString() : "none",
                 Paused = status.TryGetProperty("paused", out var paused) && paused.ValueKind == JsonValueKind.True,
                 Compiling = status.TryGetProperty("compiling", out var compiling) && compiling.ValueKind == JsonValueKind.True,
+                Compile = status.TryGetProperty("compile", out var compile) ? compile.GetString() : "none",
+                Errors = status.TryGetProperty("errors", out var errors) ? errors.GetInt32() : 0,
+                Values = status.TryGetProperty("values", out var values) && values.ValueKind == JsonValueKind.Object
+                    ? values.EnumerateObject().ToDictionary(v => v.Name, v => v.Value.GetString())
+                    : new Dictionary<String, String>(),
                 Level = status.TryGetProperty("level", out var level) ? level.GetString() : "",
                 Commands = commands,
             };
