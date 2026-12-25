@@ -40,6 +40,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
                 this._version = bridge.CurrentEngineVersion();
             }
 
+            this.Plugin.Localization.LanguageChanged += this.OnLanguageChanged;
             return true;
         }
 
@@ -51,6 +52,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
                 bridge.StatusChanged -= this.OnStatusChanged;
             }
 
+            this.Plugin.Localization.LanguageChanged -= this.OnLanguageChanged;
             return true;
         }
 
@@ -69,7 +71,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
                 return actionParameter;
             }
 
-            return action.State == StateKind.Play && this.Bridge?.Status.IsPlaying == true ? "Stop" : action.Name;
+            return action.State == StateKind.Play && this.Bridge?.Status.IsPlaying == true ? this.Plugin.Localize("Stop") : this.Plugin.Localize(action.Name);
         }
 
         protected override BitmapImage GetCommandImage(String actionParameter, PluginImageSize imageSize)
@@ -198,8 +200,10 @@ namespace Loupedeck.InstantActionsUnrealPlugin
             var text = this.Bridge?.Status.Connected == true
                 ? "This action is not available in Unreal Editor right now."
                 : "Install the Instant Actions plugin in Unreal Engine, or assign a shortcut to this command in Unreal's Editor Preferences.";
-            this.NativeApi?.GetNativeGui()?.ShowBalloonTip(action.Name, text, BalloonTipIcon.Info);
+            this.NativeApi?.GetNativeGui()?.ShowBalloonTip(this.Plugin.Localize(action.Name), this.Plugin.Localize(text), BalloonTipIcon.Info);
         }
+
+        private void OnLanguageChanged(Object sender, LanguageChangedEventArgs e) => this.ActionImageChanged();
 
         private void OnStatusChanged()
         {

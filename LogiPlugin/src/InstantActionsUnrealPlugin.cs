@@ -45,7 +45,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
         {
             foreach (var (name, displayName, description) in HapticEvents)
             {
-                this.PluginEvents.AddEvent(name, displayName, description);
+                this.PluginEvents.AddEvent(name, this.Localize(displayName), this.Localize(description));
             }
 
             this.Bridge.EditorEvent += this.OnEditorEvent;

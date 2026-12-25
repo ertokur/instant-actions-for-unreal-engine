@@ -126,7 +126,7 @@ and connect a Custom Event to Callback. `Unregister Action`, `Execute Action`, `
 `On Action Executed` event are available too.
 
 ## Standard actions
-About 90 actions in 9 groups: **Play** (Play/Stop, Simulate, Stop, Pause, Possess/Eject, Mouse Control, Play From Here),
+155 actions in 11 groups, among them **Play** (Play/Stop, Simulate, Stop, Pause, Possess/Eject, Mouse Control, Play From Here),
 **File** (Save, Save All, Save As, New/Open Level, Open Asset), **Edit** (Undo, Redo, Cut, Copy, Paste, Duplicate, Delete,
 Rename, Select All/None), **Actors** (Group, Ungroup, Hide/Show, Select by class/children, Snap to Floor, Attach,
 Find in Content Browser, Details), **Viewport** (Focus, Game View, Immersive, Realtime, FPS, Stats, screenshots),
@@ -135,6 +135,12 @@ lighting and complexity modes), **Transform** (Select/Move/Rotate/Scale, Local/W
 **Tools** (Live Coding, Build Lighting/All, Recompile Shaders, Profile GPU, Console, Content Browser/Drawer,
 Output Log, Fullscreen, Stat FPS/Unit, preferences). Default shortcuts come from the engine sources; the plugin picks
 them by the version of the running editor. Each action has its own icon ([Tabler Icons](https://tabler.io/icons), MIT).
+
+The default ring holds Play/Stop, Save All, Undo, Redo, Focus Selected, Live Coding and two nested folders, *Actors* and
+*Viewport*, with 8 actions each.
+
+The plugin follows the Options+ language: English, German, Spanish, French, Portuguese, Russian, Korean, Simplified
+Chinese and Japanese.
 
 With the editor plugin:
 * **Live state on the buttons** — Play turns into Stop, Pause and Live Coding light up while active, the current gizmo

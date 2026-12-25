@@ -49,7 +49,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
 
         public override PluginDynamicFolderNavigation GetNavigationArea(DeviceType deviceType) => PluginDynamicFolderNavigation.ButtonArea;
 
-        public override String GetButtonDisplayName(PluginImageSize imageSize) => "Levels";
+        public override String GetButtonDisplayName(PluginImageSize imageSize) => this.Plugin.Localize("Levels");
 
         public override BitmapImage GetButtonImage(PluginImageSize imageSize) => IconRenderer.Render("map", IconRenderer.Normal, imageSize);
 
@@ -65,7 +65,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
                 return level.Name;
             }
 
-            return this.Bridge?.Status.Connected == true ? "No levels" : "Editor plugin needed";
+            return this.Plugin.Localize(this.Bridge?.Status.Connected == true ? "No levels" : "Editor plugin needed");
         }
 
         public override BitmapImage GetCommandImage(String actionParameter, PluginImageSize imageSize)

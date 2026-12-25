@@ -1,0 +1,1228 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff version="1.2">
+  <file original="$InstantActionsUnreal___@general" source-language="en-US" target-language="zh-CN" datatype="plaintext">
+    <body>
+      <group id="@general">
+        <trans-unit id="$InstantActionsUnreal___General___ResetDisplayNameTemplate" translate="yes">
+          <source>Reset %</source>
+          <target state="translated">重置 %</target>
+        </trans-unit>
+      </group>
+      <group id="@modes">
+        <trans-unit id="$InstantActionsUnreal___ModeName___main" translate="yes">
+          <source>Main</source>
+          <target state="translated">主要</target>
+        </trans-unit>
+      </group>
+      <group id="@resources" />
+    </body>
+  </file>
+  <file original="$InstantActionsUnreal___main" source-language="en-US" target-language="zh-CN" datatype="plaintext">
+    <body>
+      <group id="@commands">
+        <group id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand">
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.toggle" translate="yes">
+            <source>Play / Stop</source>
+            <target state="translated">运行 / 停止</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.toggle###description" translate="yes">
+            <source>UE 4.27: Alt+P, UE 5: Alt+P. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+P, UE 5: Alt+P. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.simulate" translate="yes">
+            <source>Simulate</source>
+            <target state="translated">模拟</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.simulate###description" translate="yes">
+            <source>UE 4.27: Alt+S, UE 5: Alt+S. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+S, UE 5: Alt+S. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.stop" translate="yes">
+            <source>Stop</source>
+            <target state="translated">停止</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.stop###description" translate="yes">
+            <source>UE 4.27: Esc, UE 5: Esc. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Esc, UE 5: Esc. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.pause" translate="yes">
+            <source>Pause / Resume</source>
+            <target state="translated">暂停 / 继续</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.pause###description" translate="yes">
+            <source>UE 4.27: Pause, UE 5: Pause. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Pause, UE 5: Pause. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.eject" translate="yes">
+            <source>Possess / Eject</source>
+            <target state="translated">控制 / 弹出</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.eject###description" translate="yes">
+            <source>UE 4.27: F8, UE 5: F8. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F8, UE 5: F8. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.mouse" translate="yes">
+            <source>Mouse Control</source>
+            <target state="translated">鼠标控制</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.mouse###description" translate="yes">
+            <source>UE 4.27: Shift+F1, UE 5: Shift+F1. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+F1, UE 5: Shift+F1. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.from_here" translate="yes">
+            <source>Play From Here</source>
+            <target state="translated">从此处运行</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.from_here###description" translate="yes">
+            <source>UE 5.8+: Alt+Shift+P. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: Alt+Shift+P. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.new_window" translate="yes">
+            <source>Play in New Window</source>
+            <target state="translated">在新窗口中运行</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.new_window###description" translate="yes">
+            <source>Needs the InstantActions editor plugin.</source>
+            <target state="translated">需要编辑器插件 InstantActions。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.standalone" translate="yes">
+            <source>Play Standalone Game</source>
+            <target state="translated">独立进程游戏</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.vr" translate="yes">
+            <source>VR Preview</source>
+            <target state="translated">VR 预览</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.frame_advance" translate="yes">
+            <source>Frame Advance</source>
+            <target state="translated">前进一帧</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.keep_changes" translate="yes">
+            <source>Keep Simulation Changes</source>
+            <target state="translated">保留模拟变更</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.keep_changes###description" translate="yes">
+            <source>UE 4.27: K, UE 5: K. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: K, UE 5: K. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.save" translate="yes">
+            <source>Save Current Level</source>
+            <target state="translated">保存当前关卡</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.save###description" translate="yes">
+            <source>UE 4.27: Ctrl+S, UE 5: Ctrl+S. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+S, UE 5: Ctrl+S. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.save_all" translate="yes">
+            <source>Save All</source>
+            <target state="translated">保存所有</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.save_all###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+S, UE 5: Ctrl+Shift+S. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+S, UE 5: Ctrl+Shift+S. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.save_as" translate="yes">
+            <source>Save Current As</source>
+            <target state="translated">另存为</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.save_as###description" translate="yes">
+            <source>UE 4.27: Ctrl+Alt+S, UE 5: Ctrl+Alt+S. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Alt+S, UE 5: Ctrl+Alt+S. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.new_level" translate="yes">
+            <source>New Level</source>
+            <target state="translated">新建关卡</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.new_level###description" translate="yes">
+            <source>UE 4.27: Ctrl+N, UE 5: Ctrl+N. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+N, UE 5: Ctrl+N. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.open_level" translate="yes">
+            <source>Open Level</source>
+            <target state="translated">打开关卡</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.open_level###description" translate="yes">
+            <source>UE 4.27: Ctrl+O, UE 5: Ctrl+O. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+O, UE 5: Ctrl+O. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.open_asset" translate="yes">
+            <source>Open Asset</source>
+            <target state="translated">打开资产</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.open_asset###description" translate="yes">
+            <source>UE 4.27: Ctrl+P, UE 5: Ctrl+P. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+P, UE 5: Ctrl+P. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.choose_save" translate="yes">
+            <source>Choose Files to Save</source>
+            <target state="translated">选择要保存的文件</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.choose_save###description" translate="yes">
+            <source>UE 5: Ctrl+Alt+Shift+S. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5: Ctrl+Alt+Shift+S. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.undo" translate="yes">
+            <source>Undo</source>
+            <target state="translated">撤销</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.undo###description" translate="yes">
+            <source>UE 4.27: Ctrl+Z, UE 5: Ctrl+Z. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Z, UE 5: Ctrl+Z. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.redo" translate="yes">
+            <source>Redo</source>
+            <target state="translated">重做</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.redo###description" translate="yes">
+            <source>UE 4.27: Ctrl+Y, UE 5: Ctrl+Y. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Y, UE 5: Ctrl+Y. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.cut" translate="yes">
+            <source>Cut</source>
+            <target state="translated">剪切</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.cut###description" translate="yes">
+            <source>UE 4.27: Ctrl+X, UE 5: Ctrl+X. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+X, UE 5: Ctrl+X. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.copy" translate="yes">
+            <source>Copy</source>
+            <target state="translated">复制</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.copy###description" translate="yes">
+            <source>UE 4.27: Ctrl+C, UE 5: Ctrl+C. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+C, UE 5: Ctrl+C. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.paste" translate="yes">
+            <source>Paste</source>
+            <target state="translated">粘贴</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.paste###description" translate="yes">
+            <source>UE 4.27: Ctrl+V, UE 5: Ctrl+V. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+V, UE 5: Ctrl+V. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.duplicate" translate="yes">
+            <source>Duplicate</source>
+            <target state="translated">创建副本</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.duplicate###description" translate="yes">
+            <source>UE 4.27: Ctrl+W, UE 5: Ctrl+D. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+W, UE 5: Ctrl+D. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.delete" translate="yes">
+            <source>Delete</source>
+            <target state="translated">删除</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.delete###description" translate="yes">
+            <source>UE 4.27: Delete, UE 5: Delete. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Delete, UE 5: Delete. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.rename" translate="yes">
+            <source>Rename</source>
+            <target state="translated">重命名</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.rename###description" translate="yes">
+            <source>UE 4.27: F2, UE 5: F2. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F2, UE 5: F2. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.select_all" translate="yes">
+            <source>Select All</source>
+            <target state="translated">全选</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.select_all###description" translate="yes">
+            <source>UE 4.27: Ctrl+A, UE 5: Ctrl+A. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+A, UE 5: Ctrl+A. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.select_none" translate="yes">
+            <source>Unselect All</source>
+            <target state="translated">取消全选</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.group" translate="yes">
+            <source>Group</source>
+            <target state="translated">分组</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.group###description" translate="yes">
+            <source>UE 4.27: Ctrl+G, UE 5: Ctrl+G. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+G, UE 5: Ctrl+G. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.ungroup" translate="yes">
+            <source>Ungroup</source>
+            <target state="translated">取消分组</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.ungroup###description" translate="yes">
+            <source>UE 4.27: Shift+G, UE 5: Shift+G. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+G, UE 5: Shift+G. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.hide" translate="yes">
+            <source>Hide Selected</source>
+            <target state="translated">隐藏选中项</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.hide###description" translate="yes">
+            <source>UE 4.27: H, UE 5: H, UE 5.8+: editor plugin only. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: H, UE 5: H, UE 5.8+: 仅限编辑器插件. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.show_selected" translate="yes">
+            <source>Show Selected</source>
+            <target state="translated">显示选中项</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.show_selected###description" translate="yes">
+            <source>UE 4.27: Shift+H, UE 5: Shift+H, UE 5.8+: editor plugin only. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+H, UE 5: Shift+H, UE 5.8+: 仅限编辑器插件. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.show_all" translate="yes">
+            <source>Show All</source>
+            <target state="translated">显示全部</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.show_all###description" translate="yes">
+            <source>UE 4.27: Ctrl+H, UE 5: Ctrl+H. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+H, UE 5: Ctrl+H. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_class" translate="yes">
+            <source>Select All of Same Class</source>
+            <target state="translated">选择同类</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_class###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+A, UE 5: Ctrl+Shift+A. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+A, UE 5: Ctrl+Shift+A. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_children" translate="yes">
+            <source>Select Immediate Children</source>
+            <target state="translated">选择直接子项</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_children###description" translate="yes">
+            <source>UE 4.27: Ctrl+Alt+D, UE 5: Ctrl+Alt+D. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Alt+D, UE 5: Ctrl+Alt+D. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.snap_floor" translate="yes">
+            <source>Snap to Floor</source>
+            <target state="translated">对齐到地面</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.snap_floor###description" translate="yes">
+            <source>UE 4.27: End, UE 5: End. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: End, UE 5: End. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.snap_pivot_floor" translate="yes">
+            <source>Snap Pivot to Floor</source>
+            <target state="translated">枢轴对齐到地面</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.snap_pivot_floor###description" translate="yes">
+            <source>UE 4.27: Alt+End, UE 5: Alt+End. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+End, UE 5: Alt+End. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.attach" translate="yes">
+            <source>Attach Selected</source>
+            <target state="translated">附加选中项</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.attach###description" translate="yes">
+            <source>UE 4.27: Alt+B, UE 5: Alt+B. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+B, UE 5: Alt+B. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.find_in_cb" translate="yes">
+            <source>Find in Content Browser</source>
+            <target state="translated">在内容浏览器中查找</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.find_in_cb###description" translate="yes">
+            <source>UE 4.27: Ctrl+B, UE 5: Ctrl+B. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+B, UE 5: Ctrl+B. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.details" translate="yes">
+            <source>Actor Details</source>
+            <target state="translated">Actor 细节</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.details###description" translate="yes">
+            <source>UE 4.27: F4, UE 5: F4. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F4, UE 5: F4. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.edit_asset" translate="yes">
+            <source>Edit Asset</source>
+            <target state="translated">编辑资产</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.edit_asset###description" translate="yes">
+            <source>UE 4.27: Ctrl+E, UE 5: Ctrl+E. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+E, UE 5: Ctrl+E. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.attach_interactive" translate="yes">
+            <source>Attach Interactive</source>
+            <target state="translated">交互式附加</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.attach_interactive###description" translate="yes">
+            <source>UE 4.27: Alt+A, UE 5: Alt+A. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+A, UE 5: Alt+A. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.detach" translate="yes">
+            <source>Detach</source>
+            <target state="translated">分离</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.snap_origin_grid" translate="yes">
+            <source>Snap Origin to Grid</source>
+            <target state="translated">原点对齐到网格</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.snap_origin_grid###description" translate="yes">
+            <source>UE 4.27: Ctrl+End, UE 5: Ctrl+End. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+End, UE 5: Ctrl+End. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.snap_bottom_floor" translate="yes">
+            <source>Snap Bottom to Floor</source>
+            <target state="translated">底部对齐到地面</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.snap_bottom_floor###description" translate="yes">
+            <source>UE 4.27: Shift+End, UE 5: Shift+End. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+End, UE 5: Shift+End. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_descendants" translate="yes">
+            <source>Select All Descendants</source>
+            <target state="translated">选择所有后代</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_descendants###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+D, UE 5: Ctrl+Shift+D. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+D, UE 5: Ctrl+Shift+D. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_same_mesh" translate="yes">
+            <source>Select Same Static Mesh</source>
+            <target state="translated">选择相同网格体</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_same_mesh###description" translate="yes">
+            <source>UE 4.27: Shift+E, UE 5: Shift+E. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+E, UE 5: Shift+E. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_same_material" translate="yes">
+            <source>Select Same Material</source>
+            <target state="translated">选择相同材质</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.invert_selection" translate="yes">
+            <source>Invert Selection</source>
+            <target state="translated">反转选择</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.group_selection" translate="yes">
+            <source>Allow Group Selection</source>
+            <target state="translated">允许选择组</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.group_selection###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+G, UE 5: Ctrl+Shift+G. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+G, UE 5: Ctrl+Shift+G. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.translucent_selection" translate="yes">
+            <source>Translucent Selection</source>
+            <target state="translated">允许选择半透明</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.translucent_selection###description" translate="yes">
+            <source>UE 4.27: T, UE 5: T. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: T, UE 5: T. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.show_only_selected" translate="yes">
+            <source>Show Only Selected</source>
+            <target state="translated">仅显示选中项</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.reference_viewer" translate="yes">
+            <source>Reference Viewer</source>
+            <target state="translated">引用查看器</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.reference_viewer###description" translate="yes">
+            <source>UE 5: Alt+Shift+R. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5: Alt+Shift+R. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.camera_to_object" translate="yes">
+            <source>Move Camera to Object</source>
+            <target state="translated">摄像机移至对象</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.object_to_camera" translate="yes">
+            <source>Move Object to Camera</source>
+            <target state="translated">对象移至摄像机</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.reset_pivot" translate="yes">
+            <source>Reset Pivot Offset</source>
+            <target state="translated">重置枢轴偏移</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.convert_blueprint" translate="yes">
+            <source>Convert to Blueprint</source>
+            <target state="translated">转换为蓝图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.focus" translate="yes">
+            <source>Focus Selected</source>
+            <target state="translated">聚焦选中项</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.focus###description" translate="yes">
+            <source>UE 4.27: F, UE 5: F. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F, UE 5: F. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.focus_all" translate="yes">
+            <source>Focus in All Viewports</source>
+            <target state="translated">在所有视口中聚焦</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.focus_all###description" translate="yes">
+            <source>UE 4.27: Shift+F, UE 5: Shift+F. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+F, UE 5: Shift+F. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.focus_clip" translate="yes">
+            <source>Focus and Clip</source>
+            <target state="translated">聚焦并裁剪</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.focus_clip###description" translate="yes">
+            <source>UE 5.8+: Ctrl+Alt+F. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: Ctrl+Alt+F. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.game_view" translate="yes">
+            <source>Game View</source>
+            <target state="translated">游戏视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.game_view###description" translate="yes">
+            <source>UE 4.27: G, UE 5: G. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: G, UE 5: G. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.immersive" translate="yes">
+            <source>Immersive Mode</source>
+            <target state="translated">沉浸模式</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.immersive###description" translate="yes">
+            <source>UE 4.27: F11, UE 5: F11. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F11, UE 5: F11. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.realtime" translate="yes">
+            <source>Realtime</source>
+            <target state="translated">实时</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.realtime###description" translate="yes">
+            <source>UE 4.27: Ctrl+R, UE 5: Ctrl+R. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+R, UE 5: Ctrl+R. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.fps" translate="yes">
+            <source>Show FPS</source>
+            <target state="translated">显示 FPS</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.fps###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+H, UE 5: Ctrl+Shift+H. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+H, UE 5: Ctrl+Shift+H. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.stats" translate="yes">
+            <source>Show Stats</source>
+            <target state="translated">显示统计数据</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.stats###description" translate="yes">
+            <source>UE 4.27: Shift+L, UE 5: Shift+L. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+L, UE 5: Shift+L. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.screen_capture" translate="yes">
+            <source>Screen Capture</source>
+            <target state="translated">屏幕截图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.screen_capture###description" translate="yes">
+            <source>UE 4.27: F9, UE 5: F9. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F9, UE 5: F9. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.highres_shot" translate="yes">
+            <source>High-Res Screenshot</source>
+            <target state="translated">高分辨率截图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.maximize" translate="yes">
+            <source>Maximize Viewport</source>
+            <target state="translated">最大化视口</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.toolbar" translate="yes">
+            <source>Viewport Toolbar</source>
+            <target state="translated">视口工具栏</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.toolbar###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+T, UE 5: Ctrl+Shift+T. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+T, UE 5: Ctrl+Shift+T. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.perspective" translate="yes">
+            <source>Perspective</source>
+            <target state="translated">透视</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.perspective###description" translate="yes">
+            <source>UE 4.27: Alt+G, UE 5: Alt+G. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+G, UE 5: Alt+G. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.front" translate="yes">
+            <source>Front</source>
+            <target state="translated">前视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.front###description" translate="yes">
+            <source>UE 4.27: Alt+H, UE 5: Alt+H. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+H, UE 5: Alt+H. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.back" translate="yes">
+            <source>Back</source>
+            <target state="translated">后视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.back###description" translate="yes">
+            <source>UE 4.27: Alt+Shift+H, UE 5: Alt+Shift+H. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+Shift+H, UE 5: Alt+Shift+H. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.top" translate="yes">
+            <source>Top</source>
+            <target state="translated">顶视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.top###description" translate="yes">
+            <source>UE 4.27: Alt+J, UE 5: Alt+J. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+J, UE 5: Alt+J. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.bottom" translate="yes">
+            <source>Bottom</source>
+            <target state="translated">底视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.bottom###description" translate="yes">
+            <source>UE 4.27: Alt+Shift+J, UE 5: Alt+Shift+J. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+Shift+J, UE 5: Alt+Shift+J. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.left" translate="yes">
+            <source>Left</source>
+            <target state="translated">左视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.left###description" translate="yes">
+            <source>UE 4.27: Alt+K, UE 5: Alt+K. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+K, UE 5: Alt+K. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.right" translate="yes">
+            <source>Right</source>
+            <target state="translated">右视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.right###description" translate="yes">
+            <source>UE 4.27: Alt+Shift+K, UE 5: Alt+Shift+K. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+Shift+K, UE 5: Alt+Shift+K. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.pilot" translate="yes">
+            <source>Pilot Actor</source>
+            <target state="translated">控制 Actor</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.pilot###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+P, UE 5: Ctrl+Shift+P. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+P, UE 5: Ctrl+Shift+P. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.pilot_view" translate="yes">
+            <source>Pilot Camera View</source>
+            <target state="translated">控制摄像机视图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.pilot_view###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+C, UE 5: Ctrl+Shift+C. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+C, UE 5: Ctrl+Shift+C. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.bookmark_1" translate="yes">
+            <source>Go to Bookmark 1</source>
+            <target state="translated">前往书签 1</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.bookmark_1###description" translate="yes">
+            <source>UE 4.27: 1, UE 5: 1. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: 1, UE 5: 1. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.bookmark_2" translate="yes">
+            <source>Go to Bookmark 2</source>
+            <target state="translated">前往书签 2</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.bookmark_2###description" translate="yes">
+            <source>UE 4.27: 2, UE 5: 2. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: 2, UE 5: 2. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.bookmark_3" translate="yes">
+            <source>Go to Bookmark 3</source>
+            <target state="translated">前往书签 3</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.bookmark_3###description" translate="yes">
+            <source>UE 4.27: 3, UE 5: 3. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: 3, UE 5: 3. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.set_bookmark_1" translate="yes">
+            <source>Set Bookmark 1</source>
+            <target state="translated">设置书签 1</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.set_bookmark_1###description" translate="yes">
+            <source>UE 4.27: Ctrl+1, UE 5: Ctrl+1. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+1, UE 5: Ctrl+1. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.set_bookmark_2" translate="yes">
+            <source>Set Bookmark 2</source>
+            <target state="translated">设置书签 2</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.set_bookmark_2###description" translate="yes">
+            <source>UE 4.27: Ctrl+2, UE 5: Ctrl+2. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+2, UE 5: Ctrl+2. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.set_bookmark_3" translate="yes">
+            <source>Set Bookmark 3</source>
+            <target state="translated">设置书签 3</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.set_bookmark_3###description" translate="yes">
+            <source>UE 4.27: Ctrl+3, UE 5: Ctrl+3. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+3, UE 5: Ctrl+3. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.lit" translate="yes">
+            <source>Lit</source>
+            <target state="translated">光照</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.lit###description" translate="yes">
+            <source>UE 4.27: Alt+4, UE 5: Alt+4. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+4, UE 5: Alt+4. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.unlit" translate="yes">
+            <source>Unlit</source>
+            <target state="translated">无光照</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.unlit###description" translate="yes">
+            <source>UE 4.27: Alt+3, UE 5: Alt+3. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+3, UE 5: Alt+3. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.wireframe" translate="yes">
+            <source>Wireframe</source>
+            <target state="translated">线框</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.wireframe###description" translate="yes">
+            <source>UE 4.27: Alt+2, UE 5: Alt+2. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+2, UE 5: Alt+2. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.lit_wireframe" translate="yes">
+            <source>Lit Wireframe</source>
+            <target state="translated">光照线框</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.lit_wireframe###description" translate="yes">
+            <source>UE 5: Alt+9, UE 5.8+: editor plugin only. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5: Alt+9, UE 5.8+: 仅限编辑器插件. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.detail_lighting" translate="yes">
+            <source>Detail Lighting</source>
+            <target state="translated">细节光照</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.detail_lighting###description" translate="yes">
+            <source>UE 4.27: Alt+5, UE 5: Alt+5. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+5, UE 5: Alt+5. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.lighting_only" translate="yes">
+            <source>Lighting Only</source>
+            <target state="translated">仅光照</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.lighting_only###description" translate="yes">
+            <source>UE 4.27: Alt+6, UE 5: Alt+6. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+6, UE 5: Alt+6. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.light_complexity" translate="yes">
+            <source>Light Complexity</source>
+            <target state="translated">光照复杂度</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.light_complexity###description" translate="yes">
+            <source>UE 4.27: Alt+7, UE 5: Alt+7. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+7, UE 5: Alt+7. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.shader_complexity" translate="yes">
+            <source>Shader Complexity</source>
+            <target state="translated">着色器复杂度</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.shader_complexity###description" translate="yes">
+            <source>UE 4.27: Alt+8, UE 5: Alt+8. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+8, UE 5: Alt+8. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.lightmap_density" translate="yes">
+            <source>Lightmap Density</source>
+            <target state="translated">光照贴图密度</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.lightmap_density###description" translate="yes">
+            <source>UE 4.27: Alt+0, UE 5: Alt+0. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+0, UE 5: Alt+0. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.path_tracing" translate="yes">
+            <source>Path Tracing</source>
+            <target state="translated">路径追踪</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.quad_overdraw" translate="yes">
+            <source>Quad Overdraw</source>
+            <target state="translated">四边形过度绘制</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.player_collision" translate="yes">
+            <source>Player Collision</source>
+            <target state="translated">玩家碰撞</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.reflections" translate="yes">
+            <source>Reflections</source>
+            <target state="translated">反射</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.select" translate="yes">
+            <source>Select Mode</source>
+            <target state="translated">选择模式</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.select###description" translate="yes">
+            <source>UE 5: Q. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5: Q. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.move" translate="yes">
+            <source>Move</source>
+            <target state="translated">移动</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.move###description" translate="yes">
+            <source>UE 4.27: W, UE 5: W. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: W, UE 5: W. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.rotate" translate="yes">
+            <source>Rotate</source>
+            <target state="translated">旋转</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.rotate###description" translate="yes">
+            <source>UE 4.27: E, UE 5: E. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: E, UE 5: E. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.scale" translate="yes">
+            <source>Scale</source>
+            <target state="translated">缩放</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.scale###description" translate="yes">
+            <source>UE 4.27: R, UE 5: R. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: R, UE 5: R. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.cycle" translate="yes">
+            <source>Cycle Gizmo</source>
+            <target state="translated">切换控件</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.cycle###description" translate="yes">
+            <source>UE 4.27: Space, UE 5: Space. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Space, UE 5: Space. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.coord_system" translate="yes">
+            <source>Local / World</source>
+            <target state="translated">本地 / 世界</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.coord_system###description" translate="yes">
+            <source>UE 4.27: Ctrl+`, UE 5: Ctrl+`. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+`, UE 5: Ctrl+`. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___grid.increase" translate="yes">
+            <source>Grid Size +</source>
+            <target state="translated">网格大小 +</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___grid.increase###description" translate="yes">
+            <source>UE 4.27: ], UE 5: ]. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: ], UE 5: ]. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___grid.decrease" translate="yes">
+            <source>Grid Size -</source>
+            <target state="translated">网格大小 -</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___grid.decrease###description" translate="yes">
+            <source>UE 4.27: [, UE 5: [. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: [, UE 5: [. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___grid.rotation_increase" translate="yes">
+            <source>Rotation Grid +</source>
+            <target state="translated">旋转网格 +</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___grid.rotation_increase###description" translate="yes">
+            <source>UE 4.27: Shift+], UE 5: Shift+]. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+], UE 5: Shift+]. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___grid.rotation_decrease" translate="yes">
+            <source>Rotation Grid -</source>
+            <target state="translated">旋转网格 -</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___grid.rotation_decrease###description" translate="yes">
+            <source>UE 4.27: Shift+[, UE 5: Shift+[. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+[, UE 5: Shift+[. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.actor" translate="yes">
+            <source>Actor Snapping</source>
+            <target state="translated">Actor 对齐</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.actor###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+K, UE 5: Ctrl+Shift+K. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+K, UE 5: Ctrl+Shift+K. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.surface" translate="yes">
+            <source>Surface Snapping</source>
+            <target state="translated">表面对齐</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.surface###description" translate="yes">
+            <source>UE 5.8+: Z. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: Z. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.current_tool" translate="yes">
+            <source>Toggle Tool Snapping</source>
+            <target state="translated">切换工具对齐</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.current_tool###description" translate="yes">
+            <source>UE 5.8+: X. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: X. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___gizmo.bigger" translate="yes">
+            <source>Gizmo Size +</source>
+            <target state="translated">控件大小 +</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___gizmo.bigger###description" translate="yes">
+            <source>UE 5.8+: Shift+=. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: Shift+=. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___gizmo.smaller" translate="yes">
+            <source>Gizmo Size -</source>
+            <target state="translated">控件大小 -</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___gizmo.smaller###description" translate="yes">
+            <source>UE 5.8+: Shift+-. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: Shift+-. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___gizmo.reset" translate="yes">
+            <source>Gizmo Size Reset</source>
+            <target state="translated">重置控件大小</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___gizmo.reset###description" translate="yes">
+            <source>UE 5.8+: =. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: =. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.grid" translate="yes">
+            <source>Grid Snap</source>
+            <target state="translated">网格对齐</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.rotation" translate="yes">
+            <source>Rotation Snap</source>
+            <target state="translated">旋转对齐</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.scale" translate="yes">
+            <source>Scale Snap</source>
+            <target state="translated">缩放对齐</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edmode.landscape" translate="yes">
+            <source>Landscape Mode</source>
+            <target state="translated">地形模式</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edmode.landscape###description" translate="yes">
+            <source>UE 4.27: Shift+2, UE 5: Shift+2. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+2, UE 5: Shift+2. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edmode.foliage" translate="yes">
+            <source>Foliage Mode</source>
+            <target state="translated">植物模式</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edmode.foliage###description" translate="yes">
+            <source>UE 4.27: Shift+3, UE 5: Shift+3. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+3, UE 5: Shift+3. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edmode.mesh_paint" translate="yes">
+            <source>Mesh Paint Mode</source>
+            <target state="translated">网格体绘制模式</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edmode.mesh_paint###description" translate="yes">
+            <source>UE 4.27: Shift+4, UE 5: Shift+4. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+4, UE 5: Shift+4. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.compile" translate="yes">
+            <source>Compile Blueprint</source>
+            <target state="translated">编译蓝图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.compile###description" translate="yes">
+            <source>UE 4.27: F7, UE 5: F7. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F7, UE 5: F7. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.find" translate="yes">
+            <source>Find in Blueprint</source>
+            <target state="translated">在蓝图中查找</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.find###description" translate="yes">
+            <source>UE 4.27: Ctrl+F, UE 5: Ctrl+F. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+F, UE 5: Ctrl+F. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.find_all" translate="yes">
+            <source>Find in All Blueprints</source>
+            <target state="translated">在所有蓝图中查找</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.find_all###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+F, UE 5: Ctrl+Shift+F. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+F, UE 5: Ctrl+Shift+F. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.find_references" translate="yes">
+            <source>Find References</source>
+            <target state="translated">查找引用</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.find_references###description" translate="yes">
+            <source>UE 4.27: Alt+Shift+F, UE 5: Alt+Shift+F. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+Shift+F, UE 5: Alt+Shift+F. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.go_definition" translate="yes">
+            <source>Go to Definition</source>
+            <target state="translated">前往定义</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.breakpoint" translate="yes">
+            <source>Toggle Breakpoint</source>
+            <target state="translated">切换断点</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.step_over" translate="yes">
+            <source>Step Over</source>
+            <target state="translated">逐过程</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.step_over###description" translate="yes">
+            <source>UE 4.27: F10, UE 5: F10. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F10, UE 5: F10. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.step_into" translate="yes">
+            <source>Step Into</source>
+            <target state="translated">逐语句</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.step_out" translate="yes">
+            <source>Step Out</source>
+            <target state="translated">跳出</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.step_out###description" translate="yes">
+            <source>UE 4.27: Alt+Shift+F11, UE 5: Alt+Shift+F11. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+Shift+F11, UE 5: Alt+Shift+F11. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.straighten" translate="yes">
+            <source>Straighten Connections</source>
+            <target state="translated">拉直连接</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.straighten###description" translate="yes">
+            <source>UE 4.27: Q, UE 5: Q. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Q, UE 5: Q. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.comment" translate="yes">
+            <source>Create Comment</source>
+            <target state="translated">创建注释</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.comment###description" translate="yes">
+            <source>UE 4.27: C, UE 5: C. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: C, UE 5: C. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.align_top" translate="yes">
+            <source>Align Nodes Top</source>
+            <target state="translated">节点顶对齐</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.align_top###description" translate="yes">
+            <source>UE 4.27: Shift+W, UE 5: Shift+W. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+W, UE 5: Shift+W. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.align_left" translate="yes">
+            <source>Align Nodes Left</source>
+            <target state="translated">节点左对齐</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.align_left###description" translate="yes">
+            <source>UE 4.27: Shift+A, UE 5: Shift+A. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+A, UE 5: Shift+A. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.live_coding" translate="yes">
+            <source>Live Coding Compile</source>
+            <target state="translated">实时代码编译</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.live_coding###description" translate="yes">
+            <source>UE 4.27: Ctrl+Alt+F11, UE 5: Ctrl+Alt+F11. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Alt+F11, UE 5: Ctrl+Alt+F11. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.build_lighting" translate="yes">
+            <source>Build Lighting</source>
+            <target state="translated">构建光照</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.build_lighting###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+;, UE 5: Ctrl+Shift+;. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+;, UE 5: Ctrl+Shift+;. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.build_all" translate="yes">
+            <source>Build All</source>
+            <target state="translated">构建全部</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.recompile_shaders" translate="yes">
+            <source>Recompile Shaders</source>
+            <target state="translated">重新编译着色器</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.recompile_shaders###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+., UE 5: Ctrl+Shift+.. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+., UE 5: Ctrl+Shift+.. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.profile_gpu" translate="yes">
+            <source>Profile GPU</source>
+            <target state="translated">分析 GPU</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.profile_gpu###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+,, UE 5: Ctrl+Shift+,. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+,, UE 5: Ctrl+Shift+,. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.console" translate="yes">
+            <source>Console</source>
+            <target state="translated">控制台</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.console###description" translate="yes">
+            <source>UE 4.27: `, UE 5: `. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: `, UE 5: `. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.content_browser" translate="yes">
+            <source>Content Browser</source>
+            <target state="translated">内容浏览器</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.content_drawer" translate="yes">
+            <source>Content Drawer</source>
+            <target state="translated">内容侧滑菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.content_drawer###description" translate="yes">
+            <source>UE 5: Ctrl+Space. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5: Ctrl+Space. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.output_log_drawer" translate="yes">
+            <source>Output Log Drawer</source>
+            <target state="translated">输出日志侧滑菜单</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.output_log_drawer###description" translate="yes">
+            <source>UE 5: Alt+`. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5: Alt+`. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.output_log" translate="yes">
+            <source>Output Log</source>
+            <target state="translated">输出日志</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.fullscreen" translate="yes">
+            <source>Editor Fullscreen</source>
+            <target state="translated">编辑器全屏</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.fullscreen###description" translate="yes">
+            <source>UE 4.27: Shift+F11, UE 5: Shift+F11. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+F11, UE 5: Shift+F11. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.stat_fps" translate="yes">
+            <source>Stat FPS</source>
+            <target state="translated">Stat FPS</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.stat_unit" translate="yes">
+            <source>Stat Unit</source>
+            <target state="translated">Stat Unit</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.documentation" translate="yes">
+            <source>Documentation</source>
+            <target state="translated">文档</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.documentation###description" translate="yes">
+            <source>UE 4.27: F1, UE 5: F1, UE 5.8+: Shift+F1. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F1, UE 5: F1, UE 5.8+: Shift+F1. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.editor_preferences" translate="yes">
+            <source>Editor Preferences</source>
+            <target state="translated">编辑器偏好设置</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.editor_preferences###description" translate="yes">
+            <source>UE 5.8+: Ctrl+Alt+E. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: Ctrl+Alt+E. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.project_settings" translate="yes">
+            <source>Project Settings</source>
+            <target state="translated">项目设置</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.project_settings###description" translate="yes">
+            <source>UE 5.8+: Ctrl+Alt+P. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: Ctrl+Alt+P. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.keyboard_shortcuts" translate="yes">
+            <source>Keyboard Shortcuts</source>
+            <target state="translated">键盘快捷键</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.keyboard_shortcuts###description" translate="yes">
+            <source>UE 5.8+: Ctrl+Alt+K. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: Ctrl+Alt+K. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.sidebar_tabs" translate="yes">
+            <source>Sidebar All Tabs</source>
+            <target state="translated">所有选项卡停靠侧边栏</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.sidebar_tabs###description" translate="yes">
+            <source>UE 5: F10. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5: F10. 安装编辑器插件后，将通过编辑器执行并显示实时状态。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.level_blueprint" translate="yes">
+            <source>Level Blueprint</source>
+            <target state="translated">关卡蓝图</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.world_settings" translate="yes">
+            <source>World Settings</source>
+            <target state="translated">世界场景设置</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.open_ide" translate="yes">
+            <source>Open IDE</source>
+            <target state="translated">打开 IDE</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.instant_actions_settings" translate="yes">
+            <source>Instant Actions Settings</source>
+            <target state="translated">Instant Actions 设置</target>
+          </trans-unit>
+        </group>
+        <trans-unit id="$InstantActionsUnreal___#DynamicFolder" translate="yes">
+          <source>Dynamic Folder</source>
+          <target state="translated">动态文件夹</target>
+        </trans-unit>
+        <group id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand" />
+      </group>
+      <group id="@adjustments" />
+      <trans-unit id="$InstantActionsUnreal___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsUnrealPlugin.LevelsFolder" translate="yes">
+        <source>Levels</source>
+        <target state="translated">关卡</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsUnreal___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsUnrealPlugin.LevelsFolder###description" translate="yes">
+        <source>Open a level of the current project. Needs the InstantActions editor plugin.</source>
+        <target state="translated">打开当前项目的关卡。需要编辑器插件 InstantActions。</target>
+      </trans-unit>
+      <group id="@groups">
+        <trans-unit id="$InstantActionsUnreal___GroupName___673E2865732064C30004" translate="yes">
+          <source>Play</source>
+          <target state="translated">运行</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___E27861D6DE3199F50010" translate="yes">
+          <source>Play (UE plugin)</source>
+          <target state="translated">运行 (UE 插件)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___E0EBFC22C66E8F0B0004" translate="yes">
+          <source>File</source>
+          <target state="translated">文件</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___983AFF4B81BAB75D0004" translate="yes">
+          <source>Edit</source>
+          <target state="translated">编辑</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___766D7A25E34810190006" translate="yes">
+          <source>Actors</source>
+          <target state="translated">Actor</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___14652D493B64D5CB0012" translate="yes">
+          <source>Actors (UE plugin)</source>
+          <target state="translated">Actor (UE 插件)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___00B6D3B90B099B310008" translate="yes">
+          <source>Viewport</source>
+          <target state="translated">视口</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___B975DFD3DF24F2E30014" translate="yes">
+          <source>Viewport (UE plugin)</source>
+          <target state="translated">视口 (UE 插件)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___8BD9B0A0836D95D20006" translate="yes">
+          <source>Camera</source>
+          <target state="translated">摄像机</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___5AA367C514A1ECF2000A" translate="yes">
+          <source>View Modes</source>
+          <target state="translated">视图模式</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___5F1545122FDD2D640016" translate="yes">
+          <source>View Modes (UE plugin)</source>
+          <target state="translated">视图模式 (UE 插件)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___53AC928B1AB1099D0009" translate="yes">
+          <source>Transform</source>
+          <target state="translated">变换</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___9013177F430F524F0015" translate="yes">
+          <source>Transform (UE plugin)</source>
+          <target state="translated">变换 (UE 插件)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___F3395924904398AA000C" translate="yes">
+          <source>Editor Modes</source>
+          <target state="translated">编辑器模式</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___70EE032EFD77A2B60009" translate="yes">
+          <source>Blueprint</source>
+          <target state="translated">蓝图</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___92160E1CDDF65C8E0005" translate="yes">
+          <source>Tools</source>
+          <target state="translated">工具</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___B85D1F619069F2000011" translate="yes">
+          <source>Tools (UE plugin)</source>
+          <target state="translated">工具 (UE 插件)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___4B9ACF7622C84CAB000F" translate="yes">
+          <source>Instant Actions</source>
+          <target state="translated">Instant Actions</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___B222E03C377E4B05000F" translate="yes">
+          <source>Dynamic Folders</source>
+          <target state="translated">动态文件夹</target>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

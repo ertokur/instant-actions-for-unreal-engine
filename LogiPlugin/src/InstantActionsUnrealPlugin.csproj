@@ -29,6 +29,7 @@
   <ItemGroup>
     <!-- Tabler Icons (MIT, see Icons/LICENSE-tabler-icons.txt), drawn in state colours at run time. -->
     <EmbeddedResource Include="Icons\*.svg" />
+    <EmbeddedResource Include="Localization\translations.tsv" />
   </ItemGroup>
 
   <Target Name="CopyPackage" AfterTargets="PostBuildEvent">

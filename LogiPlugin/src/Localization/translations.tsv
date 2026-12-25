@@ -1,0 +1,195 @@
+en	ru	de	fr	es	pt	ja	ko	zh
+Play / Stop	Запуск / Стоп	Start / Stopp	Lire / Arrêter	Iniciar / Detener	Iniciar / Parar	プレイ / 停止	플레이 / 중지	运行 / 停止
+Simulate	Симуляция	Simulieren	Simuler	Simular	Simular	シミュレート	시뮬레이트	模拟
+Stop	Стоп	Stopp	Arrêter	Detener	Parar	停止	중지	停止
+Pause / Resume	Пауза / Продолжить	Pause / Fortsetzen	Pause / Reprendre	Pausar / Reanudar	Pausar / Retomar	一時停止 / 再開	일시정지 / 재개	暂停 / 继续
+Possess / Eject	Вселиться / Выйти	Übernehmen / Auswerfen	Posséder / Éjecter	Poseer / Expulsar	Possuir / Ejetar	所有 / 解除	빙의 / 꺼내기	控制 / 弹出
+Mouse Control	Управление мышью	Maussteuerung	Contrôle souris	Control del ratón	Controle do mouse	マウスコントロール	마우스 컨트롤	鼠标控制
+Play From Here	Запуск отсюда	Ab hier spielen	Lire à partir d'ici	Iniciar desde aquí	Iniciar daqui	ここからプレイ	여기서 플레이	从此处运行
+Play in New Window	Запуск в новом окне	In neuem Fenster	Lire dans une fenêtre	Iniciar en ventana nueva	Iniciar em nova janela	新規ウィンドウでプレイ	새 창에서 플레이	在新窗口中运行
+Play Standalone Game	Отдельная игра	Eigenständiges Spiel	Jeu autonome	Juego autónomo	Jogo autônomo	スタンドアロンゲーム	독립형 게임	独立进程游戏
+VR Preview	Просмотр в VR	VR-Vorschau	Aperçu VR	Vista previa de RV	Prévia em RV	VR プレビュー	VR 프리뷰	VR 预览
+Frame Advance	Следующий кадр	Nächstes Bild	Image suivante	Avanzar fotograma	Avançar quadro	フレームを進める	프레임 진행	前进一帧
+Keep Simulation Changes	Сохранить изменения симуляции	Simulation beibehalten	Garder la simulation	Mantener cambios de simulación	Manter alterações da simulação	シミュレーションの変更を維持	시뮬레이션 변경 유지	保留模拟变更
+Save Current Level	Сохранить уровень	Level speichern	Enregistrer le niveau	Guardar nivel	Salvar nível	現在のレベルを保存	현재 레벨 저장	保存当前关卡
+Save All	Сохранить всё	Alles speichern	Tout enregistrer	Guardar todo	Salvar tudo	すべて保存	모두 저장	保存所有
+Save Current As	Сохранить как	Speichern unter	Enregistrer sous	Guardar como	Salvar como	名前を付けて保存	다른 이름으로 저장	另存为
+New Level	Новый уровень	Neues Level	Nouveau niveau	Nuevo nivel	Novo nível	新規レベル	새 레벨	新建关卡
+Open Level	Открыть уровень	Level öffnen	Ouvrir un niveau	Abrir nivel	Abrir nível	レベルを開く	레벨 열기	打开关卡
+Open Asset	Открыть ассет	Asset öffnen	Ouvrir un asset	Abrir asset	Abrir asset	アセットを開く	에셋 열기	打开资产
+Choose Files to Save	Выбрать файлы для сохранения	Dateien zum Speichern	Choisir quoi enregistrer	Elegir archivos a guardar	Escolher o que salvar	保存するファイルを選択	저장할 파일 선택	选择要保存的文件
+Undo	Отменить	Rückgängig	Annuler	Deshacer	Desfazer	元に戻す	실행 취소	撤销
+Redo	Повторить	Wiederholen	Rétablir	Rehacer	Refazer	やり直す	다시 실행	重做
+Cut	Вырезать	Ausschneiden	Couper	Cortar	Recortar	切り取り	잘라내기	剪切
+Copy	Копировать	Kopieren	Copier	Copiar	Copiar	コピー	복사	复制
+Paste	Вставить	Einfügen	Coller	Pegar	Colar	貼り付け	붙여넣기	粘贴
+Duplicate	Дублировать	Duplizieren	Dupliquer	Duplicar	Duplicar	複製	복제	创建副本
+Delete	Удалить	Löschen	Supprimer	Eliminar	Excluir	削除	삭제	删除
+Rename	Переименовать	Umbenennen	Renommer	Renombrar	Renomear	名前を変更	이름 변경	重命名
+Select All	Выделить всё	Alles auswählen	Tout sélectionner	Seleccionar todo	Selecionar tudo	すべて選択	모두 선택	全选
+Unselect All	Снять выделение	Auswahl aufheben	Tout désélectionner	Deseleccionar todo	Desmarcar tudo	選択をすべて解除	모두 선택 해제	取消全选
+Group	Сгруппировать	Gruppieren	Grouper	Agrupar	Agrupar	グループ化	그룹	分组
+Ungroup	Разгруппировать	Gruppe auflösen	Dégrouper	Desagrupar	Desagrupar	グループ化解除	그룹 해제	取消分组
+Hide Selected	Скрыть выбранное	Auswahl ausblenden	Masquer la sélection	Ocultar selección	Ocultar seleção	選択を非表示	선택 숨김	隐藏选中项
+Show Selected	Показать выбранное	Auswahl anzeigen	Afficher la sélection	Mostrar selección	Mostrar seleção	選択を表示	선택 표시	显示选中项
+Show All	Показать всё	Alle anzeigen	Tout afficher	Mostrar todo	Mostrar tudo	すべて表示	모두 표시	显示全部
+Select All of Same Class	Выбрать тот же класс	Gleiche Klasse wählen	Sélectionner même classe	Seleccionar misma clase	Selecionar mesma classe	同じクラスを選択	같은 클래스 선택	选择同类
+Select Immediate Children	Выбрать прямых потомков	Direkte Children wählen	Sélectionner enfants directs	Seleccionar hijos directos	Selecionar filhos diretos	直接の子を選択	직계 자손 선택	选择直接子项
+Snap to Floor	Привязать к полу	Am Boden ausrichten	Aligner au sol	Ajustar al suelo	Encaixar no piso	床にスナップ	바닥에 스냅	对齐到地面
+Snap Pivot to Floor	Опорную точку на пол	Pivot am Boden ausrichten	Pivot au sol	Ajustar pivote al suelo	Encaixar pivô no piso	ピボットを床にスナップ	피벗을 바닥에 스냅	枢轴对齐到地面
+Attach Selected	Прикрепить выбранное	Auswahl anhängen	Attacher la sélection	Adjuntar selección	Anexar seleção	選択をアタッチ	선택 붙이기	附加选中项
+Find in Content Browser	Найти в Content Browser	Im Content Browser suchen	Trouver dans le Content Browser	Buscar en Content Browser	Localizar no Content Browser	コンテンツブラウザで検索	콘텐츠 브라우저에서 찾기	在内容浏览器中查找
+Actor Details	Свойства актора	Actor-Details	Détails de l'acteur	Detalles del actor	Detalhes do ator	アクタの詳細	액터 디테일	Actor 细节
+Edit Asset	Редактировать ассет	Asset bearbeiten	Modifier l'asset	Editar asset	Editar asset	アセットを編集	에셋 편집	编辑资产
+Attach Interactive	Прикрепить интерактивно	Interaktiv anhängen	Attacher (interactif)	Adjuntar interactivo	Anexar interativo	対話的にアタッチ	인터랙티브 붙이기	交互式附加
+Detach	Открепить	Abtrennen	Détacher	Separar	Desanexar	デタッチ	떼어내기	分离
+Snap Origin to Grid	Начало координат к сетке	Ursprung am Raster	Origine sur la grille	Ajustar origen a cuadrícula	Encaixar origem na grade	原点をグリッドにスナップ	원점을 그리드에 스냅	原点对齐到网格
+Snap Bottom to Floor	Низ объекта на пол	Unterseite auf Boden	Base au sol	Ajustar base al suelo	Encaixar base no piso	底面を床にスナップ	하단을 바닥에 스냅	底部对齐到地面
+Select All Descendants	Выбрать всех потомков	Alle Nachfahren wählen	Sélectionner descendants	Seleccionar descendientes	Selecionar descendentes	すべての子孫を選択	모든 후손 선택	选择所有后代
+Select Same Static Mesh	Выбрать тот же меш	Gleiches Mesh wählen	Sélectionner même mesh	Seleccionar misma malla	Selecionar mesma malha	同じメッシュを選択	같은 메시 선택	选择相同网格体
+Select Same Material	Выбрать тот же материал	Gleiches Material wählen	Sélectionner même matériau	Seleccionar mismo material	Selecionar mesmo material	同じマテリアルを選択	같은 머티리얼 선택	选择相同材质
+Invert Selection	Инвертировать выбор	Auswahl umkehren	Inverser la sélection	Invertir selección	Inverter seleção	選択を反転	선택 반전	反转选择
+Allow Group Selection	Выбор групп	Gruppenauswahl	Sélection de groupes	Selección de grupos	Seleção de grupos	グループ選択を許可	그룹 선택 허용	允许选择组
+Translucent Selection	Выбор прозрачных	Transparentes auswählen	Sélection translucide	Selección translúcida	Seleção translúcida	半透明を選択	반투명 선택	允许选择半透明
+Show Only Selected	Только выбранное	Nur Auswahl anzeigen	Sélection uniquement	Mostrar solo selección	Mostrar só seleção	選択のみ表示	선택만 표시	仅显示选中项
+Reference Viewer	Просмотр ссылок	Referenz-Viewer	Visionneuse de références	Visor de referencias	Visualizador de referências	リファレンスビューア	레퍼런스 뷰어	引用查看器
+Move Camera to Object	Камеру к объекту	Kamera zum Objekt	Caméra vers l'objet	Mover cámara al objeto	Mover câmera ao objeto	カメラをオブジェクトへ	카메라를 오브젝트로	摄像机移至对象
+Move Object to Camera	Объект к камере	Objekt zur Kamera	Objet vers la caméra	Mover objeto a la cámara	Mover objeto à câmera	オブジェクトをカメラへ	오브젝트를 카메라로	对象移至摄像机
+Reset Pivot Offset	Сбросить опорную точку	Pivot zurücksetzen	Réinitialiser le pivot	Restablecer pivote	Redefinir pivô	ピボットをリセット	피벗 오프셋 리셋	重置枢轴偏移
+Convert to Blueprint	Преобразовать в Blueprint	In Blueprint umwandeln	Convertir en Blueprint	Convertir en Blueprint	Converter em Blueprint	ブループリントに変換	블루프린트로 변환	转换为蓝图
+Focus Selected	Фокус на выбранном	Auswahl fokussieren	Centrer la sélection	Enfocar selección	Focar seleção	選択にフォーカス	선택에 포커스	聚焦选中项
+Focus in All Viewports	Фокус во всех окнах	In allen Viewports	Centrer partout	Enfocar en todas las vistas	Focar em todas as viewports	全ビューポートでフォーカス	모든 뷰포트에서 포커스	在所有视口中聚焦
+Focus and Clip	Фокус с отсечением	Fokus mit Clipping	Centrer et découper	Enfocar y recortar	Focar e recortar	フォーカスとクリップ	포커스 및 클립	聚焦并裁剪
+Game View	Вид игры	Spielansicht	Vue du jeu	Vista de juego	Visão do jogo	ゲームビュー	게임 뷰	游戏视图
+Immersive Mode	Иммерсивный режим	Immersiver Modus	Mode immersif	Modo inmersivo	Modo imersivo	没入モード	몰입 모드	沉浸模式
+Realtime	Реальное время	Echtzeit	Temps réel	Tiempo real	Tempo real	リアルタイム	실시간	实时
+Show FPS	Показать FPS	FPS anzeigen	Afficher les FPS	Mostrar FPS	Mostrar FPS	FPS を表示	FPS 표시	显示 FPS
+Show Stats	Показать статистику	Statistik anzeigen	Afficher les stats	Mostrar estadísticas	Mostrar estatísticas	統計を表示	통계 표시	显示统计数据
+Screen Capture	Снимок экрана	Bildschirmfoto	Capture d'écran	Captura de pantalla	Captura de tela	スクリーンキャプチャ	화면 캡처	屏幕截图
+High-Res Screenshot	Снимок высокого разрешения	Hochauflösendes Foto	Capture haute résolution	Captura en alta resolución	Captura em alta resolução	高解像度スクリーンショット	고해상도 스크린샷	高分辨率截图
+Maximize Viewport	Развернуть вьюпорт	Viewport maximieren	Agrandir le viewport	Maximizar vista	Maximizar viewport	ビューポートを最大化	뷰포트 최대화	最大化视口
+Viewport Toolbar	Панель вьюпорта	Viewport-Leiste	Barre du viewport	Barra de la vista	Barra da viewport	ビューポートツールバー	뷰포트 툴바	视口工具栏
+Perspective	Перспектива	Perspektive	Perspective	Perspectiva	Perspectiva	パースペクティブ	원근	透视
+Front	Спереди	Vorne	Avant	Frontal	Frente	前	정면	前视图
+Back	Сзади	Hinten	Arrière	Trasera	Trás	後	후면	后视图
+Top	Сверху	Oben	Dessus	Superior	Topo	上	상단	顶视图
+Bottom	Снизу	Unten	Dessous	Inferior	Base	下	하단	底视图
+Left	Слева	Links	Gauche	Izquierda	Esquerda	左	왼쪽	左视图
+Right	Справа	Rechts	Droite	Derecha	Direita	右	오른쪽	右视图
+Pilot Actor	Управлять актором	Actor steuern	Piloter l'acteur	Pilotar actor	Pilotar ator	アクタを操縦	액터 파일럿	控制 Actor
+Pilot Camera View	Вид из камеры актора	Pilot-Kameraansicht	Vue caméra du pilote	Vista de cámara piloto	Visão da câmera piloto	パイロットカメラビュー	파일럿 카메라 뷰	控制摄像机视图
+Go to Bookmark 1	К закладке 1	Zu Lesezeichen 1	Aller au signet 1	Ir al marcador 1	Ir ao marcador 1	ブックマーク 1 へ移動	북마크 1로 이동	前往书签 1
+Go to Bookmark 2	К закладке 2	Zu Lesezeichen 2	Aller au signet 2	Ir al marcador 2	Ir ao marcador 2	ブックマーク 2 へ移動	북마크 2로 이동	前往书签 2
+Go to Bookmark 3	К закладке 3	Zu Lesezeichen 3	Aller au signet 3	Ir al marcador 3	Ir ao marcador 3	ブックマーク 3 へ移動	북마크 3으로 이동	前往书签 3
+Set Bookmark 1	Задать закладку 1	Lesezeichen 1 setzen	Définir le signet 1	Definir marcador 1	Definir marcador 1	ブックマーク 1 を設定	북마크 1 설정	设置书签 1
+Set Bookmark 2	Задать закладку 2	Lesezeichen 2 setzen	Définir le signet 2	Definir marcador 2	Definir marcador 2	ブックマーク 2 を設定	북마크 2 설정	设置书签 2
+Set Bookmark 3	Задать закладку 3	Lesezeichen 3 setzen	Définir le signet 3	Definir marcador 3	Definir marcador 3	ブックマーク 3 を設定	북마크 3 설정	设置书签 3
+Lit	С освещением	Beleuchtet	Éclairé	Iluminado	Iluminado	ライティングあり	라이팅포함	光照
+Unlit	Без освещения	Unbeleuchtet	Non éclairé	Sin iluminación	Sem iluminação	ライティングなし	언릿	无光照
+Wireframe	Каркас	Drahtgitter	Fil de fer	Estructura alámbrica	Estrutura de arame	ワイヤーフレーム	와이어프레임	线框
+Lit Wireframe	Освещённый каркас	Beleuchtetes Drahtgitter	Fil de fer éclairé	Alámbrica iluminada	Arame iluminado	ライティングありワイヤーフレーム	라이팅포함 와이어프레임	光照线框
+Detail Lighting	Детальное освещение	Detailbeleuchtung	Éclairage détaillé	Iluminación de detalle	Iluminação detalhada	詳細ライティング	디테일 라이팅	细节光照
+Lighting Only	Только освещение	Nur Beleuchtung	Éclairage seul	Solo iluminación	Só iluminação	ライティングのみ	라이팅만	仅光照
+Light Complexity	Сложность освещения	Lichtkomplexität	Complexité lumières	Complejidad de luces	Complexidade da luz	ライトの複雑度	라이트 복잡도	光照复杂度
+Shader Complexity	Сложность шейдеров	Shader-Komplexität	Complexité shaders	Complejidad de shaders	Complexidade de shaders	シェーダーの複雑度	셰이더 복잡도	着色器复杂度
+Lightmap Density	Плотность карт освещения	Lightmap-Dichte	Densité des lightmaps	Densidad de lightmaps	Densidade do lightmap	ライトマップ密度	라이트맵 밀도	光照贴图密度
+Path Tracing	Трассировка пути	Path Tracing	Path tracing	Trazado de rutas	Path tracing	パストレーシング	패스 트레이싱	路径追踪
+Quad Overdraw	Перерисовка квадов	Quad Overdraw	Quad overdraw	Sobredibujado de quads	Quad overdraw	クアッドオーバードロー	쿼드 오버드로	四边形过度绘制
+Player Collision	Коллизия игрока	Spielerkollision	Collision du joueur	Colisión del jugador	Colisão do jogador	プレイヤーコリジョン	플레이어 콜리전	玩家碰撞
+Reflections	Отражения	Reflexionen	Reflets	Reflejos	Reflexões	反射	리플렉션	反射
+Select Mode	Режим выбора	Auswahlmodus	Mode sélection	Modo selección	Modo de seleção	選択モード	선택 모드	选择模式
+Move	Перемещение	Verschieben	Déplacer	Mover	Mover	移動	이동	移动
+Rotate	Вращение	Drehen	Pivoter	Rotar	Girar	回転	회전	旋转
+Scale	Масштаб	Skalieren	Échelle	Escalar	Escala	スケール	스케일	缩放
+Cycle Gizmo	Сменить гизмо	Gizmo wechseln	Changer de gizmo	Cambiar gizmo	Alternar gizmo	ギズモを切り替え	기즈모 순환	切换控件
+Local / World	Локально / Мир	Lokal / Welt	Local / Monde	Local / Mundo	Local / Mundo	ローカル / ワールド	로컬 / 월드	本地 / 世界
+Grid Size +	Шаг сетки +	Rastergröße +	Taille de grille +	Tamaño de cuadrícula +	Tamanho da grade +	グリッドサイズ +	그리드 크기 +	网格大小 +
+Grid Size -	Шаг сетки -	Rastergröße -	Taille de grille -	Tamaño de cuadrícula -	Tamanho da grade -	グリッドサイズ -	그리드 크기 -	网格大小 -
+Rotation Grid +	Шаг поворота +	Drehraster +	Pas de rotation +	Paso de rotación +	Passo de rotação +	回転グリッド +	회전 그리드 +	旋转网格 +
+Rotation Grid -	Шаг поворота -	Drehraster -	Pas de rotation -	Paso de rotación -	Passo de rotação -	回転グリッド -	회전 그리드 -	旋转网格 -
+Actor Snapping	Привязка к акторам	Actor-Snapping	Aimanter aux acteurs	Ajuste a actores	Encaixe em atores	アクタスナップ	액터 스냅	Actor 对齐
+Surface Snapping	Привязка к поверхности	Oberflächen-Snapping	Aimanter aux surfaces	Ajuste a superficies	Encaixe em superfície	サーフェススナップ	표면 스냅	表面对齐
+Toggle Tool Snapping	Привязка инструмента	Werkzeug-Snapping	Aimantation de l'outil	Ajuste de herramienta	Encaixe da ferramenta	ツールのスナップ切替	툴 스냅 토글	切换工具对齐
+Gizmo Size +	Размер гизмо +	Gizmo-Größe +	Taille du gizmo +	Tamaño del gizmo +	Tamanho do gizmo +	ギズモサイズ +	기즈모 크기 +	控件大小 +
+Gizmo Size -	Размер гизмо -	Gizmo-Größe -	Taille du gizmo -	Tamaño del gizmo -	Tamanho do gizmo -	ギズモサイズ -	기즈모 크기 -	控件大小 -
+Gizmo Size Reset	Сбросить размер гизмо	Gizmo-Größe zurücksetzen	Réinitialiser le gizmo	Restablecer gizmo	Redefinir gizmo	ギズモサイズをリセット	기즈모 크기 리셋	重置控件大小
+Grid Snap	Привязка к сетке	Raster-Snapping	Aimanter à la grille	Ajuste a cuadrícula	Encaixe na grade	グリッドスナップ	그리드 스냅	网格对齐
+Rotation Snap	Привязка поворота	Dreh-Snapping	Aimanter la rotation	Ajuste de rotación	Encaixe de rotação	回転スナップ	회전 스냅	旋转对齐
+Scale Snap	Привязка масштаба	Skalierungs-Snapping	Aimanter l'échelle	Ajuste de escala	Encaixe de escala	スケールスナップ	스케일 스냅	缩放对齐
+Landscape Mode	Режим ландшафта	Landschaftsmodus	Mode paysage	Modo paisaje	Modo paisagem	ランドスケープモード	랜드스케이프 모드	地形模式
+Foliage Mode	Режим растительности	Foliage-Modus	Mode végétation	Modo follaje	Modo folhagem	フォリッジモード	폴리지 모드	植物模式
+Mesh Paint Mode	Режим рисования по мешу	Mesh-Paint-Modus	Mode peinture de mesh	Modo pintar malla	Modo pintura de malha	メッシュペイントモード	메시 페인트 모드	网格体绘制模式
+Compile Blueprint	Компилировать Blueprint	Blueprint kompilieren	Compiler le Blueprint	Compilar Blueprint	Compilar Blueprint	ブループリントをコンパイル	블루프린트 컴파일	编译蓝图
+Find in Blueprint	Найти в Blueprint	Im Blueprint suchen	Rechercher (Blueprint)	Buscar en Blueprint	Localizar no Blueprint	ブループリント内を検索	블루프린트에서 찾기	在蓝图中查找
+Find in All Blueprints	Найти во всех Blueprint	In allen Blueprints	Tous les Blueprints	Buscar en todos los Blueprints	Localizar em todos os Blueprints	全ブループリントを検索	모든 블루프린트에서 찾기	在所有蓝图中查找
+Find References	Найти ссылки	Referenzen suchen	Trouver les références	Buscar referencias	Localizar referências	リファレンスを検索	레퍼런스 찾기	查找引用
+Go to Definition	К определению	Zur Definition	Aller à la définition	Ir a la definición	Ir para definição	定義へ移動	정의로 이동	前往定义
+Toggle Breakpoint	Точка останова	Haltepunkt umschalten	Point d'arrêt	Punto de interrupción	Ponto de interrupção	ブレークポイント切替	중단점 토글	切换断点
+Step Over	Шаг с обходом	Prozedurschritt	Pas à pas principal	Paso por encima	Passar por cima	ステップオーバー	스텝 오버	逐过程
+Step Into	Шаг с заходом	Einzelschritt	Pas à pas détaillé	Paso adentro	Entrar no passo	ステップイン	스텝 인	逐语句
+Step Out	Шаг с выходом	Rücksprung	Pas à pas sortant	Paso afuera	Sair do passo	ステップアウト	스텝 아웃	跳出
+Straighten Connections	Выпрямить связи	Verbindungen glätten	Redresser les liens	Enderezar conexiones	Endireitar conexões	接続を真っ直ぐにする	연결 정돈	拉直连接
+Create Comment	Создать комментарий	Kommentar erstellen	Créer un commentaire	Crear comentario	Criar comentário	コメントを作成	코멘트 생성	创建注释
+Align Nodes Top	Ноды по верхнему краю	Nodes oben ausrichten	Aligner nœuds en haut	Alinear nodos arriba	Alinhar nós ao topo	ノードを上揃え	노드 상단 정렬	节点顶对齐
+Align Nodes Left	Ноды по левому краю	Nodes links ausrichten	Aligner nœuds à gauche	Alinear nodos a la izquierda	Alinhar nós à esquerda	ノードを左揃え	노드 왼쪽 정렬	节点左对齐
+Live Coding Compile	Live Coding	Live Coding	Live Coding	Live Coding	Live Coding	ライブコーディング	라이브 코딩 컴파일	实时代码编译
+Build Lighting	Построить освещение	Beleuchtung erstellen	Générer l'éclairage	Generar iluminación	Construir iluminação	ライティングをビルド	라이팅 빌드	构建光照
+Build All	Построить всё	Alles erstellen	Tout générer	Generar todo	Construir tudo	すべてビルド	모두 빌드	构建全部
+Recompile Shaders	Перекомпилировать шейдеры	Shader neu kompilieren	Recompiler les shaders	Recompilar shaders	Recompilar shaders	シェーダーを再コンパイル	셰이더 리컴파일	重新编译着色器
+Profile GPU	Профилировать GPU	GPU profilieren	Profiler le GPU	Perfilar GPU	Perfilar GPU	GPU をプロファイル	GPU 프로파일	分析 GPU
+Console	Консоль	Konsole	Console	Consola	Console	コンソール	콘솔	控制台
+Content Browser	Content Browser	Content Browser	Content Browser	Content Browser	Content Browser	コンテンツブラウザ	콘텐츠 브라우저	内容浏览器
+Content Drawer	Content Drawer	Content Drawer	Content Drawer	Content Drawer	Content Drawer	コンテンツドロワー	콘텐츠 드로어	内容侧滑菜单
+Output Log Drawer	Панель журнала вывода	Output-Log-Drawer	Tiroir du journal	Panel del registro	Gaveta do log de saída	出力ログドロワー	출력 로그 드로어	输出日志侧滑菜单
+Output Log	Журнал вывода	Output Log	Journal de sortie	Registro de salida	Log de saída	出力ログ	출력 로그	输出日志
+Editor Fullscreen	Редактор на весь экран	Editor im Vollbild	Éditeur plein écran	Editor a pantalla completa	Editor em tela cheia	エディタを全画面表示	에디터 전체화면	编辑器全屏
+Stat FPS	Stat FPS	Stat FPS	Stat FPS	Stat FPS	Stat FPS	Stat FPS	Stat FPS	Stat FPS
+Stat Unit	Stat Unit	Stat Unit	Stat Unit	Stat Unit	Stat Unit	Stat Unit	Stat Unit	Stat Unit
+Documentation	Документация	Dokumentation	Documentation	Documentación	Documentação	ドキュメント	문서	文档
+Editor Preferences	Настройки редактора	Editor-Einstellungen	Préférences de l'éditeur	Preferencias del editor	Preferências do editor	エディタの環境設定	에디터 개인설정	编辑器偏好设置
+Project Settings	Настройки проекта	Projekteinstellungen	Paramètres du projet	Configuración del proyecto	Configurações do projeto	プロジェクト設定	프로젝트 세팅	项目设置
+Keyboard Shortcuts	Сочетания клавиш	Tastenkürzel	Raccourcis clavier	Atajos de teclado	Atalhos de teclado	キーボードショートカット	키보드 단축키	键盘快捷键
+Sidebar All Tabs	Все вкладки в боковую панель	Alle Tabs in Seitenleiste	Onglets en barre latérale	Pestañas en barra lateral	Abas na barra lateral	全タブをサイドバーへ	모든 탭을 사이드바로	所有选项卡停靠侧边栏
+Level Blueprint	Blueprint уровня	Level-Blueprint	Blueprint de niveau	Blueprint de nivel	Blueprint do nível	レベルブループリント	레벨 블루프린트	关卡蓝图
+World Settings	Настройки мира	Welteinstellungen	Paramètres du monde	Configuración del mundo	Configurações do mundo	ワールドセッティング	월드 세팅	世界场景设置
+Open IDE	Открыть IDE	IDE öffnen	Ouvrir l'IDE	Abrir IDE	Abrir IDE	IDE を開く	IDE 열기	打开 IDE
+Instant Actions Settings	Настройки Instant Actions	Instant-Actions-Einstellungen	Paramètres Instant Actions	Ajustes de Instant Actions	Configurações do Instant Actions	Instant Actions の設定	Instant Actions 설정	Instant Actions 设置
+Play	Игра	Spielen	Jeu	Juego	Jogo	プレイ	플레이	运行
+File	Файл	Datei	Fichier	Archivo	Arquivo	ファイル	파일	文件
+Edit	Правка	Bearbeiten	Édition	Editar	Editar	編集	편집	编辑
+Actors	Акторы	Actors	Acteurs	Actores	Atores	アクタ	액터	Actor
+Viewport	Вьюпорт	Viewport	Viewport	Vista	Viewport	ビューポート	뷰포트	视口
+Camera	Камера	Kamera	Caméra	Cámara	Câmera	カメラ	카메라	摄像机
+View Modes	Режимы отображения	Ansichtsmodi	Modes d'affichage	Modos de vista	Modos de exibição	ビューモード	뷰 모드	视图模式
+Transform	Трансформация	Transformieren	Transformation	Transformar	Transformar	トランスフォーム	트랜스폼	变换
+Editor Modes	Режимы редактора	Editor-Modi	Modes de l'éditeur	Modos del editor	Modos do editor	エディタモード	에디터 모드	编辑器模式
+Blueprint	Blueprint	Blueprint	Blueprint	Blueprint	Blueprint	ブループリント	블루프린트	蓝图
+Tools	Инструменты	Werkzeuge	Outils	Herramientas	Ferramentas	ツール	툴	工具
+(UE plugin)	(плагин UE)	(UE-Plugin)	(plugin UE)	(plugin de UE)	(plugin do UE)	(UE プラグイン)	(UE 플러그인)	(UE 插件)
+Instant Actions	Instant Actions	Instant Actions	Instant Actions	Instant Actions	Instant Actions	Instant Actions	Instant Actions	Instant Actions
+Dynamic Folders	Динамические папки	Dynamische Ordner	Dossiers dynamiques	Carpetas dinámicas	Pastas dinâmicas	ダイナミックフォルダー	동적 폴더	动态文件夹
+Dynamic Folder	Динамическая папка	Dynamischer Ordner	Dossier dynamique	Carpeta dinámica	Pasta dinâmica	ダイナミックフォルダー	동적 폴더	动态文件夹
+Reset %	Сбросить %	% zurücksetzen	Réinitialiser %	Restablecer %	Redefinir %	% をリセット	% 리셋	重置 %
+Main	Основной	Haupt	Principal	Principal	Principal	メイン	기본	主要
+Levels	Уровни	Levels	Niveaux	Niveles	Níveis	レベル	레벨	关卡
+Unreal Editor Action	Действие Unreal Editor	Unreal-Editor-Aktion	Action Unreal Editor	Acción de Unreal Editor	Ação do Unreal Editor	Unreal Editor アクション	Unreal Editor 액션	Unreal Editor 操作
+Custom Action	Своё действие	Eigene Aktion	Action personnalisée	Acción personalizada	Ação personalizada	カスタムアクション	커스텀 액션	自定义操作
+Custom	Свои	Eigene	Personnalisé	Personalizado	Personalizado	カスタム	커스텀	自定义
+No levels	Нет уровней	Keine Levels	Aucun niveau	Sin niveles	Sem níveis	レベルなし	레벨 없음	没有关卡
+Editor plugin needed	Нужен плагин UE	UE-Plugin erforderlich	Plugin UE requis	Requiere plugin de UE	Requer plugin do UE	UE プラグインが必要	UE 플러그인 필요	需要 UE 插件
+Open a level of the current project. Needs the InstantActions editor plugin.	Открывает уровень текущего проекта. Нужен плагин InstantActions в редакторе.	Öffnet ein Level des aktuellen Projekts. Benötigt das Editor-Plugin InstantActions.	Ouvre un niveau du projet actuel. Nécessite le plugin d'éditeur InstantActions.	Abre un nivel del proyecto actual. Requiere el plugin del editor InstantActions.	Abre um nível do projeto atual. Requer o plugin do editor InstantActions.	現在のプロジェクトのレベルを開きます。エディタプラグイン InstantActions が必要です。	현재 프로젝트의 레벨을 엽니다. 에디터 플러그인 InstantActions가 필요합니다.	打开当前项目的关卡。需要编辑器插件 InstantActions。
+Needs the InstantActions editor plugin.	Нужен плагин InstantActions в редакторе.	Benötigt das Editor-Plugin InstantActions.	Nécessite le plugin d'éditeur InstantActions.	Requiere el plugin del editor InstantActions.	Requer o plugin do editor InstantActions.	エディタプラグイン InstantActions が必要です。	에디터 플러그인 InstantActions가 필요합니다.	需要编辑器插件 InstantActions。
+With the editor plugin it runs through the editor and shows live state.	С плагином в редакторе выполняется напрямую и показывает текущее состояние.	Mit dem Editor-Plugin läuft die Aktion direkt im Editor und zeigt den aktuellen Status.	Avec le plugin d'éditeur, l'action passe par l'éditeur et affiche l'état en direct.	Con el plugin del editor se ejecuta en el editor y muestra el estado en vivo.	Com o plugin do editor, é executada pelo editor e mostra o estado ao vivo.	エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。	에디터 플러그인이 있으면 에디터를 통해 실행되고 실시간 상태를 표시합니다.	安装编辑器插件后，将通过编辑器执行并显示实时状态。
+editor plugin only	только с плагином	nur mit Editor-Plugin	plugin d'éditeur uniquement	solo con el plugin	só com o plugin	エディタプラグインのみ	에디터 플러그인 전용	仅限编辑器插件
+This action is not available in Unreal Editor right now.	Сейчас это действие недоступно в Unreal Editor.	Diese Aktion ist im Unreal Editor gerade nicht verfügbar.	Cette action n'est pas disponible actuellement dans l'Unreal Editor.	Esta acción no está disponible ahora en Unreal Editor.	Esta ação não está disponível no Unreal Editor no momento.	このアクションは現在 Unreal Editor で使用できません。	지금은 Unreal Editor에서 이 액션을 사용할 수 없습니다.	此操作目前在 Unreal Editor 中不可用。
+Install the Instant Actions plugin in Unreal Engine, or assign a shortcut to this command in Unreal's Editor Preferences.	Установите плагин Instant Actions в Unreal Engine или назначьте этой команде клавиши в настройках редактора Unreal.	Installiere das Plugin Instant Actions in der Unreal Engine oder weise diesem Befehl in den Editor-Einstellungen ein Tastenkürzel zu.	Installez le plugin Instant Actions dans l'Unreal Engine ou attribuez un raccourci à cette commande dans les préférences de l'éditeur.	Instala el plugin Instant Actions en Unreal Engine o asigna un atajo a este comando en las preferencias del editor.	Instale o plugin Instant Actions na Unreal Engine ou atribua um atalho a este comando nas preferências do editor.	Unreal Engine に Instant Actions プラグインをインストールするか、エディタの環境設定でこのコマンドにショートカットを割り当ててください。	Unreal Engine에 Instant Actions 플러그인을 설치하거나 에디터 개인설정에서 이 명령에 단축키를 지정하세요.	请在 Unreal Engine 中安装 Instant Actions 插件，或在编辑器偏好设置中为此命令指定快捷键。
+Play started	Игра запущена	Spiel gestartet	Jeu démarré	Juego iniciado	Jogo iniciado	プレイ開始	플레이 시작됨	运行已开始
+Play stopped	Игра остановлена	Spiel gestoppt	Jeu arrêté	Juego detenido	Jogo parado	プレイ停止	플레이 중지됨	运行已停止
+Live Coding succeeded	Live Coding: успешно	Live Coding erfolgreich	Live Coding réussi	Live Coding correcto	Live Coding concluído	ライブコーディング成功	라이브 코딩 성공	实时代码编译成功
+Live Coding failed	Live Coding: ошибка	Live Coding fehlgeschlagen	Échec du Live Coding	Error de Live Coding	Falha no Live Coding	ライブコーディング失敗	라이브 코딩 실패	实时代码编译失败
+New error in the log	Новая ошибка в журнале	Neuer Fehler im Log	Nouvelle erreur dans le journal	Nuevo error en el registro	Novo erro no log	ログに新しいエラー	로그에 새 오류	日志中有新错误
+A Play In Editor / Simulate session started	Запущена игра или симуляция в редакторе	Eine Spiel- oder Simulationssitzung im Editor wurde gestartet	Une session de jeu ou de simulation a démarré dans l'éditeur	Se inició una sesión de juego o simulación en el editor	Uma sessão de jogo ou simulação foi iniciada no editor	エディタでプレイまたはシミュレートのセッションが開始しました	에디터에서 플레이 또는 시뮬레이트 세션이 시작되었습니다	编辑器中的运行或模拟会话已开始
+The Play In Editor / Simulate session ended	Игра или симуляция в редакторе завершена	Die Spiel- oder Simulationssitzung im Editor wurde beendet	La session de jeu ou de simulation dans l'éditeur est terminée	La sesión de juego o simulación en el editor ha terminado	A sessão de jogo ou simulação no editor terminou	エディタのプレイまたはシミュレートのセッションが終了しました	에디터의 플레이 또는 시뮬레이트 세션이 종료되었습니다	编辑器中的运行或模拟会话已结束
+Live Coding compiled and patched the editor	Live Coding скомпилировал код и обновил редактор	Live Coding hat kompiliert und den Editor aktualisiert	Live Coding a compilé et mis à jour l'éditeur	Live Coding compiló y actualizó el editor	O Live Coding compilou e atualizou o editor	ライブコーディングがコンパイルし、エディタに反映しました	라이브 코딩이 컴파일하여 에디터에 적용했습니다	实时代码编译已完成并更新了编辑器
+Live Coding reported compile errors	Live Coding сообщил об ошибках компиляции	Live Coding hat Kompilierfehler gemeldet	Live Coding a signalé des erreurs de compilation	Live Coding notificó errores de compilación	O Live Coding relatou erros de compilação	ライブコーディングがコンパイルエラーを報告しました	라이브 코딩이 컴파일 오류를 보고했습니다	实时代码编译报告了编译错误
+An error was written to the Output Log	В журнал вывода записана ошибка	Ein Fehler wurde in das Output Log geschrieben	Une erreur a été écrite dans le journal de sortie	Se escribió un error en el registro de salida	Um erro foi gravado no log de saída	出力ログにエラーが書き込まれました	출력 로그에 오류가 기록되었습니다	输出日志中写入了一条错误

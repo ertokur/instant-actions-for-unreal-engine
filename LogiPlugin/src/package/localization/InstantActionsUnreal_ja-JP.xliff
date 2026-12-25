@@ -1,0 +1,1228 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff version="1.2">
+  <file original="$InstantActionsUnreal___@general" source-language="en-US" target-language="ja-JP" datatype="plaintext">
+    <body>
+      <group id="@general">
+        <trans-unit id="$InstantActionsUnreal___General___ResetDisplayNameTemplate" translate="yes">
+          <source>Reset %</source>
+          <target state="translated">% をリセット</target>
+        </trans-unit>
+      </group>
+      <group id="@modes">
+        <trans-unit id="$InstantActionsUnreal___ModeName___main" translate="yes">
+          <source>Main</source>
+          <target state="translated">メイン</target>
+        </trans-unit>
+      </group>
+      <group id="@resources" />
+    </body>
+  </file>
+  <file original="$InstantActionsUnreal___main" source-language="en-US" target-language="ja-JP" datatype="plaintext">
+    <body>
+      <group id="@commands">
+        <group id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand">
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.toggle" translate="yes">
+            <source>Play / Stop</source>
+            <target state="translated">プレイ / 停止</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.toggle###description" translate="yes">
+            <source>UE 4.27: Alt+P, UE 5: Alt+P. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+P, UE 5: Alt+P. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.simulate" translate="yes">
+            <source>Simulate</source>
+            <target state="translated">シミュレート</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.simulate###description" translate="yes">
+            <source>UE 4.27: Alt+S, UE 5: Alt+S. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+S, UE 5: Alt+S. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.stop" translate="yes">
+            <source>Stop</source>
+            <target state="translated">停止</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.stop###description" translate="yes">
+            <source>UE 4.27: Esc, UE 5: Esc. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Esc, UE 5: Esc. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.pause" translate="yes">
+            <source>Pause / Resume</source>
+            <target state="translated">一時停止 / 再開</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.pause###description" translate="yes">
+            <source>UE 4.27: Pause, UE 5: Pause. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Pause, UE 5: Pause. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.eject" translate="yes">
+            <source>Possess / Eject</source>
+            <target state="translated">所有 / 解除</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.eject###description" translate="yes">
+            <source>UE 4.27: F8, UE 5: F8. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F8, UE 5: F8. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.mouse" translate="yes">
+            <source>Mouse Control</source>
+            <target state="translated">マウスコントロール</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.mouse###description" translate="yes">
+            <source>UE 4.27: Shift+F1, UE 5: Shift+F1. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+F1, UE 5: Shift+F1. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.from_here" translate="yes">
+            <source>Play From Here</source>
+            <target state="translated">ここからプレイ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.from_here###description" translate="yes">
+            <source>UE 5.8+: Alt+Shift+P. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: Alt+Shift+P. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.new_window" translate="yes">
+            <source>Play in New Window</source>
+            <target state="translated">新規ウィンドウでプレイ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.new_window###description" translate="yes">
+            <source>Needs the InstantActions editor plugin.</source>
+            <target state="translated">エディタプラグイン InstantActions が必要です。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.standalone" translate="yes">
+            <source>Play Standalone Game</source>
+            <target state="translated">スタンドアロンゲーム</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.vr" translate="yes">
+            <source>VR Preview</source>
+            <target state="translated">VR プレビュー</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.frame_advance" translate="yes">
+            <source>Frame Advance</source>
+            <target state="translated">フレームを進める</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.keep_changes" translate="yes">
+            <source>Keep Simulation Changes</source>
+            <target state="translated">シミュレーションの変更を維持</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___play.keep_changes###description" translate="yes">
+            <source>UE 4.27: K, UE 5: K. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: K, UE 5: K. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.save" translate="yes">
+            <source>Save Current Level</source>
+            <target state="translated">現在のレベルを保存</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.save###description" translate="yes">
+            <source>UE 4.27: Ctrl+S, UE 5: Ctrl+S. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+S, UE 5: Ctrl+S. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.save_all" translate="yes">
+            <source>Save All</source>
+            <target state="translated">すべて保存</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.save_all###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+S, UE 5: Ctrl+Shift+S. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+S, UE 5: Ctrl+Shift+S. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.save_as" translate="yes">
+            <source>Save Current As</source>
+            <target state="translated">名前を付けて保存</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.save_as###description" translate="yes">
+            <source>UE 4.27: Ctrl+Alt+S, UE 5: Ctrl+Alt+S. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Alt+S, UE 5: Ctrl+Alt+S. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.new_level" translate="yes">
+            <source>New Level</source>
+            <target state="translated">新規レベル</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.new_level###description" translate="yes">
+            <source>UE 4.27: Ctrl+N, UE 5: Ctrl+N. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+N, UE 5: Ctrl+N. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.open_level" translate="yes">
+            <source>Open Level</source>
+            <target state="translated">レベルを開く</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.open_level###description" translate="yes">
+            <source>UE 4.27: Ctrl+O, UE 5: Ctrl+O. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+O, UE 5: Ctrl+O. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.open_asset" translate="yes">
+            <source>Open Asset</source>
+            <target state="translated">アセットを開く</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.open_asset###description" translate="yes">
+            <source>UE 4.27: Ctrl+P, UE 5: Ctrl+P. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+P, UE 5: Ctrl+P. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.choose_save" translate="yes">
+            <source>Choose Files to Save</source>
+            <target state="translated">保存するファイルを選択</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___file.choose_save###description" translate="yes">
+            <source>UE 5: Ctrl+Alt+Shift+S. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5: Ctrl+Alt+Shift+S. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.undo" translate="yes">
+            <source>Undo</source>
+            <target state="translated">元に戻す</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.undo###description" translate="yes">
+            <source>UE 4.27: Ctrl+Z, UE 5: Ctrl+Z. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Z, UE 5: Ctrl+Z. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.redo" translate="yes">
+            <source>Redo</source>
+            <target state="translated">やり直す</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.redo###description" translate="yes">
+            <source>UE 4.27: Ctrl+Y, UE 5: Ctrl+Y. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Y, UE 5: Ctrl+Y. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.cut" translate="yes">
+            <source>Cut</source>
+            <target state="translated">切り取り</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.cut###description" translate="yes">
+            <source>UE 4.27: Ctrl+X, UE 5: Ctrl+X. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+X, UE 5: Ctrl+X. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.copy" translate="yes">
+            <source>Copy</source>
+            <target state="translated">コピー</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.copy###description" translate="yes">
+            <source>UE 4.27: Ctrl+C, UE 5: Ctrl+C. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+C, UE 5: Ctrl+C. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.paste" translate="yes">
+            <source>Paste</source>
+            <target state="translated">貼り付け</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.paste###description" translate="yes">
+            <source>UE 4.27: Ctrl+V, UE 5: Ctrl+V. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+V, UE 5: Ctrl+V. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.duplicate" translate="yes">
+            <source>Duplicate</source>
+            <target state="translated">複製</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.duplicate###description" translate="yes">
+            <source>UE 4.27: Ctrl+W, UE 5: Ctrl+D. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+W, UE 5: Ctrl+D. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.delete" translate="yes">
+            <source>Delete</source>
+            <target state="translated">削除</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.delete###description" translate="yes">
+            <source>UE 4.27: Delete, UE 5: Delete. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Delete, UE 5: Delete. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.rename" translate="yes">
+            <source>Rename</source>
+            <target state="translated">名前を変更</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.rename###description" translate="yes">
+            <source>UE 4.27: F2, UE 5: F2. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F2, UE 5: F2. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.select_all" translate="yes">
+            <source>Select All</source>
+            <target state="translated">すべて選択</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.select_all###description" translate="yes">
+            <source>UE 4.27: Ctrl+A, UE 5: Ctrl+A. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+A, UE 5: Ctrl+A. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edit.select_none" translate="yes">
+            <source>Unselect All</source>
+            <target state="translated">選択をすべて解除</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.group" translate="yes">
+            <source>Group</source>
+            <target state="translated">グループ化</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.group###description" translate="yes">
+            <source>UE 4.27: Ctrl+G, UE 5: Ctrl+G. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+G, UE 5: Ctrl+G. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.ungroup" translate="yes">
+            <source>Ungroup</source>
+            <target state="translated">グループ化解除</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.ungroup###description" translate="yes">
+            <source>UE 4.27: Shift+G, UE 5: Shift+G. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+G, UE 5: Shift+G. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.hide" translate="yes">
+            <source>Hide Selected</source>
+            <target state="translated">選択を非表示</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.hide###description" translate="yes">
+            <source>UE 4.27: H, UE 5: H, UE 5.8+: editor plugin only. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: H, UE 5: H, UE 5.8+: エディタプラグインのみ. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.show_selected" translate="yes">
+            <source>Show Selected</source>
+            <target state="translated">選択を表示</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.show_selected###description" translate="yes">
+            <source>UE 4.27: Shift+H, UE 5: Shift+H, UE 5.8+: editor plugin only. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+H, UE 5: Shift+H, UE 5.8+: エディタプラグインのみ. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.show_all" translate="yes">
+            <source>Show All</source>
+            <target state="translated">すべて表示</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.show_all###description" translate="yes">
+            <source>UE 4.27: Ctrl+H, UE 5: Ctrl+H. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+H, UE 5: Ctrl+H. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_class" translate="yes">
+            <source>Select All of Same Class</source>
+            <target state="translated">同じクラスを選択</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_class###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+A, UE 5: Ctrl+Shift+A. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+A, UE 5: Ctrl+Shift+A. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_children" translate="yes">
+            <source>Select Immediate Children</source>
+            <target state="translated">直接の子を選択</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_children###description" translate="yes">
+            <source>UE 4.27: Ctrl+Alt+D, UE 5: Ctrl+Alt+D. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Alt+D, UE 5: Ctrl+Alt+D. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.snap_floor" translate="yes">
+            <source>Snap to Floor</source>
+            <target state="translated">床にスナップ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.snap_floor###description" translate="yes">
+            <source>UE 4.27: End, UE 5: End. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: End, UE 5: End. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.snap_pivot_floor" translate="yes">
+            <source>Snap Pivot to Floor</source>
+            <target state="translated">ピボットを床にスナップ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.snap_pivot_floor###description" translate="yes">
+            <source>UE 4.27: Alt+End, UE 5: Alt+End. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+End, UE 5: Alt+End. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.attach" translate="yes">
+            <source>Attach Selected</source>
+            <target state="translated">選択をアタッチ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.attach###description" translate="yes">
+            <source>UE 4.27: Alt+B, UE 5: Alt+B. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+B, UE 5: Alt+B. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.find_in_cb" translate="yes">
+            <source>Find in Content Browser</source>
+            <target state="translated">コンテンツブラウザで検索</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.find_in_cb###description" translate="yes">
+            <source>UE 4.27: Ctrl+B, UE 5: Ctrl+B. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+B, UE 5: Ctrl+B. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.details" translate="yes">
+            <source>Actor Details</source>
+            <target state="translated">アクタの詳細</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.details###description" translate="yes">
+            <source>UE 4.27: F4, UE 5: F4. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F4, UE 5: F4. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.edit_asset" translate="yes">
+            <source>Edit Asset</source>
+            <target state="translated">アセットを編集</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.edit_asset###description" translate="yes">
+            <source>UE 4.27: Ctrl+E, UE 5: Ctrl+E. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+E, UE 5: Ctrl+E. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.attach_interactive" translate="yes">
+            <source>Attach Interactive</source>
+            <target state="translated">対話的にアタッチ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.attach_interactive###description" translate="yes">
+            <source>UE 4.27: Alt+A, UE 5: Alt+A. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+A, UE 5: Alt+A. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.detach" translate="yes">
+            <source>Detach</source>
+            <target state="translated">デタッチ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.snap_origin_grid" translate="yes">
+            <source>Snap Origin to Grid</source>
+            <target state="translated">原点をグリッドにスナップ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.snap_origin_grid###description" translate="yes">
+            <source>UE 4.27: Ctrl+End, UE 5: Ctrl+End. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+End, UE 5: Ctrl+End. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.snap_bottom_floor" translate="yes">
+            <source>Snap Bottom to Floor</source>
+            <target state="translated">底面を床にスナップ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.snap_bottom_floor###description" translate="yes">
+            <source>UE 4.27: Shift+End, UE 5: Shift+End. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+End, UE 5: Shift+End. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_descendants" translate="yes">
+            <source>Select All Descendants</source>
+            <target state="translated">すべての子孫を選択</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_descendants###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+D, UE 5: Ctrl+Shift+D. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+D, UE 5: Ctrl+Shift+D. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_same_mesh" translate="yes">
+            <source>Select Same Static Mesh</source>
+            <target state="translated">同じメッシュを選択</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_same_mesh###description" translate="yes">
+            <source>UE 4.27: Shift+E, UE 5: Shift+E. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+E, UE 5: Shift+E. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.select_same_material" translate="yes">
+            <source>Select Same Material</source>
+            <target state="translated">同じマテリアルを選択</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.invert_selection" translate="yes">
+            <source>Invert Selection</source>
+            <target state="translated">選択を反転</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.group_selection" translate="yes">
+            <source>Allow Group Selection</source>
+            <target state="translated">グループ選択を許可</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.group_selection###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+G, UE 5: Ctrl+Shift+G. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+G, UE 5: Ctrl+Shift+G. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.translucent_selection" translate="yes">
+            <source>Translucent Selection</source>
+            <target state="translated">半透明を選択</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.translucent_selection###description" translate="yes">
+            <source>UE 4.27: T, UE 5: T. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: T, UE 5: T. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.show_only_selected" translate="yes">
+            <source>Show Only Selected</source>
+            <target state="translated">選択のみ表示</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.reference_viewer" translate="yes">
+            <source>Reference Viewer</source>
+            <target state="translated">リファレンスビューア</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.reference_viewer###description" translate="yes">
+            <source>UE 5: Alt+Shift+R. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5: Alt+Shift+R. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.camera_to_object" translate="yes">
+            <source>Move Camera to Object</source>
+            <target state="translated">カメラをオブジェクトへ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.object_to_camera" translate="yes">
+            <source>Move Object to Camera</source>
+            <target state="translated">オブジェクトをカメラへ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.reset_pivot" translate="yes">
+            <source>Reset Pivot Offset</source>
+            <target state="translated">ピボットをリセット</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___actor.convert_blueprint" translate="yes">
+            <source>Convert to Blueprint</source>
+            <target state="translated">ブループリントに変換</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.focus" translate="yes">
+            <source>Focus Selected</source>
+            <target state="translated">選択にフォーカス</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.focus###description" translate="yes">
+            <source>UE 4.27: F, UE 5: F. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F, UE 5: F. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.focus_all" translate="yes">
+            <source>Focus in All Viewports</source>
+            <target state="translated">全ビューポートでフォーカス</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.focus_all###description" translate="yes">
+            <source>UE 4.27: Shift+F, UE 5: Shift+F. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+F, UE 5: Shift+F. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.focus_clip" translate="yes">
+            <source>Focus and Clip</source>
+            <target state="translated">フォーカスとクリップ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.focus_clip###description" translate="yes">
+            <source>UE 5.8+: Ctrl+Alt+F. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: Ctrl+Alt+F. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.game_view" translate="yes">
+            <source>Game View</source>
+            <target state="translated">ゲームビュー</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.game_view###description" translate="yes">
+            <source>UE 4.27: G, UE 5: G. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: G, UE 5: G. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.immersive" translate="yes">
+            <source>Immersive Mode</source>
+            <target state="translated">没入モード</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.immersive###description" translate="yes">
+            <source>UE 4.27: F11, UE 5: F11. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F11, UE 5: F11. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.realtime" translate="yes">
+            <source>Realtime</source>
+            <target state="translated">リアルタイム</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.realtime###description" translate="yes">
+            <source>UE 4.27: Ctrl+R, UE 5: Ctrl+R. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+R, UE 5: Ctrl+R. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.fps" translate="yes">
+            <source>Show FPS</source>
+            <target state="translated">FPS を表示</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.fps###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+H, UE 5: Ctrl+Shift+H. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+H, UE 5: Ctrl+Shift+H. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.stats" translate="yes">
+            <source>Show Stats</source>
+            <target state="translated">統計を表示</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.stats###description" translate="yes">
+            <source>UE 4.27: Shift+L, UE 5: Shift+L. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+L, UE 5: Shift+L. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.screen_capture" translate="yes">
+            <source>Screen Capture</source>
+            <target state="translated">スクリーンキャプチャ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.screen_capture###description" translate="yes">
+            <source>UE 4.27: F9, UE 5: F9. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F9, UE 5: F9. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.highres_shot" translate="yes">
+            <source>High-Res Screenshot</source>
+            <target state="translated">高解像度スクリーンショット</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.maximize" translate="yes">
+            <source>Maximize Viewport</source>
+            <target state="translated">ビューポートを最大化</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.toolbar" translate="yes">
+            <source>Viewport Toolbar</source>
+            <target state="translated">ビューポートツールバー</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___view.toolbar###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+T, UE 5: Ctrl+Shift+T. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+T, UE 5: Ctrl+Shift+T. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.perspective" translate="yes">
+            <source>Perspective</source>
+            <target state="translated">パースペクティブ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.perspective###description" translate="yes">
+            <source>UE 4.27: Alt+G, UE 5: Alt+G. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+G, UE 5: Alt+G. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.front" translate="yes">
+            <source>Front</source>
+            <target state="translated">前</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.front###description" translate="yes">
+            <source>UE 4.27: Alt+H, UE 5: Alt+H. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+H, UE 5: Alt+H. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.back" translate="yes">
+            <source>Back</source>
+            <target state="translated">後</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.back###description" translate="yes">
+            <source>UE 4.27: Alt+Shift+H, UE 5: Alt+Shift+H. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+Shift+H, UE 5: Alt+Shift+H. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.top" translate="yes">
+            <source>Top</source>
+            <target state="translated">上</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.top###description" translate="yes">
+            <source>UE 4.27: Alt+J, UE 5: Alt+J. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+J, UE 5: Alt+J. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.bottom" translate="yes">
+            <source>Bottom</source>
+            <target state="translated">下</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.bottom###description" translate="yes">
+            <source>UE 4.27: Alt+Shift+J, UE 5: Alt+Shift+J. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+Shift+J, UE 5: Alt+Shift+J. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.left" translate="yes">
+            <source>Left</source>
+            <target state="translated">左</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.left###description" translate="yes">
+            <source>UE 4.27: Alt+K, UE 5: Alt+K. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+K, UE 5: Alt+K. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.right" translate="yes">
+            <source>Right</source>
+            <target state="translated">右</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.right###description" translate="yes">
+            <source>UE 4.27: Alt+Shift+K, UE 5: Alt+Shift+K. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+Shift+K, UE 5: Alt+Shift+K. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.pilot" translate="yes">
+            <source>Pilot Actor</source>
+            <target state="translated">アクタを操縦</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.pilot###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+P, UE 5: Ctrl+Shift+P. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+P, UE 5: Ctrl+Shift+P. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.pilot_view" translate="yes">
+            <source>Pilot Camera View</source>
+            <target state="translated">パイロットカメラビュー</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.pilot_view###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+C, UE 5: Ctrl+Shift+C. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+C, UE 5: Ctrl+Shift+C. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.bookmark_1" translate="yes">
+            <source>Go to Bookmark 1</source>
+            <target state="translated">ブックマーク 1 へ移動</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.bookmark_1###description" translate="yes">
+            <source>UE 4.27: 1, UE 5: 1. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: 1, UE 5: 1. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.bookmark_2" translate="yes">
+            <source>Go to Bookmark 2</source>
+            <target state="translated">ブックマーク 2 へ移動</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.bookmark_2###description" translate="yes">
+            <source>UE 4.27: 2, UE 5: 2. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: 2, UE 5: 2. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.bookmark_3" translate="yes">
+            <source>Go to Bookmark 3</source>
+            <target state="translated">ブックマーク 3 へ移動</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.bookmark_3###description" translate="yes">
+            <source>UE 4.27: 3, UE 5: 3. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: 3, UE 5: 3. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.set_bookmark_1" translate="yes">
+            <source>Set Bookmark 1</source>
+            <target state="translated">ブックマーク 1 を設定</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.set_bookmark_1###description" translate="yes">
+            <source>UE 4.27: Ctrl+1, UE 5: Ctrl+1. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+1, UE 5: Ctrl+1. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.set_bookmark_2" translate="yes">
+            <source>Set Bookmark 2</source>
+            <target state="translated">ブックマーク 2 を設定</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.set_bookmark_2###description" translate="yes">
+            <source>UE 4.27: Ctrl+2, UE 5: Ctrl+2. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+2, UE 5: Ctrl+2. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.set_bookmark_3" translate="yes">
+            <source>Set Bookmark 3</source>
+            <target state="translated">ブックマーク 3 を設定</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___cam.set_bookmark_3###description" translate="yes">
+            <source>UE 4.27: Ctrl+3, UE 5: Ctrl+3. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+3, UE 5: Ctrl+3. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.lit" translate="yes">
+            <source>Lit</source>
+            <target state="translated">ライティングあり</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.lit###description" translate="yes">
+            <source>UE 4.27: Alt+4, UE 5: Alt+4. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+4, UE 5: Alt+4. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.unlit" translate="yes">
+            <source>Unlit</source>
+            <target state="translated">ライティングなし</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.unlit###description" translate="yes">
+            <source>UE 4.27: Alt+3, UE 5: Alt+3. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+3, UE 5: Alt+3. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.wireframe" translate="yes">
+            <source>Wireframe</source>
+            <target state="translated">ワイヤーフレーム</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.wireframe###description" translate="yes">
+            <source>UE 4.27: Alt+2, UE 5: Alt+2. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+2, UE 5: Alt+2. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.lit_wireframe" translate="yes">
+            <source>Lit Wireframe</source>
+            <target state="translated">ライティングありワイヤーフレーム</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.lit_wireframe###description" translate="yes">
+            <source>UE 5: Alt+9, UE 5.8+: editor plugin only. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5: Alt+9, UE 5.8+: エディタプラグインのみ. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.detail_lighting" translate="yes">
+            <source>Detail Lighting</source>
+            <target state="translated">詳細ライティング</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.detail_lighting###description" translate="yes">
+            <source>UE 4.27: Alt+5, UE 5: Alt+5. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+5, UE 5: Alt+5. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.lighting_only" translate="yes">
+            <source>Lighting Only</source>
+            <target state="translated">ライティングのみ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.lighting_only###description" translate="yes">
+            <source>UE 4.27: Alt+6, UE 5: Alt+6. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+6, UE 5: Alt+6. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.light_complexity" translate="yes">
+            <source>Light Complexity</source>
+            <target state="translated">ライトの複雑度</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.light_complexity###description" translate="yes">
+            <source>UE 4.27: Alt+7, UE 5: Alt+7. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+7, UE 5: Alt+7. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.shader_complexity" translate="yes">
+            <source>Shader Complexity</source>
+            <target state="translated">シェーダーの複雑度</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.shader_complexity###description" translate="yes">
+            <source>UE 4.27: Alt+8, UE 5: Alt+8. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+8, UE 5: Alt+8. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.lightmap_density" translate="yes">
+            <source>Lightmap Density</source>
+            <target state="translated">ライトマップ密度</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.lightmap_density###description" translate="yes">
+            <source>UE 4.27: Alt+0, UE 5: Alt+0. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+0, UE 5: Alt+0. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.path_tracing" translate="yes">
+            <source>Path Tracing</source>
+            <target state="translated">パストレーシング</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.quad_overdraw" translate="yes">
+            <source>Quad Overdraw</source>
+            <target state="translated">クアッドオーバードロー</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.player_collision" translate="yes">
+            <source>Player Collision</source>
+            <target state="translated">プレイヤーコリジョン</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___mode.reflections" translate="yes">
+            <source>Reflections</source>
+            <target state="translated">反射</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.select" translate="yes">
+            <source>Select Mode</source>
+            <target state="translated">選択モード</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.select###description" translate="yes">
+            <source>UE 5: Q. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5: Q. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.move" translate="yes">
+            <source>Move</source>
+            <target state="translated">移動</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.move###description" translate="yes">
+            <source>UE 4.27: W, UE 5: W. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: W, UE 5: W. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.rotate" translate="yes">
+            <source>Rotate</source>
+            <target state="translated">回転</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.rotate###description" translate="yes">
+            <source>UE 4.27: E, UE 5: E. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: E, UE 5: E. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.scale" translate="yes">
+            <source>Scale</source>
+            <target state="translated">スケール</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.scale###description" translate="yes">
+            <source>UE 4.27: R, UE 5: R. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: R, UE 5: R. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.cycle" translate="yes">
+            <source>Cycle Gizmo</source>
+            <target state="translated">ギズモを切り替え</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.cycle###description" translate="yes">
+            <source>UE 4.27: Space, UE 5: Space. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Space, UE 5: Space. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.coord_system" translate="yes">
+            <source>Local / World</source>
+            <target state="translated">ローカル / ワールド</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tool.coord_system###description" translate="yes">
+            <source>UE 4.27: Ctrl+`, UE 5: Ctrl+`. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+`, UE 5: Ctrl+`. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___grid.increase" translate="yes">
+            <source>Grid Size +</source>
+            <target state="translated">グリッドサイズ +</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___grid.increase###description" translate="yes">
+            <source>UE 4.27: ], UE 5: ]. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: ], UE 5: ]. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___grid.decrease" translate="yes">
+            <source>Grid Size -</source>
+            <target state="translated">グリッドサイズ -</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___grid.decrease###description" translate="yes">
+            <source>UE 4.27: [, UE 5: [. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: [, UE 5: [. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___grid.rotation_increase" translate="yes">
+            <source>Rotation Grid +</source>
+            <target state="translated">回転グリッド +</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___grid.rotation_increase###description" translate="yes">
+            <source>UE 4.27: Shift+], UE 5: Shift+]. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+], UE 5: Shift+]. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___grid.rotation_decrease" translate="yes">
+            <source>Rotation Grid -</source>
+            <target state="translated">回転グリッド -</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___grid.rotation_decrease###description" translate="yes">
+            <source>UE 4.27: Shift+[, UE 5: Shift+[. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+[, UE 5: Shift+[. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.actor" translate="yes">
+            <source>Actor Snapping</source>
+            <target state="translated">アクタスナップ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.actor###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+K, UE 5: Ctrl+Shift+K. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+K, UE 5: Ctrl+Shift+K. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.surface" translate="yes">
+            <source>Surface Snapping</source>
+            <target state="translated">サーフェススナップ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.surface###description" translate="yes">
+            <source>UE 5.8+: Z. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: Z. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.current_tool" translate="yes">
+            <source>Toggle Tool Snapping</source>
+            <target state="translated">ツールのスナップ切替</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.current_tool###description" translate="yes">
+            <source>UE 5.8+: X. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: X. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___gizmo.bigger" translate="yes">
+            <source>Gizmo Size +</source>
+            <target state="translated">ギズモサイズ +</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___gizmo.bigger###description" translate="yes">
+            <source>UE 5.8+: Shift+=. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: Shift+=. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___gizmo.smaller" translate="yes">
+            <source>Gizmo Size -</source>
+            <target state="translated">ギズモサイズ -</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___gizmo.smaller###description" translate="yes">
+            <source>UE 5.8+: Shift+-. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: Shift+-. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___gizmo.reset" translate="yes">
+            <source>Gizmo Size Reset</source>
+            <target state="translated">ギズモサイズをリセット</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___gizmo.reset###description" translate="yes">
+            <source>UE 5.8+: =. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: =. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.grid" translate="yes">
+            <source>Grid Snap</source>
+            <target state="translated">グリッドスナップ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.rotation" translate="yes">
+            <source>Rotation Snap</source>
+            <target state="translated">回転スナップ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___snap.scale" translate="yes">
+            <source>Scale Snap</source>
+            <target state="translated">スケールスナップ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edmode.landscape" translate="yes">
+            <source>Landscape Mode</source>
+            <target state="translated">ランドスケープモード</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edmode.landscape###description" translate="yes">
+            <source>UE 4.27: Shift+2, UE 5: Shift+2. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+2, UE 5: Shift+2. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edmode.foliage" translate="yes">
+            <source>Foliage Mode</source>
+            <target state="translated">フォリッジモード</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edmode.foliage###description" translate="yes">
+            <source>UE 4.27: Shift+3, UE 5: Shift+3. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+3, UE 5: Shift+3. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edmode.mesh_paint" translate="yes">
+            <source>Mesh Paint Mode</source>
+            <target state="translated">メッシュペイントモード</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___edmode.mesh_paint###description" translate="yes">
+            <source>UE 4.27: Shift+4, UE 5: Shift+4. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+4, UE 5: Shift+4. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.compile" translate="yes">
+            <source>Compile Blueprint</source>
+            <target state="translated">ブループリントをコンパイル</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.compile###description" translate="yes">
+            <source>UE 4.27: F7, UE 5: F7. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F7, UE 5: F7. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.find" translate="yes">
+            <source>Find in Blueprint</source>
+            <target state="translated">ブループリント内を検索</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.find###description" translate="yes">
+            <source>UE 4.27: Ctrl+F, UE 5: Ctrl+F. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+F, UE 5: Ctrl+F. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.find_all" translate="yes">
+            <source>Find in All Blueprints</source>
+            <target state="translated">全ブループリントを検索</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.find_all###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+F, UE 5: Ctrl+Shift+F. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+F, UE 5: Ctrl+Shift+F. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.find_references" translate="yes">
+            <source>Find References</source>
+            <target state="translated">リファレンスを検索</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.find_references###description" translate="yes">
+            <source>UE 4.27: Alt+Shift+F, UE 5: Alt+Shift+F. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+Shift+F, UE 5: Alt+Shift+F. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.go_definition" translate="yes">
+            <source>Go to Definition</source>
+            <target state="translated">定義へ移動</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.breakpoint" translate="yes">
+            <source>Toggle Breakpoint</source>
+            <target state="translated">ブレークポイント切替</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.step_over" translate="yes">
+            <source>Step Over</source>
+            <target state="translated">ステップオーバー</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.step_over###description" translate="yes">
+            <source>UE 4.27: F10, UE 5: F10. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F10, UE 5: F10. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.step_into" translate="yes">
+            <source>Step Into</source>
+            <target state="translated">ステップイン</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.step_out" translate="yes">
+            <source>Step Out</source>
+            <target state="translated">ステップアウト</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.step_out###description" translate="yes">
+            <source>UE 4.27: Alt+Shift+F11, UE 5: Alt+Shift+F11. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Alt+Shift+F11, UE 5: Alt+Shift+F11. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.straighten" translate="yes">
+            <source>Straighten Connections</source>
+            <target state="translated">接続を真っ直ぐにする</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.straighten###description" translate="yes">
+            <source>UE 4.27: Q, UE 5: Q. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Q, UE 5: Q. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.comment" translate="yes">
+            <source>Create Comment</source>
+            <target state="translated">コメントを作成</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.comment###description" translate="yes">
+            <source>UE 4.27: C, UE 5: C. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: C, UE 5: C. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.align_top" translate="yes">
+            <source>Align Nodes Top</source>
+            <target state="translated">ノードを上揃え</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.align_top###description" translate="yes">
+            <source>UE 4.27: Shift+W, UE 5: Shift+W. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+W, UE 5: Shift+W. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.align_left" translate="yes">
+            <source>Align Nodes Left</source>
+            <target state="translated">ノードを左揃え</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___bp.align_left###description" translate="yes">
+            <source>UE 4.27: Shift+A, UE 5: Shift+A. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+A, UE 5: Shift+A. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.live_coding" translate="yes">
+            <source>Live Coding Compile</source>
+            <target state="translated">ライブコーディング</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.live_coding###description" translate="yes">
+            <source>UE 4.27: Ctrl+Alt+F11, UE 5: Ctrl+Alt+F11. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Alt+F11, UE 5: Ctrl+Alt+F11. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.build_lighting" translate="yes">
+            <source>Build Lighting</source>
+            <target state="translated">ライティングをビルド</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.build_lighting###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+;, UE 5: Ctrl+Shift+;. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+;, UE 5: Ctrl+Shift+;. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.build_all" translate="yes">
+            <source>Build All</source>
+            <target state="translated">すべてビルド</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.recompile_shaders" translate="yes">
+            <source>Recompile Shaders</source>
+            <target state="translated">シェーダーを再コンパイル</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.recompile_shaders###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+., UE 5: Ctrl+Shift+.. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+., UE 5: Ctrl+Shift+.. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.profile_gpu" translate="yes">
+            <source>Profile GPU</source>
+            <target state="translated">GPU をプロファイル</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.profile_gpu###description" translate="yes">
+            <source>UE 4.27: Ctrl+Shift+,, UE 5: Ctrl+Shift+,. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Ctrl+Shift+,, UE 5: Ctrl+Shift+,. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.console" translate="yes">
+            <source>Console</source>
+            <target state="translated">コンソール</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.console###description" translate="yes">
+            <source>UE 4.27: `, UE 5: `. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: `, UE 5: `. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.content_browser" translate="yes">
+            <source>Content Browser</source>
+            <target state="translated">コンテンツブラウザ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.content_drawer" translate="yes">
+            <source>Content Drawer</source>
+            <target state="translated">コンテンツドロワー</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.content_drawer###description" translate="yes">
+            <source>UE 5: Ctrl+Space. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5: Ctrl+Space. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.output_log_drawer" translate="yes">
+            <source>Output Log Drawer</source>
+            <target state="translated">出力ログドロワー</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.output_log_drawer###description" translate="yes">
+            <source>UE 5: Alt+`. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5: Alt+`. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.output_log" translate="yes">
+            <source>Output Log</source>
+            <target state="translated">出力ログ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.fullscreen" translate="yes">
+            <source>Editor Fullscreen</source>
+            <target state="translated">エディタを全画面表示</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.fullscreen###description" translate="yes">
+            <source>UE 4.27: Shift+F11, UE 5: Shift+F11. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: Shift+F11, UE 5: Shift+F11. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.stat_fps" translate="yes">
+            <source>Stat FPS</source>
+            <target state="translated">Stat FPS</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.stat_unit" translate="yes">
+            <source>Stat Unit</source>
+            <target state="translated">Stat Unit</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.documentation" translate="yes">
+            <source>Documentation</source>
+            <target state="translated">ドキュメント</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.documentation###description" translate="yes">
+            <source>UE 4.27: F1, UE 5: F1, UE 5.8+: Shift+F1. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 4.27: F1, UE 5: F1, UE 5.8+: Shift+F1. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.editor_preferences" translate="yes">
+            <source>Editor Preferences</source>
+            <target state="translated">エディタの環境設定</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.editor_preferences###description" translate="yes">
+            <source>UE 5.8+: Ctrl+Alt+E. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: Ctrl+Alt+E. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.project_settings" translate="yes">
+            <source>Project Settings</source>
+            <target state="translated">プロジェクト設定</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.project_settings###description" translate="yes">
+            <source>UE 5.8+: Ctrl+Alt+P. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: Ctrl+Alt+P. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.keyboard_shortcuts" translate="yes">
+            <source>Keyboard Shortcuts</source>
+            <target state="translated">キーボードショートカット</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.keyboard_shortcuts###description" translate="yes">
+            <source>UE 5.8+: Ctrl+Alt+K. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5.8+: Ctrl+Alt+K. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.sidebar_tabs" translate="yes">
+            <source>Sidebar All Tabs</source>
+            <target state="translated">全タブをサイドバーへ</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.sidebar_tabs###description" translate="yes">
+            <source>UE 5: F10. With the editor plugin it runs through the editor and shows live state.</source>
+            <target state="translated">UE 5: F10. エディタプラグインがあれば、エディタ経由で実行され、現在の状態が表示されます。</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.level_blueprint" translate="yes">
+            <source>Level Blueprint</source>
+            <target state="translated">レベルブループリント</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.world_settings" translate="yes">
+            <source>World Settings</source>
+            <target state="translated">ワールドセッティング</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.open_ide" translate="yes">
+            <source>Open IDE</source>
+            <target state="translated">IDE を開く</target>
+          </trans-unit>
+          <trans-unit id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand___tools.instant_actions_settings" translate="yes">
+            <source>Instant Actions Settings</source>
+            <target state="translated">Instant Actions の設定</target>
+          </trans-unit>
+        </group>
+        <trans-unit id="$InstantActionsUnreal___#DynamicFolder" translate="yes">
+          <source>Dynamic Folder</source>
+          <target state="translated">ダイナミックフォルダー</target>
+        </trans-unit>
+        <group id="$InstantActionsUnreal___Loupedeck.InstantActionsUnrealPlugin.EditorActionCommand" />
+      </group>
+      <group id="@adjustments" />
+      <trans-unit id="$InstantActionsUnreal___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsUnrealPlugin.LevelsFolder" translate="yes">
+        <source>Levels</source>
+        <target state="translated">レベル</target>
+      </trans-unit>
+      <trans-unit id="$InstantActionsUnreal___#DynamicFolder___DynamicFolder#Loupedeck.InstantActionsUnrealPlugin.LevelsFolder###description" translate="yes">
+        <source>Open a level of the current project. Needs the InstantActions editor plugin.</source>
+        <target state="translated">現在のプロジェクトのレベルを開きます。エディタプラグイン InstantActions が必要です。</target>
+      </trans-unit>
+      <group id="@groups">
+        <trans-unit id="$InstantActionsUnreal___GroupName___673E2865732064C30004" translate="yes">
+          <source>Play</source>
+          <target state="translated">プレイ</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___E27861D6DE3199F50010" translate="yes">
+          <source>Play (UE plugin)</source>
+          <target state="translated">プレイ (UE プラグイン)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___E0EBFC22C66E8F0B0004" translate="yes">
+          <source>File</source>
+          <target state="translated">ファイル</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___983AFF4B81BAB75D0004" translate="yes">
+          <source>Edit</source>
+          <target state="translated">編集</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___766D7A25E34810190006" translate="yes">
+          <source>Actors</source>
+          <target state="translated">アクタ</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___14652D493B64D5CB0012" translate="yes">
+          <source>Actors (UE plugin)</source>
+          <target state="translated">アクタ (UE プラグイン)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___00B6D3B90B099B310008" translate="yes">
+          <source>Viewport</source>
+          <target state="translated">ビューポート</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___B975DFD3DF24F2E30014" translate="yes">
+          <source>Viewport (UE plugin)</source>
+          <target state="translated">ビューポート (UE プラグイン)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___8BD9B0A0836D95D20006" translate="yes">
+          <source>Camera</source>
+          <target state="translated">カメラ</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___5AA367C514A1ECF2000A" translate="yes">
+          <source>View Modes</source>
+          <target state="translated">ビューモード</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___5F1545122FDD2D640016" translate="yes">
+          <source>View Modes (UE plugin)</source>
+          <target state="translated">ビューモード (UE プラグイン)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___53AC928B1AB1099D0009" translate="yes">
+          <source>Transform</source>
+          <target state="translated">トランスフォーム</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___9013177F430F524F0015" translate="yes">
+          <source>Transform (UE plugin)</source>
+          <target state="translated">トランスフォーム (UE プラグイン)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___F3395924904398AA000C" translate="yes">
+          <source>Editor Modes</source>
+          <target state="translated">エディタモード</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___70EE032EFD77A2B60009" translate="yes">
+          <source>Blueprint</source>
+          <target state="translated">ブループリント</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___92160E1CDDF65C8E0005" translate="yes">
+          <source>Tools</source>
+          <target state="translated">ツール</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___B85D1F619069F2000011" translate="yes">
+          <source>Tools (UE plugin)</source>
+          <target state="translated">ツール (UE プラグイン)</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___4B9ACF7622C84CAB000F" translate="yes">
+          <source>Instant Actions</source>
+          <target state="translated">Instant Actions</target>
+        </trans-unit>
+        <trans-unit id="$InstantActionsUnreal___GroupName___B222E03C377E4B05000F" translate="yes">
+          <source>Dynamic Folders</source>
+          <target state="translated">ダイナミックフォルダー</target>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

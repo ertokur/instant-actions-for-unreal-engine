@@ -126,7 +126,7 @@ if (UInstantActionsSubsystem* Ring = GEditor->GetEditorSubsystem<UInstantActions
 и событие `On Action Executed`.
 
 ## Стандартные действия
-Около 90 действий в 9 группах: **Play** (Play/Stop, Simulate, Stop, Pause, Possess/Eject, Mouse Control, Play From Here),
+155 действий в 11 группах, среди них **Play** (Play/Stop, Simulate, Stop, Pause, Possess/Eject, Mouse Control, Play From Here),
 **File** (Save, Save All, Save As, New/Open Level, Open Asset), **Edit** (Undo, Redo, Cut, Copy, Paste, Duplicate, Delete,
 Rename, Select All/None), **Actors** (Group, Ungroup, Hide/Show, выбор по классу и потомкам, Snap to Floor, Attach,
 Find in Content Browser, Details), **Viewport** (Focus, Game View, Immersive, Realtime, FPS, Stats, скриншоты),
@@ -135,6 +135,12 @@ Find in Content Browser, Details), **Viewport** (Focus, Game View, Immersive, Re
 **Tools** (Live Coding, Build Lighting/All, Recompile Shaders, Profile GPU, консоль, Content Browser/Drawer, Output Log,
 Fullscreen, Stat FPS/Unit, настройки). Сочетания по умолчанию взяты из исходников движка; плагин выбирает их по версии
 запущенного редактора. У каждого действия своя иконка ([Tabler Icons](https://tabler.io/icons), MIT).
+
+На стандартном кольце: Play/Stop, Save All, Undo, Redo, Focus Selected, Live Coding и две вложенные папки, *Actors* и
+*Viewport*, по 8 действий в каждой.
+
+Язык плагина следует за языком Options+: английский, немецкий, испанский, французский, португальский, русский,
+корейский, упрощённый китайский и японский.
 
 С плагином редактора:
 * **Состояние на кнопках** — Play превращается в Stop, Pause и Live Coding подсвечиваются, пока активны, подсвечены

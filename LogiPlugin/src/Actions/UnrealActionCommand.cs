@@ -99,7 +99,7 @@ namespace Loupedeck.InstantActionsUnrealPlugin
                 // "ue.*" built-ins of the editor plugin are part of the EditorActionCommand catalog.
                 foreach (var action in bridge.GetActions().Where(a => !a.Id.StartsWith("ue.", StringComparison.Ordinal)))
                 {
-                    this.AddParameter(action.Id, action.Name, String.IsNullOrEmpty(action.Group) ? "Custom" : action.Group);
+                    this.AddParameter(action.Id, action.Name, String.IsNullOrEmpty(action.Group) ? this.Plugin.Localize("Custom") : action.Group);
                 }
 
                 this.ParametersChanged();
