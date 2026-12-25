@@ -8,7 +8,9 @@ namespace Loupedeck.InstantActionsUnrealPlugin
     // Draws a Tabler outline icon (embedded in the assembly, MIT licence) in a given colour.
     internal static class IconRenderer
     {
-        public const String Normal = "#FFFFFF";
+        // The colour of the standard Logi Options+ symbols. Such icons stay vector images, so that
+        // Options+ can recolour them for its light and dark themes.
+        public const String Normal = "#E2E2E2";
         public const String Active = "#3DA9FC";
         public const String Warning = "#FFB020";
         public const String Danger = "#FF5C5C";
@@ -26,6 +28,12 @@ namespace Loupedeck.InstantActionsUnrealPlugin
         {
             try
             {
+                if (color == Normal)
+                {
+                    var symbol = LoadSvg(icon) ?? LoadSvg("point") ?? "";
+                    return BitmapImage.FromSvg(symbol.Replace("stroke=\"currentColor\"", $"stroke=\"{Normal}\""));
+                }
+
                 using var builder = new BitmapBuilder(size);
                 builder.Clear(BitmapColor.Transparent);
 

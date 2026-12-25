@@ -104,7 +104,11 @@ namespace Loupedeck.InstantActionsUnrealPlugin
                 color = IconRenderer.Dim;
             }
 
-            return IconRenderer.Render(icon, color, imageSize) ?? base.GetCommandImage(actionParameter, imageSize);
+            // Without a state to show, Options+ draws the symbol from package/actionsymbols itself,
+            // in the colours of its current theme, like the standard actions.
+            return color == IconRenderer.Normal
+                ? base.GetCommandImage(actionParameter, imageSize)
+                : IconRenderer.Render(icon, color, imageSize) ?? base.GetCommandImage(actionParameter, imageSize);
         }
 
         private async Task RunAsync(CatalogAction action)
