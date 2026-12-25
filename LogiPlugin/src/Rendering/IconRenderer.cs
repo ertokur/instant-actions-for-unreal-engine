@@ -24,27 +24,21 @@ namespace Loupedeck.InstantActionsUnrealPlugin
 
         private static BitmapImage Draw(String icon, String color, PluginImageSize size)
         {
-            var px = size switch
-            {
-                PluginImageSize.Width60 => 60,
-                PluginImageSize.Width116 => 116,
-                PluginImageSize.Width90 => 90,
-                _ => 80,
-            };
-            var glyphPx = (Int32)(px * 0.64);
-
-            var svg = (LoadSvg(icon) ?? LoadSvg("point") ?? "")
-                .Replace("stroke=\"currentColor\"", $"stroke=\"{color}\"")
-                .Replace("width=\"24\"", $"width=\"{glyphPx}\"")
-                .Replace("height=\"24\"", $"height=\"{glyphPx}\"");
-
             try
             {
-                var glyph = BitmapImage.FromSvg(svg);
                 using var builder = new BitmapBuilder(size);
                 builder.Clear(BitmapColor.Transparent);
-                var offset = (builder.Width - glyphPx) / 2;
-                builder.DrawImage(glyph, offset, offset);
+
+                var glyphPx = (Int32)(builder.Width * 0.64);
+                var svg = (LoadSvg(icon) ?? LoadSvg("point") ?? "")
+                    .Replace("stroke=\"currentColor\"", $"stroke=\"{color}\"")
+                    .Replace("width=\"24\"", $"width=\"{glyphPx}\"")
+                    .Replace("height=\"24\"", $"height=\"{glyphPx}\"");
+
+                // FromSvg returns a vector image, which BitmapBuilder cannot draw: rasterize it first.
+                using var vector = BitmapImage.FromSvg(svg);
+                using var glyph = BitmapImage.FromBase64String(vector.ToBitmapBase64String(glyphPx));
+                builder.DrawImage(glyph, (builder.Width - glyph.Width) / 2, (builder.Height - glyph.Height) / 2);
                 return builder.ToImage();
             }
             catch (Exception ex)
