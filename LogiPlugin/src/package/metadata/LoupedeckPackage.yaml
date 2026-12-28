@@ -5,7 +5,7 @@ name: InstantActionsUnreal
 
 displayName: Instant Actions for Unreal Engine
 
-description: 158 Unreal Editor actions for the Actions Ring and MX Creative Console, with icons, presets and live state.
+description: "Runs the Unreal Editor from your Logitech Actions Ring, keypad and dials. For game developers and artists who want play, save, compile, viewport, actor and Blueprint actions within reach. Includes ready-made layouts. Works with Unreal Engine 4.27 and 5.6 or newer using its keyboard shortcuts; the free Instant Actions editor plugin adds live button states, level and asset lists, your own Python and Blueprint actions and MX Master 4 haptics. Independent project, not affiliated with Epic Games."
 
 pluginFileName: InstantActionsUnrealPlugin.dll
 
