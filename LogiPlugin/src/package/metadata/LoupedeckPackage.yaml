@@ -5,7 +5,7 @@ name: InstantActionsUnreal
 
 displayName: Instant Actions for Unreal Engine
 
-description: Unreal Editor actions on your Actions Ring - Play/Stop, Save All, Live Coding, console commands, Python, Editor Utilities and Blueprint callbacks. Independent plugin, not affiliated with Epic Games.
+description: 158 Unreal Editor actions for the Actions Ring and MX Creative Console, with icons, presets and live state.
 
 pluginFileName: InstantActionsUnrealPlugin.dll
 
@@ -14,6 +14,11 @@ version: 1.0.0
 author: Erbol Tokur
 
 copyright: Copyright (c) 2026 Erbol Tokur. MIT License.
+
+homePageUrl: https://github.com/ertokur/instant-actions-for-unreal-engine
+supportPageUrl: https://github.com/ertokur/instant-actions-for-unreal-engine/issues
+license: MIT
+licenseUrl: https://github.com/ertokur/instant-actions-for-unreal-engine/blob/main/LICENSE
 
 pluginFolderWin: bin
 pluginFolderMac: bin
