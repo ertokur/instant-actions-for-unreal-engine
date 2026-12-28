@@ -45,6 +45,3 @@ applicationPatterns:
    executablePathPattern: (\\UnrealEditor[^\\]*\.exe|\\UE4Editor[^\\]*\.exe)$
 
 minimumLoupedeckVersion: 6.4
-
-license: MIT
-licenseUrl: https://opensource.org/licenses/MIT
